@@ -1,0 +1,42 @@
+{
+  "backend": "Private Google Colab standard CPU, Linux x86_64 Python 3.13.18",
+  "charges": {
+    "different_live_root_digits": "113/1365",
+    "without_3": "261/4550",
+    "without_35": "757/10530",
+    "without_live_distinct_level_zero_one_pair": "191/2730"
+  },
+  "hosted_corrected_exit": 0,
+  "ladder": "30085200326468407090413838806007/32855495400000000000000000000000",
+  "margins": {
+    "different_live_root_digits": "50389593531592909586161193993/32855495400000000000000000000000",
+    "without_3": "885617205531592909586161193993/32855495400000000000000000000000",
+    "without_35": "408318813531592909586161193993/32855495400000000000000000000000",
+    "without_live_distinct_level_zero_one_pair": "471613893531592909586161193993/32855495400000000000000000000000"
+  },
+  "partner_threshold": "892838193531592909586161193993/32855495400000000000000000000000",
+  "prior_attempt": "The same runtime detected a stale expected cap 135/4928 at 77. The a11=3 schedule gives 45/1456. Corrected expectation, same exact enumeration.",
+  "question_id": "E7-20261203-EXACTLY-TWO-GLOBAL-MIXED-COFACTORS",
+  "required": "2770295073531592909586161193993/32855495400000000000000000000000",
+  "roster": [
+    [
+      35,
+      "2/35"
+    ],
+    [
+      55,
+      "1/26"
+    ],
+    [
+      65,
+      "176/5265"
+    ],
+    [
+      77,
+      "45/1456"
+    ]
+  ],
+  "runtime_termination_exit": 0,
+  "scoped_session_list": "no active sessions",
+  "source_sha256": "5b375b58f3faed498a067a7f80ecd53e40df23df527e2934d858be5af00fb666"
+}

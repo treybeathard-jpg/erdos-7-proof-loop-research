@@ -1,0 +1,36 @@
+{
+  "old_cases": 76046,
+  "old_worst": "6070/2141",
+  "four_refined_cases": {
+    "(9, 1, 513)": "2201157/779308",
+    "(9, 1, 520)": "1914315/675704",
+    "(21, 1, 240)": "1914315/675704",
+    "(21, 1, 247)": "2201157/779308"
+  },
+  "refined_geometries": 16,
+  "worst": "6070/2141",
+  "threshold": "163109640995930/57529426333287",
+  "gap": "14123529234040/123170501779567467",
+  "total_cases": 76050,
+  "signs": {
+    "primes": [
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "subsets": 2048,
+    "positive_subsets": 2048,
+    "full": "2824705846808/49738147648964775",
+    "minimum": "2824705846808/49738147648964775",
+    "all_positive": true
+  },
+  "scope": "Finite strip-sampler coefficient model. Transfer to all odd covers requires its physical and support reductions.",
+  "coefficient_sha256": "8075643c49ded3072064ab44f83dbbd0392f2b6e718d75a45e101de8eea1d9a9"
+}

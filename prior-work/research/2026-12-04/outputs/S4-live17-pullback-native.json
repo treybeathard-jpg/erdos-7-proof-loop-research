@@ -1,0 +1,10 @@
+{
+  "duplicate_lift_new_residues": 0,
+  "finite_label_capacity_controls": 630,
+  "literal_affine_cases": 105910,
+  "live_digit_17_square_survivors": 3,
+  "one_direct_row_four_new_on_one_digit": true,
+  "python": "3.13.17",
+  "separate_digits_one_pair": 4,
+  "system": "Windows"
+}

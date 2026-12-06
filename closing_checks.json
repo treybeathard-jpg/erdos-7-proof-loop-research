@@ -1,0 +1,55 @@
+{
+  "scope": "fixed X81 model and separate noncover control",
+  "eleven": {
+    "fixed_primes": [
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "old_ratio": "6070/2141",
+    "strict_q_boundary": "662885538855691831/14123529234040",
+    "binding_mask": 2047,
+    "first_passing_prime": 46957,
+    "previous_prime": 46933,
+    "checks": {
+      "53": {
+        "positive_subsets": 4095,
+        "subset_count": 4096,
+        "full_value": "-94590998829469673/1811889664355145375"
+      },
+      "46933": {
+        "positive_subsets": 4095,
+        "subset_count": 4096,
+        "full_value": "-786100439167/353675910199025129625"
+      },
+      "46957": {
+        "positive_subsets": 4096,
+        "subset_count": 4096,
+        "full_value": "11593458782387/432491615343915001875"
+      }
+    }
+  },
+  "structural_control": {
+    "moduli": [
+      3,
+      5,
+      9,
+      15,
+      343,
+      289,
+      6685349671,
+      20056049013
+    ],
+    "squarefree_cofactor": 6685349671,
+    "minimum_vertex_cover": 7,
+    "minimum_hit_weight": "2288959/5124735",
+    "total_density_upper": "179802423272116/250600332417435"
+  }
+}

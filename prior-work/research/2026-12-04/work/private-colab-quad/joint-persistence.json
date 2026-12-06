@@ -1,0 +1,199 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\joint_persistence.py",
+  "sha256": "ae667eecbc30adcc1af3253aefdfd2ccb69909f519e51d2b0c9d717f996a5c36",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\joint_persistence.py"
+  ],
+  "exit_code": 0,
+  "inputs": {
+    "astra-pullback.json": "88ba2292e3135292a6fad41e29e8fb87b1b4f45dd513ebe4169bf124b91d7933",
+    "outside-source-thresholds.json": "26dd652eac4ce1e0d56cf96bbca262624b91beb56587027ad47506e9037656bd"
+  },
+  "records": [
+    {
+      "induced_label": 169,
+      "best_worst_slack": "-1232317637016345503821151276963/93432168830000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "induced_label": 221,
+      "best_worst_slack": "-98037704693565038755473175151/7187089910000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "induced_label": 247,
+      "best_worst_slack": "-10814915099080719822210453593/1026727130000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "induced_label": 299,
+      "best_worst_slack": "-97608881693565038755473175151/7187089910000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "induced_label": 323,
+      "best_worst_slack": "-14964147299080719822210453593/1026727130000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

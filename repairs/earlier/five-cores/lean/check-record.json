@@ -1,0 +1,10 @@
+{
+  "theorem": "FiveCoreCertificate.finite_support_certificates",
+  "verdict": "PASS",
+  "exit": 0,
+  "checked_utc": "2026-12-05T03:40:34Z",
+  "challenge_sha256": "02f35a57dd7b4af7d44e7fefa5b420e950b1e770f6cce4557222acf650ea051e",
+  "checker_sha256": "b3b421c604e1dc308303c40e107b8bdaf3465b61c853641b8b43e8994248a66c",
+  "receipt_sha256": "0be36da939d2ae60c5cd6230bae6f4276aa3d137acd9fa3bdacf347656a03e41",
+  "frozen_set_sha256": "f6524681b0dd2030dcb0477107832fcac69f2764124b5da093d3ed1b62391307"
+}

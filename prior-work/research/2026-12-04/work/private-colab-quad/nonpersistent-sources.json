@@ -1,0 +1,163 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\nonpersistent_sources.py",
+  "sha256": "8141c6ec206c0dab3b78d660a810f74d0cdadc7a73caf542bcb2938309b3fbcb",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\nonpersistent_sources.py"
+  ],
+  "exit_code": 0,
+  "source_sha256": "88ba2292e3135292a6fad41e29e8fb87b1b4f45dd513ebe4169bf124b91d7933",
+  "records": [
+    {
+      "clean_digits": 5,
+      "nonpersistent_induced_label": 221,
+      "max_23_rows": 0,
+      "max_digits_with_23": 0,
+      "witness": [
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "clean_digits": 5,
+      "nonpersistent_induced_label": 323,
+      "max_23_rows": 0,
+      "max_digits_with_23": 0,
+      "witness": null
+    },
+    {
+      "clean_digits": 6,
+      "nonpersistent_induced_label": 221,
+      "max_23_rows": 1,
+      "max_digits_with_23": 1,
+      "witness": null
+    },
+    {
+      "clean_digits": 6,
+      "nonpersistent_induced_label": 221,
+      "max_23_rows": 2,
+      "max_digits_with_23": 1,
+      "witness": null
+    },
+    {
+      "clean_digits": 6,
+      "nonpersistent_induced_label": 221,
+      "max_23_rows": 3,
+      "max_digits_with_23": 1,
+      "witness": null
+    },
+    {
+      "clean_digits": 6,
+      "nonpersistent_induced_label": 221,
+      "max_23_rows": 4,
+      "max_digits_with_23": 1,
+      "witness": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "infeasible_depleted_named_budgets": [
+    [
+      3,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      3,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      3,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      3
+    ]
+  ]
+}

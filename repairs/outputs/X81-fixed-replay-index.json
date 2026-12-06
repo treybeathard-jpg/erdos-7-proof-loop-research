@@ -1,0 +1,43 @@
+{
+  "working_directory": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system",
+  "runs": [
+    {
+      "exit_code": 0,
+      "command": "python -B -I -X utf8 work/x81_all_orbits.py",
+      "sha256": "2137d9917a530f14cca4c609fe31cbdc3a6c74365338acc717f9e766d1ecff5b",
+      "path": "outputs/X81-all-orbits-native.json"
+    },
+    {
+      "exit_code": 0,
+      "command": "colab run -s x81-fixed-anchor-replay --timeout 240 work/x81_all_orbits.py",
+      "sha256": "0704e54e322bed1c76d3a16d22d7152a427bfee8cacdad078de9840543066eb0",
+      "path": "work/x81-all-orbits-colab.log"
+    },
+    {
+      "exit_code": 0,
+      "command": "python -B -I -X utf8 work/x81_fixed_supports.py",
+      "sha256": "f40be2de6cd3fb107c5b55a0a73540b96a3d2d9cb739c0c96be1874fb0fe3e18",
+      "path": "outputs/X81-fixed-supports-receipt.json"
+    },
+    {
+      "exit_code": 0,
+      "command": "python -B -I -X utf8 work/x81_replay_controls.py",
+      "sha256": "149d43010477e7591ac050cf8e23c4d61a50630328c11da5606742ce7e6d94e6",
+      "path": "outputs/X81-replay-controls.json"
+    },
+    {
+      "exit_code": 0,
+      "command": "python -B -I -X utf8 C:/Users/researcher/.gemini/antigravity-cli/brain/94b36902-6e81-4c2c-9186-6d0843d620d8/scratch/blind_x81_fixed_anchor_verifier.py --exterior-congruences outputs/X81-public-U-congruences.json --receipt outputs/X81-agy-explicit-witness-replay.json",
+      "sha256": "8b2bfcb16f75f8c4aa5a1d7318183919dd48f5ad77f9ebc5f7955aea406bc2cd",
+      "path": "outputs/X81-agy-explicit-witness-replay.json"
+    },
+    {
+      "exit_code": 0,
+      "command": "python -B -I -X utf8 work/x81-fixed-lean/judge.py",
+      "sha256": "473858ce33a2cd2d57afdb09cf2a3cc764e34999fa61e6dc6869d1ed69122c91",
+      "path": "work/x81-fixed-lean/guest-receipt.binding.json"
+    }
+  ],
+  "verified_raw_guest_receipt_sha256": "92bf48bc1ff6895f03d4a749d01ba5cabcdba9a2af9ce065833392b57d43c6e7",
+  "original_LP_dual_vectors_replayed": false
+}

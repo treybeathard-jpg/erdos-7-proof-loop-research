@@ -1,0 +1,9 @@
+# Frozen mixed-cap arithmetic follow-up
+
+Use the exact `schedule_and_caps.py` parameters for every exterior prime p ≥ 5. The target is arithmetic: if each local coordinate cylinder at depth e has its supplied bound c(p,e) = 1/[p S(p)(1−δ(p)) p^(e−1)], then the product of those bounds for the prime factors of any mixed exterior cofactor is at most 2/35. Establish positive survivors and 0 ≤ δ < 1 within the same schedule. No numerical tuning.
+
+1. Reproduce the full exact-rational prime scan through 60,000 independently using trial primality and fractions. Compare every tuple (bare cap, higher cap, δ, survivor, first cap) against the frozen script. Keep source and stream hashes; test p = 5, 7, 11, exponents 1 and above, mixed versus prime-power behavior, schedule breakpoints, and the tail inequality above the cutoff.
+2. In Lean, use a small kernel calculation up to 151. Above 151 use the same logarithmic bare cap as the source and the bound 16·log₂(p) ≤ p from the base m = 7. This gives S ≥ 1−1/16−1/[151·150] and c(p,1) < 3/p. Also verify the source's exact cutoff-tail estimate above 60,000 using 100·log₂(p) ≤ p from m = 15. Each inequality involving m is proved all-height by induction.
+3. For arbitrary exponents, division by p^(e−1) only decreases the nonnegative first-depth cap. For distinct primes, use one factor at most 4/15 and another index different from 5 at most 3/14. Every remaining factor is at most one. Their product is bounded by 2/35 and attains it at 35.
+4. The physical bridge still requires that the chosen retained pure sets and distorted law give the local bounds at every prior history, an iterated conditioning argument for products, and CRT identification of actual exterior phase cylinders with full coordinate intersections. Apply the previously checked mixed discard/mean theorem only after those links.
+

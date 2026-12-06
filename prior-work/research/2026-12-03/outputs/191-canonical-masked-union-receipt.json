@@ -1,0 +1,411 @@
+{
+  "J_ge_one": false,
+  "J_minus_one": "-610364863223/1505806848000",
+  "averages": {
+    "J": "895441984777/1505806848000",
+    "holes": "6714160899073/16563875328000",
+    "masked_discard": "702830405801/1380322944000",
+    "overlap": "8999/1011225600",
+    "retained_union": "3111537493/36404121600",
+    "stage_sum": "3111861457/36404121600"
+  },
+  "canonical_result_sha256": "acfd698de6a5bdcb432c4938306ec1f1896256a1533cdff6edd4705112a9b340",
+  "fixture_sha256": "c1ab082debb3cb2ef542f152ea76a0ef15dbdd78da23703604cff33c369fbeea",
+  "leaves": [
+    {
+      "J": "1010241931/1540539000",
+      "discarded": 52,
+      "holes": "530310719/1540539000",
+      "leaf": 2,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "7012892473/12324312000",
+      "overlap": "1/112860",
+      "raw_holes": 36969,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "2173030297/3361176000",
+      "discarded": 48,
+      "holes": "13069930333/36972936000",
+      "leaf": 5,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "940736561/1680588000",
+      "overlap": "1/112860",
+      "raw_holes": 38021,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "1408526704289/2218376160000",
+      "discarded": 27,
+      "holes": "809865671911/2218376160000",
+      "leaf": 7,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "6/475",
+        "743/273600",
+        "521/160512"
+      ],
+      "masked_discard": "306793069691/554594040000",
+      "overlap": "1/136800",
+      "raw_holes": 48436,
+      "retained_mixed": 41,
+      "retained_pure": 8,
+      "retained_union": "328021/4012800",
+      "shape": [
+        19,
+        5,
+        10,
+        12,
+        15
+      ],
+      "stage_sum": "984151/12038400"
+    },
+    {
+      "J": "24245077079/36972936000",
+      "discarded": 49,
+      "holes": "12728186521/36972936000",
+      "leaf": 8,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "10518974077/18486468000",
+      "overlap": "1/112860",
+      "raw_holes": 37200,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "1010241931/1540539000",
+      "discarded": 52,
+      "holes": "530310719/1540539000",
+      "leaf": 11,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "7012892473/12324312000",
+      "overlap": "1/112860",
+      "raw_holes": 36969,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "511944217/2347488000",
+      "discarded": 15,
+      "holes": "3671166541/4694976000",
+      "leaf": 13,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "151/6080",
+        "1/380",
+        "10847/2675200"
+      ],
+      "masked_discard": "579369749/4694976000",
+      "overlap": "9/535040",
+      "raw_holes": 82450,
+      "retained_mixed": 41,
+      "retained_pure": 11,
+      "retained_union": "11511/121600",
+      "shape": [
+        19,
+        5,
+        8,
+        11,
+        15
+      ],
+      "stage_sum": "253287/2675200"
+    },
+    {
+      "J": "23889243947/36972936000",
+      "discarded": 47,
+      "holes": "13084019653/36972936000",
+      "leaf": 14,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "10341057511/18486468000",
+      "overlap": "1/112860",
+      "raw_holes": 38066,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "188261207549/316910880000",
+      "discarded": 25,
+      "holes": "128651989051/316910880000",
+      "leaf": 16,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "6/475",
+        "743/273600",
+        "521/160512"
+      ],
+      "masked_discard": "81176716237/158455440000",
+      "overlap": "1/136800",
+      "raw_holes": 55187,
+      "retained_mixed": 41,
+      "retained_pure": 8,
+      "retained_union": "328021/4012800",
+      "shape": [
+        19,
+        5,
+        10,
+        12,
+        15
+      ],
+      "stage_sum": "984151/12038400"
+    },
+    {
+      "J": "24245077079/36972936000",
+      "discarded": 49,
+      "holes": "12728186521/36972936000",
+      "leaf": 17,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "10518974077/18486468000",
+      "overlap": "1/112860",
+      "raw_holes": 37200,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "1010241931/1540539000",
+      "discarded": 52,
+      "holes": "530310719/1540539000",
+      "leaf": 20,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "7012892473/12324312000",
+      "overlap": "1/112860",
+      "raw_holes": 36969,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "298846831/796723200",
+      "discarded": 17,
+      "holes": "1493643667/2390169600",
+      "leaf": 22,
+      "marginal_stage_masses": [
+        "0",
+        "1/19",
+        "1/76",
+        "2809/369360",
+        "128771/47278080"
+      ],
+      "masked_discard": "200982671/672235200",
+      "overlap": "1/164160",
+      "raw_holes": 83264,
+      "retained_mixed": 41,
+      "retained_pure": 9,
+      "retained_union": "719687/9455616",
+      "shape": [
+        19,
+        6,
+        9,
+        10,
+        16
+      ],
+      "stage_sum": "3598723/47278080"
+    },
+    {
+      "J": "24084799307/36972936000",
+      "discarded": 48,
+      "holes": "12888464293/36972936000",
+      "leaf": 23,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "10438835191/18486468000",
+      "overlap": "1/112860",
+      "raw_holes": 37401,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    },
+    {
+      "J": "1385245241363/2218376160000",
+      "discarded": 26,
+      "holes": "833147134837/2218376160000",
+      "leaf": 25,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "6/475",
+        "743/273600",
+        "521/160512"
+      ],
+      "masked_discard": "601945407919/1109188080000",
+      "overlap": "1/136800",
+      "raw_holes": 50444,
+      "retained_mixed": 41,
+      "retained_pure": 8,
+      "retained_union": "328021/4012800",
+      "shape": [
+        19,
+        5,
+        10,
+        12,
+        15
+      ],
+      "stage_sum": "984151/12038400"
+    },
+    {
+      "J": "24245077079/36972936000",
+      "discarded": 49,
+      "holes": "12728186521/36972936000",
+      "leaf": 26,
+      "marginal_stage_masses": [
+        "0",
+        "6/95",
+        "3/190",
+        "25/6156",
+        "613/164160"
+      ],
+      "masked_discard": "10518974077/18486468000",
+      "overlap": "1/112860",
+      "raw_holes": 37200,
+      "retained_mixed": 41,
+      "retained_pure": 10,
+      "retained_union": "469861/5417280",
+      "shape": [
+        19,
+        5,
+        9,
+        11,
+        15
+      ],
+      "stage_sum": "42719/492480"
+    }
+  ],
+  "period": 11486475,
+  "pure_ternary": [
+    [
+      3,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      27,
+      4
+    ]
+  ],
+  "raw_holes": 655776,
+  "rows": 191
+}

@@ -1,0 +1,136 @@
+{
+  "cases": [
+    {
+      "case": [
+        9,
+        1,
+        513
+      ],
+      "checked_periods": 162,
+      "represented_label_assignments": 119750400,
+      "physical_axis_assignments_by_geometry": [
+        [
+          0,
+          1814400
+        ],
+        [
+          1,
+          604800
+        ],
+        [
+          2,
+          259200
+        ],
+        [
+          3,
+          86400
+        ],
+        [
+          4,
+          3888000
+        ]
+      ],
+      "min_margin": 481348625757203381
+    },
+    {
+      "case": [
+        9,
+        1,
+        520
+      ],
+      "checked_periods": 162,
+      "represented_label_assignments": 119750400,
+      "physical_axis_assignments_by_geometry": [
+        [
+          0,
+          1814400
+        ],
+        [
+          1,
+          950400
+        ],
+        [
+          2,
+          3888000
+        ]
+      ],
+      "min_margin": 84393088307581315
+    },
+    {
+      "case": [
+        21,
+        1,
+        240
+      ],
+      "checked_periods": 162,
+      "represented_label_assignments": 119750400,
+      "physical_axis_assignments_by_geometry": [
+        [
+          0,
+          1814400
+        ],
+        [
+          1,
+          950400
+        ],
+        [
+          2,
+          3888000
+        ]
+      ],
+      "min_margin": 84393088307581315
+    },
+    {
+      "case": [
+        21,
+        1,
+        247
+      ],
+      "checked_periods": 162,
+      "represented_label_assignments": 119750400,
+      "physical_axis_assignments_by_geometry": [
+        [
+          0,
+          1814400
+        ],
+        [
+          1,
+          259200
+        ],
+        [
+          2,
+          604800
+        ],
+        [
+          3,
+          86400
+        ],
+        [
+          4,
+          3888000
+        ]
+      ],
+      "min_margin": 481348625757203381
+    }
+  ],
+  "worst_ratio": "1914315/675704",
+  "fresh": {
+    "primes": [
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47
+    ],
+    "subsets": 2048,
+    "positive_subsets": 2048,
+    "full": "16878617661516263/15697461615598362600",
+    "minimum": "16878617661516263/15697461615598362600",
+    "all_positive": true
+  }
+}

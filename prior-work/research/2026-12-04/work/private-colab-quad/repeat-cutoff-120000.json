@@ -1,0 +1,730 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\scan_repeat_cutoff.py",
+  "sha256": "bb3ea17b8304420661f70630d293e5120c07f27cb48e5f7715a8e88c7f8f4061",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\scan_repeat_cutoff.py"
+  ],
+  "exit_code": 0,
+  "prior_cases_sha256": "c0f0d5abbb288842b7be4b03f8b21a65072c65851ddc4eee37ca7f514cdcd51c",
+  "archive_pins_driver_sha256": "2aa1b534bd0a31fd19cdafa1e333e95b157f4892ba1427df7b9e8357cd2ee6a3",
+  "pinned_sources": {
+    "mixed_separation_certificate.py": "0b3e5b354840c9a7954228596de8005f3d1c391233da7cc5ef835a9f503aebb1",
+    "schedule_and_caps.py": "dd0040d6d50bda443b94b408c1f9d0d2367cb0f2ab43eb4aac6c0226861a3830",
+    "ternary_occupancy.py": "5a5f2555971db411707070578974c0472dfb467e776eddd0a8dda646efdf2f55"
+  },
+  "scope": "Conditional on the archived leaf-sensitive numerical and tail comparison",
+  "cutoff": 120000,
+  "old_occupancy": "846935029196585294745611823716591/903526123500000000000000000000000",
+  "new_occupancy": "1687738631863731744051541157081443/1807052247000000000000000000000000",
+  "remaining": 28,
+  "height_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6,
+    "6": 13,
+    "7": 21,
+    "8": 26,
+    "9": 27
+  },
+  "height_budget_floor_1e18": {
+    "2": 249759941887856948,
+    "3": 141640425798039184,
+    "4": 94229517159704036,
+    "5": 76277399067134371,
+    "6": 69677048905799149,
+    "7": 67310713181694580,
+    "8": 66475692955403781,
+    "9": 66183398058940708,
+    "10": 66081230801609360
+  },
+  "candidates": [
+    {
+      "cofactors": [
+        35,
+        55
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "281/3080",
+      "first_possible_ternary_height": 2,
+      "first_height_at_new_cutoff": 5,
+      "first_height_slack_floor_1e18": 14208549410617384,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        55,
+        105,
+        165
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        55
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "211/3080",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 1122772893473396,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        165,
+        315,
+        495,
+        945,
+        1485,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "3338/36855",
+      "first_possible_ternary_height": 2,
+      "first_height_at_new_cutoff": 5,
+      "first_height_slack_floor_1e18": 13551371635953271,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        65,
+        105,
+        195
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "1510/22113",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 902307011825308,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        195,
+        315,
+        585,
+        945,
+        1755,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        77
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2083/24640",
+      "first_possible_ternary_height": 2,
+      "first_height_at_new_cutoff": 5,
+      "first_height_slack_floor_1e18": 7567009597971014,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        77,
+        105,
+        231,
+        315
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        77
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "1633/24640",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 9,
+      "first_height_slack_floor_1e18": 83290952109204,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        231,
+        315,
+        693,
+        945,
+        2079,
+        2835,
+        6237,
+        8505,
+        18711,
+        25515
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        85
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "1886/23205",
+      "first_possible_ternary_height": 2,
+      "first_height_at_new_cutoff": 5,
+      "first_height_slack_floor_1e18": 4331994753445562,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        85,
+        105,
+        255,
+        315,
+        765
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        91
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "344/4095",
+      "first_possible_ternary_height": 2,
+      "first_height_at_new_cutoff": 5,
+      "first_height_slack_floor_1e18": 7038920314758780,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        91,
+        105,
+        273,
+        315
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        91
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "116/1755",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 10,
+      "first_height_slack_floor_1e18": 13093351986596,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        273,
+        315,
+        819,
+        945,
+        2457,
+        2835,
+        7371,
+        8505,
+        22113,
+        25515,
+        66339,
+        76545,
+        199017,
+        229635
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        95
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "258/3325",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 5,
+      "first_height_slack_floor_1e18": 680569625087987,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        95,
+        105,
+        285,
+        315,
+        855,
+        945,
+        2565,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        115
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2287/30590",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 4881115415068534,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        115,
+        315,
+        345
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        119
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "592/7735",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 6648495010397465,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        119,
+        315,
+        357
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        133
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "137/1862",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 3698169963291384,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        133,
+        315,
+        399,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        143
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "799/10920",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 3290987623881215,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        143,
+        315,
+        429,
+        945,
+        1287
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        145
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "8734/121975",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 1731610515202795,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        145,
+        315,
+        435,
+        945,
+        1305
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        155
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "21814/310695",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 340928906648286,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        155,
+        315,
+        465,
+        945,
+        1395,
+        2835,
+        4185,
+        8505
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        161
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "17449/244720",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 6,
+      "first_height_slack_floor_1e18": 1429499478264045,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        161,
+        315,
+        483,
+        945,
+        1449
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        175
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "12/175",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 1198035838937438,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        175,
+        315,
+        525,
+        945,
+        1575,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        185
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "186/2765",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 8,
+      "first_height_slack_floor_1e18": 773243741331710,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        185,
+        315,
+        555,
+        945,
+        1665,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        187
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "46771/680680",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 1338648801628044,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        187,
+        315,
+        561,
+        945,
+        1683,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        203
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "671/9758",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 1390522161508559,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        203,
+        315,
+        609,
+        945,
+        1827,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        205
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "3474/51695",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 8,
+      "first_height_slack_floor_1e18": 705681964232319,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        205,
+        315,
+        615,
+        945,
+        1845,
+        2835,
+        5535
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        209
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "15671/234080",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 8,
+      "first_height_slack_floor_1e18": 451100073829132,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        209,
+        315,
+        627,
+        945,
+        1881,
+        2835,
+        5643,
+        8505
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        215
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "57086/858375",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 8,
+      "first_height_slack_floor_1e18": 8770171166109,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        215,
+        315,
+        645,
+        945,
+        1935,
+        2835,
+        5805,
+        8505,
+        17415,
+        25515,
+        52245,
+        76545,
+        156735,
+        229635
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        217
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "14011/207130",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 270964364779117,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        217,
+        315,
+        651,
+        945,
+        1953,
+        2835,
+        5859,
+        8505
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        221
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "185942/2714985",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 1113987041296608,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        221,
+        315,
+        663,
+        945,
+        1989,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        247
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "742/11115",
+      "first_possible_ternary_height": 4,
+      "first_height_at_new_cutoff": 8,
+      "first_height_slack_floor_1e18": 260595792787627,
+      "necessary_actual_moduli_at_first_height": [
+        35,
+        105,
+        247,
+        315,
+        741,
+        945,
+        2223,
+        2835,
+        6669,
+        8505
+      ]
+    },
+    {
+      "cofactors": [
+        55,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "31283/463320",
+      "first_possible_ternary_height": 3,
+      "first_height_at_new_cutoff": 7,
+      "first_height_slack_floor_1e18": 146778262695097,
+      "necessary_actual_moduli_at_first_height": [
+        55,
+        65,
+        165,
+        195,
+        495,
+        585,
+        1485,
+        1755,
+        4455,
+        5265,
+        13365,
+        15795
+      ]
+    }
+  ],
+  "elapsed_seconds": 46.4896047000002
+}

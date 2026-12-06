@@ -1,0 +1,14 @@
+{
+  "private_coefficient_models": 26,
+  "strict": 20,
+  "barriers": 6,
+  "refined_accepted": 16,
+  "identical_certificates": 26,
+  "public_anchor_weights_replayed": 6,
+  "public_phase_pairs_per_weight": 6237,
+  "public_grid_worst": {
+    "uniform": "4879/1682",
+    "root_1_to_2": "1925/709"
+  },
+  "payload_sha256": "ad4a3d9c21909e91aea1b9b99aa4b67a536eed82dee7f932e9942fd2542d7b31"
+}

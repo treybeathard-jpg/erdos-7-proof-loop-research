@@ -1,0 +1,52 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\later_bare_anchors.py",
+  "sha256": "ea3b91e236b6d86a926127331c6a20cfd9093137f26a4076b600ac2aed3e5796",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\later_bare_anchors.py"
+  ],
+  "exit_code": 0,
+  "known_19_control_exact": true,
+  "cases": [
+    {
+      "prime": 23,
+      "bare_at_most": 2,
+      "raw_upper": "16003355120864805294459766699/15911850000000000000000000000",
+      "missing_slot_uppers": {
+        "187": "47492306314491590715808100437/47735550000000000000000000000",
+        "221": "206335011712503145775031469597/206854050000000000000000000000"
+      },
+      "minimum_kernel_upper": "30102769470848059968286115529836021171/30163551841285720000000000000000000000",
+      "normalized_kernel_upper": "300914813720887802135161163249930721327/301635518412857200000000000000000000000",
+      "strict_in_every_mixed_slot_branch": true
+    },
+    {
+      "prime": 29,
+      "bare_at_most": 0,
+      "raw_upper": "1871099997445993756527044053/1860615000000000000000000000",
+      "missing_slot_uppers": {
+        "187": "553790859915777883459111943/556696008000000000000000000",
+        "221": "410114328568028930414804133059/411195915000000000000000000000"
+      },
+      "minimum_kernel_upper": "131984701769884522067531350673188862651/132266417031584550000000000000000000000",
+      "normalized_kernel_upper": "26387035973834728077389851571951854993/26453283406316910000000000000000000000",
+      "strict_in_every_mixed_slot_branch": true
+    },
+    {
+      "prime": 31,
+      "bare_at_most": 0,
+      "raw_upper": "37350133491933474472433187303/36984230000000000000000000000",
+      "missing_slot_uppers": {
+        "187": "5653193311795196402919206358371/5658587190000000000000000000000",
+        "221": "8186864677999610147909915220213/8173514830000000000000000000000"
+      },
+      "minimum_kernel_upper": "1053833223959004911407952680437643440603/1051646168341551640000000000000000000000",
+      "normalized_kernel_upper": "2633596493431894433583710857406796989907/2629115420853879100000000000000000000000",
+      "strict_in_every_mixed_slot_branch": false
+    }
+  ]
+}

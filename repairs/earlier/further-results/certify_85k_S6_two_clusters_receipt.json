@@ -1,0 +1,37 @@
+{
+  "script_path": "C:\\Users\\researcher\\.gemini\\antigravity-cli\\brain\\bc70f1e7-a8b7-4fdc-957a-69c2e5ec55eb\\scratch\\certify_85k_S6_two_clusters.py",
+  "script_sha256": "ae480b747a0a81b60f72b74700fc334ea2492ffcf35649fda62eaf8c4e152b93",
+  "engine_sha256": "9f67808e419a1b004ede3abeb6d4efa149966c9313dfe8380c4522bc23a393c6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.17",
+  "pinned_sources": {
+    "check_s4_saturated_rolling.py": "7539403a82516cdea2a37c662623c256751b1b34fff702eca3754e8e7c95ca27",
+    "s4-k4-late-refined.json": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+    "check-donor-221-branch-native.py": "97a89e2c04eb69f0942f3dc23290b59ccc291a0efef0df700948f3a1a3b40cd7",
+    "hosted-root-balance.py": "3594025c1ecd894b2134aa73cc595d630bb44b5a5664899463f058fd8b77daf3"
+  },
+  "prefix": 85000,
+  "limit": 300000,
+  "results": {
+    "S6_two_clusters": {
+      "prefix": 85000,
+      "description": "((4,), (1,1,1,1), (1,1,1,1), (1,1,1,1)) + p in {23,29} balanced",
+      "balanced_primes_ge19": [
+        19,
+        23,
+        29
+      ],
+      "u_roll_exact": "404263651449844409011/400000000000000000000",
+      "u_roll_float": 1.010659128624611,
+      "b44_float": 1.0001003161424864,
+      "b43_float": 0.999376756248254,
+      "b34_float": 0.9941382410033798,
+      "b33_float": 0.9934146811091474,
+      "u_eff_exact": "1270816035613896152788585567646678541/1270688565038750000000000000000000000",
+      "u_eff_float": 1.0001003161424864,
+      "killed": false,
+      "mono_ok": false
+    }
+  },
+  "elapsed_seconds": 3405.51
+}

@@ -1,0 +1,26 @@
+{
+  "label": "Native advisory verification",
+  "source_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\PhysicalCRT.lean",
+  "source_sha256": "18b77d6737a29b78c8905b81fc388b8bcd6241dde5f8de237e285b42014142d9",
+  "working_directory": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs",
+  "command": "C:/Users/researcher/.elan/toolchains/leanprover--lean4---v4.34.0/bin/lean.exe --trust=0 PhysicalCRT.lean",
+  "executable_version": "4.34.0",
+  "environment": "LEAN_PATH=workspace/work followed by the pinned mathlib workspace package .lake/build/lib/lean paths",
+  "dependency_object": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\CoverCRTProjection.olean",
+  "dependency_sha256": "aabfd08674229de7a2bbad125d1172c7ddb79cf94a68090d05358b2c270d19e6",
+  "exit_code": 0,
+  "output_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\physical-crt-lean.log",
+  "output_sha256": "7114e88f1a30bcef3ba9920ae391339ccbcd5d40e8d3d1c41c835125dcc534dc",
+  "output": [
+    "'PhysicalCRT.hits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PhysicalCRT.pull_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PhysicalCRT.pull_mass' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "control_command": "python -B -I -X utf8 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-physical-crt.py\"",
+  "control_sha256": "3f84f44b4e009dcaac9aaa729dd651b164057718ca8ee44c992d25e4355a5c60",
+  "control_exit": 0,
+  "control_output": [
+    "2520 signed row cylinders and all finite CRT points checked"
+  ],
+  "guest_verdict": null
+}

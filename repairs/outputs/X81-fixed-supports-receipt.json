@@ -1,0 +1,81 @@
+{
+  "old_ratio_upper": "505/164",
+  "number_of_supports": 36,
+  "total_subset_checks": 18432,
+  "strictly_positive": true,
+  "smallest_subset_probability": "13123178287/794231430300",
+  "last_five": [
+    {
+      "primes": [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41
+      ],
+      "minimum_subset_probability": "13123178287/794231430300"
+    },
+    {
+      "primes": [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        43
+      ],
+      "minimum_subset_probability": "14604574619/723633080940"
+    },
+    {
+      "primes": [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        47
+      ],
+      "minimum_subset_probability": "316003222393/11913471454500"
+    },
+    {
+      "primes": [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        53
+      ],
+      "minimum_subset_probability": "92281025411/2700386863020"
+    },
+    {
+      "primes": [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        41,
+        43
+      ],
+      "minimum_subset_probability": "26742101629/930385389780"
+    }
+  ],
+  "command": "python -B -I -X utf8 work/x81_fixed_supports.py",
+  "source_hashes": {
+    "x81_fixed_supports.py": "c938da9a9b6987708c28506929672a73bdf9523e54362c612769517fceab8686",
+    "supports.py": "aa51fa58cb6bf98d0b289968ffe08554cb5ac79435ea0b42e8cd64b6e42023ca",
+    "X81-all-orbits-native.json": "2137d9917a530f14cca4c609fe31cbdc3a6c74365338acc717f9e766d1ecff5b",
+    "Krishiv-eight-prime-supports.json": "4b38b973b4c0253b026f2cdbd79a3fc08bbb219bc7bdb3f83e05d42b98cadd3b"
+  }
+}

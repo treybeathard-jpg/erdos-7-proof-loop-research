@@ -1,0 +1,88 @@
+{
+  "later_receipt_sha256": "db70563a5173eb553f380001c0ecf92c48dc29d0812ce8da61db99c95bf3cee6",
+  "pure17_receipt_sha256": "23bf9bdaaf3d3a50ab94d11d84a6f72df07e3cd544de7f1534ba05c33e345794",
+  "script_sha256": "4a1fc2120fa180da90f7a31005374004ee01e97be2623d02622804e62ccbe512",
+  "status": "exact arithmetic conditional on the combined comparison",
+  "three_bare_17_four_effective_143_four_187_four_221": {
+    "frontier": [
+      {
+        "K_plus_missing_2431": 0,
+        "minimum_usable_slots_of_32": 29,
+        "remaining_slack": "19714990590309611491/2500000000000000000000",
+        "strict_upper_for_one_fewer_slot": "19201144738123304624130802367533/19210915295000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 1,
+        "minimum_usable_slots_of_32": 29,
+        "remaining_slack": "13234772965223665648653/1966250000000000000000000",
+        "strict_upper_for_one_fewer_slot": "19178955658229300294103953668391/19210915295000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 2,
+        "minimum_usable_slots_of_32": 30,
+        "remaining_slack": "21927411662337643719269/3932500000000000000000000",
+        "strict_upper_for_one_fewer_slot": "76788334075926743229848801371401/76843661180000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 3,
+        "minimum_usable_slots_of_32": 30,
+        "remaining_slack": "1086579837139247258827/245781250000000000000000",
+        "strict_upper_for_one_fewer_slot": "76699577756350725909741406574833/76843661180000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 4,
+        "minimum_usable_slots_of_32": 31,
+        "remaining_slack": "2568628625223653712639/786500000000000000000000",
+        "strict_upper_for_one_fewer_slot": "7677208919936026796317439327267/7684366118000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 5,
+        "minimum_usable_slots_of_32": 31,
+        "remaining_slack": "4150504429004290492579/1966250000000000000000000",
+        "strict_upper_for_one_fewer_slot": "38341666439892125321533499238051/38421830590000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 6,
+        "minimum_usable_slots_of_32": 32,
+        "remaining_slack": "3758874589898893407121/3932500000000000000000000",
+        "strict_upper_for_one_fewer_slot": "76755844322793792696499985173939/76843661180000000000000000000000"
+      }
+    ],
+    "maximum_K_plus_missing_2431": 6
+  },
+  "two_effective_143_four_187_four_221": {
+    "frontier": [
+      {
+        "K_plus_missing_2431": 0,
+        "minimum_usable_slots_of_32": 30,
+        "remaining_slack": "781226504295195534543/130000000000000000000000",
+        "strict_upper_for_one_fewer_slot": "118717930824063512939345962199081/118758385460000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 1,
+        "minimum_usable_slots_of_32": 30,
+        "remaining_slack": "347425383547410943317883/72930000000000000000000000",
+        "strict_upper_for_one_fewer_slot": "355710010874310452217500912614403/356275156380000000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 2,
+        "minimum_usable_slots_of_32": 31,
+        "remaining_slack": "256582698185217191757143/72930000000000000000000000",
+        "strict_upper_for_one_fewer_slot": "44502544333592642331738139687661/44534394547500000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 3,
+        "minimum_usable_slots_of_32": 31,
+        "remaining_slack": "55246670941007813398801/24310000000000000000000000",
+        "strict_upper_for_one_fewer_slot": "7407845272309605251111836323301/7422399091250000000000000000000"
+      },
+      {
+        "K_plus_missing_2431": 4,
+        "minimum_usable_slots_of_32": 32,
+        "remaining_slack": "74897327460829688635663/72930000000000000000000000",
+        "strict_upper_for_one_fewer_slot": "355886916865291738489772348405333/356275156380000000000000000000000"
+      }
+    ],
+    "maximum_K_plus_missing_2431": 4
+  }
+}

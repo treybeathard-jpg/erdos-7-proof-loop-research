@@ -1,0 +1,24 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\close_three_bare_17.py",
+  "sha256": "b440be27e7eb99bbdeaa1cd7de141a4caf1c5c6976e3961c402d3dbd8f1f6e97",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\close_three_bare_17.py"
+  ],
+  "exit_code": 0,
+  "inputs": {
+    "S4-pure17-mass-native.jsonl": "23bf9bdaaf3d3a50ab94d11d84a6f72df07e3cd544de7f1534ba05c33e345794",
+    "s4-k4-late-refined.json": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+    "agy-anchor-response.json": "f64462dc0591024166369524a1948571a4f4a5984b868eea3885be5e80a5a7a5"
+  },
+  "stages": 1855,
+  "raw_archived_upper": "2519714990590309611491/2500000000000000000000",
+  "original_saving": "59575131957622725909759280880473/9199555222000000000000000000000000",
+  "retained_history_saving": "1442429960310381193518496732279/176914523500000000000000000000000",
+  "upper": "176867240806126262260241659083121/176914523500000000000000000000000",
+  "gap_below_one": "47282693873737739758340916879/176914523500000000000000000000000"
+}

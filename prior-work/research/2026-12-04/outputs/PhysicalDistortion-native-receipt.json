@@ -1,0 +1,27 @@
+{
+  "label": "Native advisory verification",
+  "project": "C:\\Users\\researcher\\code\\ProofLoop-V3\\lean",
+  "module": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\PhysicalDistortion.lean",
+  "sha256": "2b0d0776926ce655ac836b028da26218b57c7234fb9ea592fcac5de5d810ebdb",
+  "lean_command": "lake env lean --trust=0 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\PhysicalDistortion.lean\"",
+  "lean_exit": 0,
+  "lean_output_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\physical-stage-lean.log",
+  "lean_output_sha256": "2335aee7c1d5ba375ffdb610e7389323c0f722a43715b786e4f4f460b6bba8bd",
+  "lean_output": [
+    "'PhysicalDistortion.stage' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PhysicalDistortion.preserve_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PhysicalDistortion.extend_cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "control_command": "python -B -I -X utf8 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-physical-stage.py\"",
+  "control_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-physical-stage.py",
+  "control_sha256": "1e9d5b5d35de78fe6353ab64af8870d571bc26264668f8c1d391e172bb860ac5",
+  "control_exit": 0,
+  "control_output_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\physical-stage-control.log",
+  "control_output_sha256": "510a6279affd29be92156c1f2c53a49a1b79145ba47ae65b190fbeef616f28b7",
+  "control_output": [
+    "Exact normalized-kernel cases: 12384",
+    "Dependent-axis control: joint=1/2, product of marginals=1/4"
+  ],
+  "source_audit": "pending",
+  "guest_verdict": null
+}

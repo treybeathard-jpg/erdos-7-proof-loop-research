@@ -1,0 +1,88 @@
+{
+  "input": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\S4-221-75cell-colab.json",
+  "sha256": "c813d3217dc2eca0ccf8be7879364c113aacaba63a584c934fcdfe7bda0ef0bd",
+  "count_bounds_verified": 75,
+  "phase_thresholds_verified": 15,
+  "strict_all": 59,
+  "by_cap": {
+    "ordinary": {
+      "excluded": 19,
+      "undecided": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "square": {
+      "excluded": 20,
+      "undecided": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "cube": {
+      "excluded": 20,
+      "undecided": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    }
+  }
+}

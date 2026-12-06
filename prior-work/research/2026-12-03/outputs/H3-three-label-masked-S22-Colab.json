@@ -1,0 +1,292 @@
+{
+  "backend": "Private Google Colab standard CPU, Linux x86_64, Python 3.13.18",
+  "canonical_summary_sha256": "8b3ddf0c76c469d9be4e441111ed3b915febb4e2160f15056319752992d64530",
+  "executed_source_sha256": "fadd6d89081b6b6feadd4398aa4fbbdda267eeedd64fec5e912438d80be81464",
+  "hosted_elapsed_seconds": "0.077",
+  "question_id": "E7-20261203-H3-THREE-LABELS-MASKED-S22",
+  "run_exit": 0,
+  "s22_source_exit_event": 2008,
+  "s22_source_task": 2006,
+  "scoped_session_list": "no active sessions",
+  "stop_exit": 0,
+  "summary": {
+    "discarded_cylinders": {
+      "35": "7/33",
+      "55": "99/776",
+      "65": "13/128"
+    },
+    "excess": "1001246357942177797777374926520311960076765469308521496669137692742417/693827093889671785260629872877202082797396893997000000000000000000000000",
+    "extras_by_label": {
+      "35": 13,
+      "55": 13,
+      "65": 9
+    },
+    "leaves": [
+      {
+        "choices": 16,
+        "leaf": 2,
+        "maximum": "217475/802384",
+        "minimum": "217475/802384",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 5,
+        "maximum": "217475/2407152",
+        "minimum": "217475/2407152",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 7,
+        "maximum": "975/12032",
+        "minimum": "975/12032",
+        "repeating_labels": [
+          65
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 8,
+        "maximum": "217475/2407152",
+        "minimum": "217475/2407152",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 9,
+        "leaf": 11,
+        "maximum": "217475/1203576",
+        "minimum": "217475/1203576",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 2,
+        "leaf": 13,
+        "maximum": "325/12032",
+        "minimum": "325/12032",
+        "repeating_labels": [
+          65
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 14,
+        "maximum": "217475/2407152",
+        "minimum": "217475/2407152",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 3,
+        "leaf": 16,
+        "maximum": "325/6016",
+        "minimum": "325/6016",
+        "repeating_labels": [
+          65
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 17,
+        "maximum": "217475/2407152",
+        "minimum": "217475/2407152",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 9,
+        "leaf": 20,
+        "maximum": "217475/1203576",
+        "minimum": "217475/1203576",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 2,
+        "leaf": 22,
+        "maximum": "325/12032",
+        "minimum": "325/12032",
+        "repeating_labels": [
+          65
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 23,
+        "maximum": "217475/2407152",
+        "minimum": "217475/2407152",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      },
+      {
+        "choices": 3,
+        "leaf": 25,
+        "maximum": "325/6016",
+        "minimum": "325/6016",
+        "repeating_labels": [
+          65
+        ]
+      },
+      {
+        "choices": 4,
+        "leaf": 26,
+        "maximum": "217475/2407152",
+        "minimum": "217475/2407152",
+        "repeating_labels": [
+          35,
+          55
+        ]
+      }
+    ],
+    "live": 14,
+    "mean_min_masked": "7799675/77028864",
+    "official_s22_sha256": "3a0356761fa81844038c59dcb6b83340fbe2f30baaa74d3d6c02e67356042b1c",
+    "period": 3381753375,
+    "phase_choices": 72,
+    "rows": [
+      [
+        3,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        27,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        25,
+        3
+      ],
+      [
+        125,
+        8
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        21,
+        5
+      ],
+      [
+        49,
+        4
+      ],
+      [
+        147,
+        11
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        33,
+        20
+      ],
+      [
+        121,
+        8
+      ],
+      [
+        363,
+        140
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        39,
+        37
+      ],
+      [
+        169,
+        10
+      ],
+      [
+        507,
+        361
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        105,
+        50
+      ],
+      [
+        315,
+        65
+      ],
+      [
+        945,
+        920
+      ],
+      [
+        55,
+        11
+      ],
+      [
+        165,
+        56
+      ],
+      [
+        495,
+        101
+      ],
+      [
+        1485,
+        1136
+      ],
+      [
+        65,
+        52
+      ],
+      [
+        195,
+        157
+      ],
+      [
+        585,
+        457
+      ],
+      [
+        1755,
+        952
+      ]
+    ],
+    "s22_bound": "6438905367115699963789015456977529862157806474172941426512052965904561/7152856638037853456295153328630949307189658701000000000000000000000000",
+    "slack": "713951270922153492506137871653419445031852226827058573487947034095439/7152856638037853456295153328630949307189658701000000000000000000000000",
+    "uncovered_residue": 1015027013
+  }
+}

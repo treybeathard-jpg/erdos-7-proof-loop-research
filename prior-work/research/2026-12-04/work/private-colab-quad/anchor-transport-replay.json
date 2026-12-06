@@ -1,0 +1,36 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\anchor_transport_replay.py",
+  "sha256": "9be82a8aa245c404ec8539fd3c011c21c81621935c2cee6183944e56065a595e",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\anchor_transport_replay.py"
+  ],
+  "base_sha256": "b440be27e7eb99bbdeaa1cd7de141a4caf1c5c6976e3961c402d3dbd8f1f6e97",
+  "raw_upper": "2519714990590309611491/2500000000000000000000",
+  "controls_match": true,
+  "cases": [
+    {
+      "variant": "normalized lower kernel and integer thresholds",
+      "saving": "71350683797085568358985489321889/9199555222000000000000000000000000",
+      "upper": "9200752196057619891236542613078911/9199555222000000000000000000000000",
+      "strict": false
+    },
+    {
+      "variant": "normalized lower kernel and exact thresholds",
+      "saving": "72109425780851985558692600739619/9199555222000000000000000000000000",
+      "upper": "9199993454073853474036835501661181/9199555222000000000000000000000000",
+      "strict": false
+    },
+    {
+      "variant": "normalized lower kernel, exact thresholds and actual stage baselines",
+      "saving": "14453985638888249595292569868221/1839911044400000000000000000000000",
+      "upper": "1839966590332052842323813050611939/1839911044400000000000000000000000",
+      "strict": false
+    }
+  ],
+  "exit_code": 0
+}

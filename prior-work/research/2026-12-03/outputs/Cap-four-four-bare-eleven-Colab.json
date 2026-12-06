@@ -1,0 +1,21 @@
+{
+  "packet": "b11_3_b13_4_delta13_0",
+  "scalar_cutoff": 300000,
+  "joint_future": 16000,
+  "joint_local_cutoff": 3750,
+  "starter_g": "55/38",
+  "outer_delta": "1/2",
+  "tail_beta": 15,
+  "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+  "reference_sha256": "ff1252b6c05a9b5463a2acba6978bdbfc4e604c8d693d535d9090846e890a990",
+  "elapsed_seconds": 75.045,
+  "scalar_with_tail": "5214060182665015104657/5000000000000000000000",
+  "scalar_with_tail_decimal": 1.042812036533003,
+  "joint_credit": "34937841399878551043/625000000000000000000",
+  "joint_credit_decimal": 0.055900546239805685,
+  "upper": "4934557451465986696313/5000000000000000000000",
+  "upper_decimal": 0.9869114902931974,
+  "infinite_tail": "25345581087027804753/10000000000000000000000",
+  "infinite_tail_decimal": 0.0025345581087027804,
+  "strict": true
+}

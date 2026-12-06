@@ -1,0 +1,109 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\integrated_overflow.py",
+  "sha256": "6bb3f06d54970b074c2b0c5b8fba18d4525ab1d897a12cfdd3429a3bd895613c",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\integrated_overflow.py"
+  ],
+  "exit_code": 0,
+  "source_sha256": "88ba2292e3135292a6fad41e29e8fb87b1b4f45dd513ebe4169bf124b91d7933",
+  "records": [
+    {
+      "clean_digits": 5,
+      "23_row_cap": 0,
+      "23_digit_cap": 0,
+      "best_worst_slack": "-98037704693565038755473175151/7187089910000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clean_digits": 6,
+      "23_row_cap": 4,
+      "23_digit_cap": 1,
+      "best_worst_slack": "-98037704693565038755473175151/7187089910000000000000000000000",
+      "relaxed_extremizer": [
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    }
+  ]
+}

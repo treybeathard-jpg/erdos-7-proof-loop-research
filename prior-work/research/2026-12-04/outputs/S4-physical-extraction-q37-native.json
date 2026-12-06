@@ -1,0 +1,22 @@
+{
+  "all_extraction_weight": "59647229741830931534947196539953/3637616732750000000000000000000000",
+  "beta37": "1989135792441469394011/2000000000000000000000",
+  "delta37": "1/4",
+  "exact_finite_virtual_equality": "100276191/21880401400",
+  "extra_stage37_weight": "199462960647797141274501292101/38290702450000000000000000000000",
+  "first_extraction_sha256": "fad43c528a7036a93efc0b7a7aefc52bfad11f629077ee676774b3d21e6e8ca4",
+  "one_retained_singleton_is_insufficient": true,
+  "pure17_sha256": "23bf9bdaaf3d3a50ab94d11d84a6f72df07e3cd544de7f1534ba05c33e345794",
+  "python": "3.13.17",
+  "retained_singleton_weight": "1/8",
+  "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+  "scope": "squarefree marked labels at q=23,29,31,37 and physical masked extraction",
+  "script_sha256": "cff3c06b48dd56fe3720b7ae0d24598bbca308d1d3964dbef10aa3afb50e8ce9",
+  "sharp_decimal": 0.9998562882669897,
+  "sharp_strict_upper": "440088369709982391028186133180987701/440151624662750000000000000000000000",
+  "simple_decimal": 0.9999375973792133,
+  "simple_four_row_mass_floor": "12/605",
+  "simple_strict_upper": "550155197559784361983883876873639591/550189530828437500000000000000000000",
+  "system": "Windows",
+  "two_retained_singletons_meet_threshold": true
+}

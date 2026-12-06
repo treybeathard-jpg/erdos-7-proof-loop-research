@@ -1,0 +1,135 @@
+{
+  "first_axis": {
+    "elapsed_seconds": 99.883,
+    "environment": {
+      "colab_release": "release-colab-external-images_20261202-060054_RC00",
+      "cpus": 2,
+      "job": "E7-20261203-S4-B11-3-JOINT-BELLMAN-delta13",
+      "limit": 300000,
+      "machine": "x86_64",
+      "prefixes": [
+        12000
+      ],
+      "python": "3.13.18",
+      "source_sha256": "d97d21ea267724674511295e32f436134cac618b09f5679e2b7e9c52e97d5df7",
+      "system": "Linux"
+    },
+    "exit_code": 0,
+    "records": [
+      {
+        "suffix_c1": "96910182159066946159/10000000000000000000000",
+        "suffix_c2": "28115016168729920949/2000000000000000000000"
+      },
+      {
+        "approx_total": 1.026343627551671,
+        "c": "1",
+        "c1_upper_rounded": "5131718137758355474121/5000000000000000000000",
+        "c2_upper_rounded": "1142694762660066224417/1000000000000000000000",
+        "chosen_upper_rounded": "5131718137758355474121/5000000000000000000000",
+        "delta13": "0",
+        "envelope_minimum_lower_rounded": "10263436275516710948241/10000000000000000000000",
+        "interval_tested": [
+          "0",
+          "1/2"
+        ],
+        "note": "The envelope lower bound is not a lower bound on covered mass.",
+        "prefix": 12000,
+        "strict": false,
+        "tested_support_points": [
+          "1",
+          "784947532029/500000000000",
+          "1569895064059/1000000000000",
+          "2"
+        ]
+      }
+    ],
+    "runtime_released": true,
+    "stdout_sha256": "83840144da8f14ace83275c40c05d2024bcd3102fd1e399e5b60844ce73539e9"
+  },
+  "optimized": {
+    "elapsed_seconds": 90.815,
+    "environment": {
+      "colab_release": "release-colab-external-images_20261202-060054_RC00",
+      "cpus": 2,
+      "job": "E7-20261203-S4-B11-3-JOINT-BELLMAN",
+      "limit": 300000,
+      "machine": "x86_64",
+      "prefixes": [
+        16000
+      ],
+      "python": "3.13.18",
+      "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+      "source_sha256": "e430ebc07069ac312d44720abf1c5af25c1b61f01041bab6b8ad63a6191e85fb",
+      "system": "Linux"
+    },
+    "exit_code": 0,
+    "records": [
+      {
+        "scalar": "5214060182665015104657/5000000000000000000000",
+        "suffix": {
+          "16000": "63239607205057599571/10000000000000000000000"
+        },
+        "tail": "25345581087027804753/10000000000000000000000"
+      },
+      {
+        "approx_total": 0.9847462351176938,
+        "joint_prefix_upper": "9758877162884851786593/10000000000000000000000",
+        "prefix": 16000,
+        "scalar_prefix_upper": "1292441510721522530847/1250000000000000000000",
+        "seconds": 54.851,
+        "strict": true,
+        "total_upper": "9847462351176937190917/10000000000000000000000"
+      }
+    ],
+    "runtime_released": true,
+    "stdout_sha256": "6fdd17c55afc88d426b8a182d82b84de94a824b5ca38484c8b262c096e74eea5"
+  },
+  "original": {
+    "elapsed_seconds": 600.222,
+    "environment": {
+      "colab_release": "release-colab-external-images_20261202-060054_RC00",
+      "cpus": 2,
+      "job": "E7-20261203-S4-B11-3-JOINT-BELLMAN",
+      "limit": 300000,
+      "machine": "x86_64",
+      "prefixes": [
+        12000,
+        30000
+      ],
+      "python": "3.13.18",
+      "source_sha256": "cf5a3ab7b0080b144358bc33987f901fe6702d202d034208df240eeee35963e7",
+      "system": "Linux"
+    },
+    "exit_code": 0,
+    "records": [
+      {
+        "scalar": "1088038613800766336509/1000000000000000000000",
+        "suffix": {
+          "12000": "73778507205535633719/10000000000000000000000",
+          "30000": "27019672150398744261/10000000000000000000000"
+        },
+        "tail": "578291873838282811/250000000000000000000"
+      },
+      {
+        "approx_total": 1.026343627551671,
+        "joint_prefix_upper": "2541631523339411000521/2500000000000000000000",
+        "prefix": 12000,
+        "scalar_prefix_upper": "10783472975703453811813/10000000000000000000000",
+        "seconds": 71.054,
+        "strict": false,
+        "total_upper": "10263436275516710948243/10000000000000000000000"
+      },
+      {
+        "approx_total": 1.0255025941316196,
+        "joint_prefix_upper": "10204874594212265690763/10000000000000000000000",
+        "prefix": 30000,
+        "scalar_prefix_upper": "10830231016579043882091/10000000000000000000000",
+        "seconds": 481.904,
+        "strict": false,
+        "total_upper": "1281878242664524468433/1250000000000000000000"
+      }
+    ],
+    "runtime_released": true,
+    "stdout_sha256": "9ff7d2d8d7bdaf120d79005f75c064ba17d10e610c0306ed8df8d12e6f8bfef3"
+  }
+}

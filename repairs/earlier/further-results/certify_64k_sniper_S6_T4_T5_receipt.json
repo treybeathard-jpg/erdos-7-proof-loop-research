@@ -1,0 +1,67 @@
+{
+  "script_path": "C:\\Users\\researcher\\.gemini\\antigravity-cli\\brain\\bc70f1e7-a8b7-4fdc-957a-69c2e5ec55eb\\scratch\\local_work_64k\\certify_64k_colab_sniper.py",
+  "script_sha256": "9f67808e419a1b004ede3abeb6d4efa149966c9313dfe8380c4522bc23a393c6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.17",
+  "pinned_sources": {
+    "check_s4_saturated_rolling.py": "7539403a82516cdea2a37c662623c256751b1b34fff702eca3754e8e7c95ca27",
+    "s4-k4-late-refined.json": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+    "check-donor-221-branch-native.py": "97a89e2c04eb69f0942f3dc23290b59ccc291a0efef0df700948f3a1a3b40cd7",
+    "hosted-root-balance.py": "3594025c1ecd894b2134aa73cc595d630bb44b5a5664899463f058fd8b77daf3"
+  },
+  "prefix": 64000,
+  "limit": 300000,
+  "results": {
+    "S6_two_clusters": {
+      "prefix": 64000,
+      "description": "((4,), (1,1,1,1), (1,1,1,1), (1,1,1,1)) + p in {23,29} balanced",
+      "balanced_primes_ge19": [
+        19,
+        23,
+        29
+      ],
+      "u_roll_exact": "1263356954378868613071/1250000000000000000000",
+      "u_roll_float": 1.010685563503095,
+      "b44_float": 1.0001284719774524,
+      "b43_float": 0.9994037145446552,
+      "b34_float": 0.9941655828278047,
+      "b33_float": 0.9934408253950074,
+      "u_eff_exact": "3177129532278566750333988954690566307/3176721412596875000000000000000000000",
+      "u_eff_float": 1.0001284719774524,
+      "killed": false,
+      "mono_ok": false
+    },
+    "T4_169bal_121_22_forces_289_4": {
+      "prefix": 64000,
+      "description": "((2,2), (1,1,1,1), (3,1), ord19)",
+      "balanced_primes_ge19": [],
+      "u_roll_exact": "2020785137234899253169/2000000000000000000000",
+      "u_roll_float": 1.0103925686174495,
+      "b44_float": 0.9990626303374507,
+      "b43_float": 0.9975467980100113,
+      "b34_float": 0.9950181398453194,
+      "b33_float": 0.99350230751788,
+      "u_eff_exact": "286302748874870845162483401131483617/286571372185312500000000000000000000",
+      "u_eff_float": 0.9990626303374507,
+      "killed": true,
+      "mono_ok": true
+    },
+    "T5_22_211_1111": {
+      "prefix": 64000,
+      "description": "((2,2), (2,1,1), (1,1,1,1), ord19)",
+      "balanced_primes_ge19": [],
+      "u_roll_exact": "632121818905815029661/625000000000000000000",
+      "u_roll_float": 1.011394910249304,
+      "b44_float": 0.9991309612533583,
+      "b43_float": 0.9978896696460192,
+      "b34_float": 0.995840540087703,
+      "b33_float": 0.9945992484803639,
+      "u_eff_exact": "4101587104429385503533817360853768349/4105154642875000000000000000000000000",
+      "u_eff_float": 0.9991309612533583,
+      "killed": true,
+      "mono_ok": true
+    }
+  },
+  "fallback_results": {},
+  "elapsed_seconds": 1626.27
+}

@@ -1,0 +1,316 @@
+# Exact Zero-Float Scale-10^30 Computation Specification: V8 (`V4V6HeadClosures` Complete 22-Head Suite)
+
+## 1. Mathematical Definitions & Scope
+This specification defines a deterministic, 100% zero-float integer computation (exact Python `int` and `fractions.Fraction`)
+evaluating the coupled head-and-exterior distortion upper bound across all **22** heads in the complete 22-head bundle:
+- **12 fixed 4-prime heads (`type = "fixed_head"`):** `{3, 5, 7, 11}`, `{3, 5, 7, 13}`, `{3, 5, 7, 17}`, `{3, 5, 7, 19}`,
+  `{3, 5, 7, 23}`, `{3, 5, 11, 23}`, `{3, 5, 11, 29}`, `{3, 5, 11, 31}`, `{3, 5, 13, 19}`, `{3, 5, 13, 23}`,
+  `{3, 5, 17, 19}`, `{3, 5, 17, 23}`;
+- **2 branch-live-box 4-prime heads (`type = "branch_livebox"`, 83 endpoints each):** `{3, 5, 11, 19}`, `{3, 5, 13, 17}`;
+- **1 single-cell `45 = 9*5` live-box 4-prime head (`type = "cell45_livebox"`, 299 endpoints):** `{3, 5, 11, 17}`;
+- **7 variable-size reciprocal-sum transversal heads (`type = "transversal_sigma"`):**
+  `base = [3, 5, 7]` (`p0 = 29, sigma = 21/500`),
+  `base = [3, 5, 11]` (`p0 = 37, sigma = 29/1000`),
+  `base = [3, 5, 13]` (`p0 = 29, sigma = 19/500`),
+  `base = [3, 5, 17]` (`p0 = 29, sigma = 19/500`),
+  `base = [3, 5, 19]` (`p0 = 23, sigma = 6/125`),
+  `base = [3, 5, 23]` (`p0 = 29, sigma = 19/500`),
+  `base = [3, 5]` (`p0 = 29, sigma = 2/25`).
+
+- **Tail Prime-Counting Reference (for `p > N_cut = 2^24`):**
+  Rosser & Schoenfeld (1962), *Approximate formulas for some functions of prime numbers*, Illinois J. Math. 6(1), p. 69,
+  Theorem 2 (3.3)–(3.4) (DOI: `10.1215/ijm/1255631807`), together with Corollary 1 (3.5) and Theorem 1 (3.2) for `x >= 2^22`,
+  and corroborated by the elementary binomial dyadic bound `C(2n, n) < 4^n => pi(2^{k+1}) - pi(2^k) < 2 * 2^k / k` (`k >= 1`),
+  justifying the exact integer assertions in Section 2 Step 1 and the terminal bounds in Step 5.
+
+---
+
+## 2. Exact Directed-Rounding Integer Computation Algorithm (Zero Floats, Scale `S = 10^30`)
+
+### Input JSON Schema (`schedules_v8.json`)
+Load strictly with `parse_float`, `parse_constant`, and `object_pairs_hook` rejecting ANY float literal, `NaN`, `Infinity`,
+or duplicate key. Top-level keys:
+- `"schema"`: `"erdos7_v8_all22_schedules"`
+- `"scale_S"`: integer `1000000000000000000000000000000` (`S = 10^30`)
+- `"B_head"`: integer `60000`
+- `"N_cut"`: integer `16777216` (`2^24`), `"N_cut_exp"`: integer `24`
+- `"theta"`: `[1, 20]` (`th_n = 1`, `th_d = 20`)
+- `"max_k"`: integer `400`
+- `"r_lim"`: integer `9`
+- `"grid_spec"`: `{"exact_up_to": 256, "max_val": 2000000, "ratio_num": 101, "ratio_den": 100}`
+- `"certificates"`: dict of 22 certificate entries keyed by tag (`V8_*`):
+  * For `type in {"fixed_head", "branch_livebox", "cell45_livebox"}`:
+    `{"type": <str>, "head_primes": [3, 5, p1, p2], "head_schedule": [[p, gn, gd], ...]}`
+  * For `type == "transversal_sigma"`:
+    `{"type": "transversal_sigma", "base_primes": [...], "p0": <int>, "sigma": [sn, sd], "head_schedule": [[p, gn, gd], ...]}`
+
+Define integer ceiling division `ceil_div(n, d) := -((-n) // d)` for `d > 0`.
+
+Build integer grid `G = [g_0, ..., g_{R-1}]`:
+- Start with `G = [1, 2, ..., exact_up_to]`, `cur = exact_up_to`.
+- While `cur < max_val`: set `nxt = ceil_div(cur * ratio_num, ratio_den)`; if `nxt == cur`: `nxt += 1`; append `nxt`; `cur = nxt`.
+- Let `R = len(G)` and `g_max = G[-1]`.
+
+### Step 1: Global Structural, Transversal, & Terminal Assertions
+Assert:
+1. `N_cut == (1 << N_cut_exp)` and `N_cut_exp == 24` and `0 < th_n < th_d`.
+2. `max_k < (1 << r_lim)`.
+3. `g_max > B_head`.
+4. `10 * (3520 ** 64) <= 37 * (3449 ** 64)`.
+5. `10 * 2 * (7 * N_cut^2 - 2 * N_cut + 1) * N_cut <= 142 * ((N_cut - 1) ** 3)`.
+6. Exact global transversal coverage inequalities:
+   - `Fr(1, 29 - 2) < Fr(21, 500)`
+   - `Fr(1, 37 - 2) < Fr(29, 1000)`
+   - `Fr(1, 29 - 2) < Fr(19, 500)`
+   - `Fr(1, 23 - 2) < Fr(6, 125)`
+   - `Fr(1, 29 - 2) + Fr(1, 31 - 2) < Fr(2, 25)`.
+
+### Step 2: Inlined Exact-Q Helpers
+
+#### Helper 2A: Exact Rational Exponential Bounds
+- `exp_upper_rational(x, N)`: assert `Fr(0) <= x < Fr(N + 1)`; compute `s = sum_{k=0}^N x^k / k!` with `term = x^N / N!`;
+  return `s + term * (x / Fr(N + 1)) * Fr(N + 1, N + 1 - x)`.
+- `exp_neg_upper_rational(lam, M = 7)`: assert `Fr(0) <= lam <= Fr(1)`;
+  return `sum_{n=0}^{2*M} ((-lam)^n / n!)` (even-order alternating Taylor upper bound).
+
+#### Helper 2B: `exact_L_H_fixed(head_primes)` (`head_primes = [3, 5, p1, p2]`)
+Let `other = [5, p1, p2]`, `s = [Fr(1, p - 2) for p in other]`, `pair_s = {(0,1): s[0]*s[1], (0,2): s[0]*s[2], (1,2): s[1]*s[2]}`,
+`trip_s = s[0]*s[1]*s[2]`.
+Assert 3-factor disc monotonicity: for each `l in {0, 1, 2}` and `{o0, o1} = {0, 1, 2} \ {l}`,
+`(1 - 2*s[o0]) * (1 - 2*s[o1]) >= 3 * s[o0] * s[o1]`.
+Let `sum_s = sum(s)` and `non3 = sum(pair_s.values()) + trip_s`:
+- `c0 = Fr(3, 5) * sum_s + Fr(8, 5) * non3`
+- `c1 = Fr(9, 11) * sum_s + Fr(20, 11) * non3`
+- Case-2 vertices `MOD9_V3`:
+  * `(M3_s = 1/2, q = [2/9, 2/9, 2/9, 2/9, 1/9])`
+  * `(M3_s = 1/2, q = [2/9, 2/9, 1/9, 2/9, 2/9])`
+  * `(M3_s = 5/9, q = [1/5, 1/5, 1/5, 1/5, 1/5])`
+- For each `(M3_s, q)` in `MOD9_V3`, let `c3 = Fr(1, 18) / M3_s`, `pR = q[0]+q[1]+q[2]`, `pB = q[3]+q[4]`,
+  `base = c3*sum_s + c3*sum(pair_s.values()) + trip_s*(1 + max(pR, pB) + max(q) + c3)`.
+  Loop over all `xb in {0, 1}^3` and `yc in {0..4}^3`:
+  set `cov[i][j] = (s[j] if xb[j] == (0 if i < 3 else 1) else 0) + (s[j] if yc[j] == i else 0)` for `i in 0..4, j in 0..2`;
+  assert `cov[i][j] < Fr(1)` for all `i, j`;
+  compute:
+    `v12  = sum_{i=0}^4 q[i] * (1 - (1 - cov[i][0])*(1 - cov[i][1])*(1 - cov[i][2]))`
+    `disc = sum_{(j1,j2), l=3-j1-j2} pair_s[(j1,j2)] * (`
+              `sum_{i=0}^4 q[i]*(1 - cov[i][l])`
+            `+ max(sum_{i in (0,1,2)} q[i]*(1 - cov[i][l]), sum_{i in (3,4)} q[i]*(1 - cov[i][l]))`
+            `+ max_{i in 0..4} q[i]*(1 - cov[i][l]) )`
+  Take `b2 = max(v12 + disc + base)` over all `3 * 8 * 125` configs.
+- Return `L_H = max(c0, c1, b2)`; assert `Fr(0) <= L_H < Fr(1)`.
+
+#### Helper 2C: `exact_L_H_transversal(base_primes, sigma)`
+Assert `Fr(0) <= sigma <= Fr(1, 2)` and let `ex1 = exp_upper_rational(sigma, 14) - Fr(1)`.
+- If `base_primes == [3, 5]`:
+  `s0 = Fr(1, 3)`, `ex2 = ex1 - sigma`, `rem_non3 = s0*ex1 + ex2`, `sum_s = s0 + sigma`,
+  `c0 = Fr(3, 5)*sum_s + Fr(8, 5)*rem_non3`, `c1 = Fr(9, 11)*sum_s + Fr(20, 11)*rem_non3`.
+  Over `(M3_s, q) in MOD9_V3`, `xb in {0, 1}^2`, `yc in {0..4}^2` (`c3 = (1/18)/M3_s`, `pR = q[0]+q[1]+q[2]`, `pB = q[3]+q[4]`,
+  `base = c3*sum_s + rem_non3*(1 + max(pR, pB) + max(q) + c3)`):
+    `a0 = (s0 if xb[0] == br else 0) + (s0 if yc[0] == i else 0)`
+    `a1 = (sigma if xb[1] == br else 0) + (sigma if yc[1] == i else 0)` (`br = 0 if i < 3 else 1`)
+    assert `a0 < 1` and `a1 < 1`;
+    `v12 = sum_{i=0}^4 q[i] * (a0 + (1 - a0)*a1)`.
+  Take `b2 = max(v12 + base)` and return `L_H = max(c0, c1, b2)`; assert `Fr(0) <= L_H < Fr(1)`.
+- If `base_primes == [3, 5, p1]` (`p1 >= 7`):
+  `s0 = Fr(1, 3)`, `s1 = Fr(1, p1 - 2)`, `rem_non3 = s0*s1 + ((1 + s0)*(1 + s1)*ex1 - sigma)`, `sum_s = s0 + s1 + sigma`,
+  `c0 = Fr(3, 5)*sum_s + Fr(8, 5)*rem_non3`, `c1 = Fr(9, 11)*sum_s + Fr(20, 11)*rem_non3`.
+  Over `(M3_s, q) in MOD9_V3`, `xb in {0, 1}^3`, `yc in {0..4}^3` (`base = c3*sum_s + rem_non3*(1 + max(pR, pB) + max(q) + c3)`):
+    `a0 = (s0 if xb[0] == br else 0) + (s0 if yc[0] == i else 0)`
+    `a1 = (s1 if xb[1] == br else 0) + (s1 if yc[1] == i else 0)`
+    `a2 = (sigma if xb[2] == br else 0) + (sigma if yc[2] == i else 0)`
+    assert `a0 < 1`, `a1 < 1`, `a2 < 1`;
+    `v12 = sum_{i=0}^4 q[i] * (1 - (1 - a0)*(1 - a1)*(1 - a2))`.
+  Take `b2 = max(v12 + base)` and return `L_H = max(c0, c1, b2)`; assert `Fr(0) <= L_H < Fr(1)`.
+
+#### Helper 2D: `max_L_subcase_exact(p1, p2, M3_s, q, vR, vB, y5_mode, w0)`
+Identical 3-factor `v12 + disc + base` formula on `s = [1/3, 1/(p1 - 2), 1/(p2 - 2)]` (asserting 3-factor disc monotonicity `>=`):
+- `y5_mode == "UNSPLIT"` (assert `w0 == 0`): `(y5m, None, Fr(1, 3), Fr(0))` for `y5m in 0..4`.
+- `y5_mode == "B"` (assert `w0 == 0`): `(y5m, y5h, Fr(4, 15), Fr(1, 15))` for `y5m in (3, 4), y5h in 0..4`.
+- `y5_mode == "R0"` (assert `0 <= w0 <= 4/15`): `(0, y5h, w0, Fr(1, 15))` for `y5h in 0..4`.
+For every `(y5m, y5h, w_main, w_hi)` and `(y1, y2) in {0..4}^2`:
+- `cov[i][j] = vR[j] if i < 3 else vB[j]`; add `w_main` to `cov[y5m][0]`, add `w_hi` to `cov[y5h][0]` (if `y5h is not None`),
+  add `s[1]` to `cov[y1][1]`, add `s[2]` to `cov[y2][2]`.
+- Assert `cov[i][j] < Fr(1)` for EVERY `i, j` and track global `max_cov`.
+- Compute `v12 + disc + base`; take maximum `L_v`; assert `Fr(0) <= L_v < Fr(1)`; return `(L_v, max_cov)`.
+
+#### Helper 2E: `exact_exc_fixed(head_primes, max_k, c3_cap)`
+- Initialize `pmf = {1: Fr(1)}`, `e1_tot = Fr(1)`, `e3_tot = Fr(1)`.
+- For each `p in head_primes`:
+  * `cp = c3_cap` if `p == 3` else `Fr(p - 1, p - 2)`; assert `Fr(0) < cp <= Fr(p)`.
+  * `e1_tot *= Fr(1) + cp / Fr(p - 1)`
+  * `e3_tot *= Fr(1) + cp * Fr(7*p*p - 2*p + 1, (p - 1)**3)`
+  * `pp = {}`, `rem = Fr(1)`, `p_pow = p`:
+    for `a in 0 .. max_k - 1`: `tn = min(Fr(1), cp / Fr(p_pow))`, `pp[1 + a] = rem - tn`, `rem = tn`, `p_pow *= p`.
+  * Convolve `pmf` with `pp` keeping ALL `nv = v * mu <= max_k`.
+- Compute `exc[k] = e1_tot - Fr(k) + sum_{m < k} (k - m)*pmf[m]` for `k = 0 .. max_k + 1`; assert `exc[k] >= 0`.
+- Return `(exc, e1_tot, e3_tot)`.
+
+#### Helper 2F: `exact_exc_transversal(base_primes, p0, sigma, max_k, r_lim)`
+- Assert `max_k < (1 << r_lim)`.
+- `lam = sigma * Fr(p0 - 1, p0)`.
+- `e1_T_ub = exp_upper_rational(sigma, 14)`.
+- `e3_T_ub = exp_upper_rational(sigma * Fr(7*p0*p0 - 2*p0 + 1, (p0 - 1)**2), 16)`.
+- `e_neg_ub = exp_neg_upper_rational(lam, 7)`.
+- Form `pz[1 + a] = Fr(p0 - 1, p0) / Fr(p0 ** (a - 1))` for `a = 1 .. max_k - 1`.
+- Initialize `pmf_T = {1: e_neg_ub}`, `cur = {1: Fr(1)}`, `w = e_neg_ub`.
+- For `r = 1 .. r_lim - 1`:
+  `w = w * lam / Fr(r)`; convolve `cur` with `pz` keeping ALL `nv = v * mu <= max_k` to get next `cur`;
+  add `w * pr` to `pmf_T[v]` for each `(v, pr)` in `cur`.
+- Starting from `pmf = pmf_T`, `e1_tot = e1_T_ub`, `e3_tot = e3_T_ub`, convolve with each `p in base_primes`
+  (using `cp = Fr(p - 1, p - 2)`, `e1_tot *= Fr(1) + cp / Fr(p - 1)`, `e3_tot *= Fr(1) + cp * Fr(7*p*p - 2*p + 1, (p - 1)**3)`,
+  and `pp[1+a]` for `a = 0 .. max_k - 1` keeping all `nv <= max_k`).
+- Compute `exc[k] = e1_tot - Fr(k) + sum_{m < k} (k - m)*pmf[m]` for `k = 0 .. max_k + 1`; assert `exc[k] >= 0`.
+- Return `(exc, e1_tot, e3_tot)`.
+
+#### Helper 2G: `exact_exc_cell45_livebox(rest=[5, p1, p2], M3_s, q, vR, vB, w0, max_k, e3_0_ref, L_v)`
+Used for BOTH `branch_livebox` (`w0 = 0`) and `cell45_livebox` (`w0 in {0, 4/15}`):
+- Let `qR = q[0]+q[1]+q[2]`, `qRcut = q[1]+q[2]`, `qB = q[3]+q[4]`, `qmax = max(q)`, `c3_cap = Fr(1)/M3_s`, `p_hi5 = Fr(4, 15)`.
+- Assert `sum(q) == 1`, `qR > qRcut > qmax > c3_cap / 27`, `qB > qmax > c3_cap / 27`, `0 <= w0 <= 4/15`.
+- `tR_cut = 1 - vR[0] - w0`, `tR_top = 1 - vR[0]`, `tB_top = 1 - vB[0]`; assert `tR_cut > p_hi5` and `tB_top > p_hi5`.
+- Exact 5-zone lengths:
+  `len_A = min(tR_cut, tB_top)`, `len_B = max(0, min(tR_top, tB_top) - tR_cut)`,
+  `len_C = max(0, tR_cut - tB_top)`, `len_D = max(0, tR_top - max(tB_top, tR_cut))`,
+  `len_E = max(0, tB_top - tR_top)`.
+- Assert `len_A >= p_hi5`, `len_A + len_C == tR_cut`, `len_B + len_D == w0`, `len_A + len_B + len_E == tB_top`.
+- Exact closed-form `M_br0`, `E1_br0`, and `E3_br0`:
+  * `M_br0 = (qR * tR_top - q[0] * w0) * (1 - vR[1]) * (1 - vR[2]) + qB * tB_top * (1 - vB[1]) * (1 - vB[2])`.
+  * `phi1(qb) = 2*qb + min(qb, qmax) + c3_cap/18`, `pair1(qa, qb) = phi1(max(qa, qb)) + min(qa, qb)`.
+  * With `cp1 = Fr(p1 - 1, p1 - 2)`, `cp2 = Fr(p2 - 1, p2 - 2)`:
+    `e12_R = (cp1 - vR[1])*(cp2 - vR[2])`, `e12_B = (cp1 - vB[1])*(cp2 - vB[2])`,
+    `e12_RB = (cp1 - max(vR[1], vB[1]))*(cp2 - max(vR[2], vB[2]))`,
+    `e12_Ro = e12_R - e12_RB`, `e12_Bo = e12_B - e12_RB`.
+  * `E1_br0 = (len_A + 1/3)*(e12_RB*pair1(qR, qB) + e12_Ro*phi1(qR) + e12_Bo*phi1(qB))`
+           `+ len_B*(e12_RB*pair1(qRcut, qB) + e12_Ro*phi1(qRcut) + e12_Bo*phi1(qB))`
+           `+ len_C*e12_R*phi1(qR) + len_D*e12_R*phi1(qRcut) + len_E*e12_B*phi1(qB)`.
+  * With `e3_jump(p) = Fr(p - 1, p - 2)*Fr(7*p*p - 2*p + 1, (p - 1)**3)`, `phi3(qb) = 8*qb + 19*min(qb, qmax) + c3_cap*Fr(101, 36)`,
+    `pair3(qa, qb) = phi3(max(qa, qb)) + min(qa, qb)`,
+    `e3_12_R = (1 - vR[1] + e3_jump(p1))*(1 - vR[2] + e3_jump(p2))`,
+    `e3_12_B = (1 - vB[1] + e3_jump(p1))*(1 - vB[2] + e3_jump(p2))`,
+    `e3_12_RB = (1 - max(vR[1], vB[1]) + e3_jump(p1))*(1 - max(vR[2], vB[2]) + e3_jump(p2))`,
+    `e3_5_A = len_A + e3_jump(5)`:
+    `E3_br0 = e3_5_A*(e3_12_RB*pair3(qR, qB) + (e3_12_R - e3_12_RB)*phi3(qR) + (e3_12_B - e3_12_RB)*phi3(qB))`
+           `+ len_B*(e3_12_RB*pair3(qRcut, qB) + (e3_12_R - e3_12_RB)*phi3(qRcut) + (e3_12_B - e3_12_RB)*phi3(qB))`
+           `+ len_C*e3_12_R*phi3(qR) + len_D*e3_12_R*phi3(qRcut) + len_E*e3_12_B*phi3(qB)`.
+  * Assert `E3_br0 <= e3_0_ref` and `M_br0 >= Fr(1) - L_v`!
+- Exact zero-dropped-mass `pmf[val <= max_k]`:
+  * For each `p in [5, p1, p2]` (`c_p = Fr(p - 1, p - 2)`): `atoms_p = [(1 + b, c_p/Fr(p**b) - c_p/Fr(p**(b+1))) for b in 1 .. max_k - 1]`.
+  * For `p in {p1, p2}` and cut `v_cut`, let `d_p(v_cut) = [(1, 1 - c_p/Fr(p) - v_cut)] + atoms_p` (assert `1 - c_p/Fr(p) - v_cut > 0`).
+    Convolve keeping ALL products `m <= max_k` to obtain:
+    `d12_R = conv(d_{p1}(vR[1]), d_{p2}(vR[2]))`,
+    `d12_B = conv(d_{p1}(vB[1]), d_{p2}(vB[2]))`,
+    `d12_RB = conv(d_{p1}(max(vR[1], vB[1])), d_{p2}(max(vR[2], vB[2])))`.
+  * `d5_A = [(1, len_A - Fr(4, 15))] + atoms_5`.
+  * Uniform-`qmax` `add_phi(m, wt, qb)` and `add_pair(m, wt, qa, qb)` (no-op if `wt <= 0`; keeping ALL values `<= max_k`):
+    - `add_phi`: if `2*m <= max_k` and `qb > qmax`, add `wt*(qb - qmax)` to `pmf[2*m]`;
+      `hi = qmax`, `a = 2`, `p3 = 27`; while `(1 + a)*m <= max_k`: `lo = c3_cap / Fr(p3)`;
+      if `hi > lo`: add `wt*(hi - lo)` to `pmf[(1+a)*m]`, `hi = lo`; `a += 1`, `p3 *= 3`.
+    - `add_pair`: call `add_phi(m, wt, max(qa, qb))`; if `m <= max_k` and `min(qa, qb) > 0`, add `wt*min(qa, qb)` to `pmf[m]`.
+  * For every `m12 in d12_R | d12_B | d12_RB` (with `wR12 = d12_R.get(m12, 0)`, `wB12 = d12_B.get(m12, 0)`,
+    `wRB12 = d12_RB.get(m12, 0)`, `wRo = wR12 - wRB12 >= 0`, `wBo = wB12 - wRB12 >= 0`):
+    - Zone A: for `(m5, p5)` in `d5_A` with `m = m12 * m5 <= max_k`:
+      `add_pair(m, p5*wRB12, qR, qB)`, `add_phi(m, p5*wRo, qR)`, `add_phi(m, p5*wBo, qB)`.
+    - Zone B (`len_B > 0`): `add_pair(m12, len_B*wRB12, qRcut, qB)`, `add_phi(m12, len_B*wRo, qRcut)`, `add_phi(m12, len_B*wBo, qB)`.
+    - Zone C (`len_C > 0`): `add_phi(m12, len_C*wR12, qR)`.
+    - Zone D (`len_D > 0`): `add_phi(m12, len_D*wR12, qRcut)`.
+    - Zone E (`len_E > 0`): `add_phi(m12, len_E*wB12, qB)`.
+  * Compute `exc[k] = E1_br0 - k*M_br0 + sum_{m < k} (k - m)*pmf[m] >= 0` for `k = 0 .. max_k + 1`.
+  * Return `(exc, M_br0, E3_br0)`.
+
+### Step 3: Per-Certificate Endpoint Construction
+Let `verts_s_3` be `v_B` (`1/2, [2/9,2/9,2/9,2/9,1/9]`), `v_R` (`1/2, [2/9,2/9,1/9,2/9,2/9]`), `v_none` (`5/9, [1/5]*5`),
+and `verts_s_4` be `v_B`, `v_R_other` (`1/2, [2/9,2/9,1/9,2/9,2/9]`), `v_R_0` (`1/2, [1/9,2/9,2/9,2/9,2/9]`), `v_none`.
+For each branch corner `ch in {0, 1, 2}^3`, define:
+  `vR[j] = s_bud[j] if ch[j] == 0 else Fr(0)`, `vB[j] = s_bud[j] if ch[j] == 1 else Fr(0)` for `j in {0, 1, 2}`.
+For each certificate `cfg`:
+1. **`fixed_head` (`n_v = 1`):** `H_excl = set(head_primes)`, `L_list = [exact_L_H_fixed(head_primes)]`,
+   `exc_fr, _, e3_0 = exact_exc_fixed(head_primes, max_k, Fr(2, 1))`, `exc_int_list = [[ceil_div(S*x.num, x.den) for x in exc_fr]]`.
+2. **`transversal_sigma` (`n_v = 1`):** `H_excl = set(base_primes)`, `sig = Fr(sigma[0], sigma[1])`,
+   assert `Fr(1, p0 - 2) < sig` if `len(base_primes) == 3` else `Fr(1, p0 - 2) + Fr(1, p0_next - 2) < sig`
+   (where `p0_next` is the least prime `> p0`),
+   `L_list = [exact_L_H_transversal(base_primes, sig)]`,
+   `exc_fr, _, e3_0 = exact_exc_transversal(base_primes, p0, sig, max_k, r_lim)`,
+   `exc_int_list = [[ceil_div(S*x.num, x.den) for x in exc_fr]]`.
+3. **`branch_livebox` (`n_v = 83`)** and **`cell45_livebox` (`n_v = 299`)**:
+   `H_excl = set(head_primes)`, `p1, p2 = head_primes[2], head_primes[3]`, `rest = [5, p1, p2]`, `s_bud = [Fr(1, 3), Fr(1, p1 - 2), Fr(1, p2 - 2)]`.
+   Let `sum_s = sum(s_bud)`, `non3 = s_bud[0]*s_bud[1] + s_bud[0]*s_bud[2] + s_bud[1]*s_bud[2] + s_bud[0]*s_bud[1]*s_bud[2]`.
+   Compute conservative `_, _, e3_0 = exact_exc_fixed(head_primes, max_k, Fr(2, 1))`,
+   Case-1 `exc_c1_fr, _, e3_c1 = exact_exc_fixed(head_primes, max_k, Fr(18, 11))` (assert `e3_c1 <= e3_0`),
+   Case-0 `exc_c0_fr, _, e3_c0 = exact_exc_fixed(head_primes, max_k, Fr(6, 5))` (assert `e3_c0 <= e3_0`),
+   `L_c1 = Fr(9, 11)*sum_s + Fr(20, 11)*non3`, `L_c0 = Fr(3, 5)*sum_s + Fr(8, 5)*non3` (assert `L_c1 < 1, L_c0 < 1`).
+   - For `branch_livebox`: register 81 `Case2_unsplit` endpoints (`verts_s_3` x `{0,1,2}^3`, `y5_mode="UNSPLIT"`, `w0=0`) + `Case1` + `Case0` = 83 endpoints.
+   - For `cell45_livebox`: register 81 `SubA` (`verts_s_3` x `{0,1,2}^3`, `y5_mode="B"`, `w0=0`) + 108 `SubB_w4_15` (`verts_s_4` x `{0,1,2}^3`, `y5_mode="R0"`, `w0=Fr(4, 15)`) + 108 `SubB_w0` (`verts_s_4` x `{0,1,2}^3`, `y5_mode="R0"`, `w0=0`) + `Case1` + `Case0` = 299 endpoints.
+   - When `--with-ablation` is passed, ALSO evaluate the 83-endpoint unsplit no-45 ablation (`y5_mode="UNSPLIT"`, `w0=0` + `Case1` + `Case0`) on `V8_35_11_17`.
+
+### Step 4: Shared Y-Process Head DP (`p <= B_head = 60,000`) & Tail Loop (`B_head < p <= 2^24`)
+Sieve all primes up to `N_cut = 16,777,216`. For each certificate, let `P_ext = [p prime : 3 <= p <= N_cut and p not in H_excl]`
+and `P_head = [p in P_ext : p <= B_head]`. Parse `head_schedule` rows `[p, gn, gd]`: assert `0 < gd < gn < p * gd` and
+`sorted(sched.keys()) == P_head`.
+
+Set `e3_0_int = ceil_div(S * e3_0.numerator, e3_0.denominator)`, `M_max_plus1_sq = (g_max + 1)^2`.
+Initialize `prob = [0]*R` with `prob[0] = S`; `M3 = S`; `head_loss_v = [0]*n_v`;
+`head_J_base = tail_Y = tail_X = tail_J_base = 0`.
+For each prime `p in P_ext`:
+- **If `p <= B_head`:**
+  `gam = sched[p]`, `Kp = Fr(p - 1)*(1 - 1/gam) = Kn / Kd`, `kp_plus_1_n = Kn + Kd`, `fac = gam / Fr(p - 1) = Fn / Fd`.
+  Scan every `j` with `pj = prob[j] > 0`:
+  * If `G[j] * Kd <= kp_plus_1_n`: `t_n = kp_plus_1_n - G[j]*Kd`.
+    - If `t_n <= max_k * Kd`: `k, rem_t = divmod(t_n, Kd)`; for each `v in 0..n_v-1`:
+      `ex_j = exc_int[v][k]` if `rem_t == 0` else `ceil_div((Kd - rem_t)*exc_int[v][k] + rem_t*exc_int[v][k+1], Kd)`;
+      `sum_px_lo[v] += pj * ex_j`.
+    - Else: `ex_hi = ceil_div(4 * e3_0_int * Kd^2, 27 * t_n^2)`; `sum_px_hi += pj * ex_hi`.
+  * Else: `prob_neg_sum += pj`; `jb_num_sum += pj * (G[j]*Kd - kp_plus_1_n)`.
+  Update:
+    `head_J_base += ceil_div(Fn * jb_num_sum, Fd * Kd) + ceil_div(Fn * M3, Fd * M_max_plus1_sq)`
+    For each `v in 0..n_v-1` (`L_v = Ln_v / Ld_v`):
+      `head_loss_v[v] += ceil_div(Fn * (sum_px_lo[v] + sum_px_hi), Fd * S)`
+                      `+ ceil_div(Fn * prob_neg_sum * exc_int[v][0], Fd * S)`
+                      `+ ceil_div(Fn * (Ld_v - Ln_v) * jb_num_sum, Fd * Ld_v * Kd)`
+                      `+ ceil_div(Fn * (Ld_v - Ln_v) * M3, Fd * Ld_v * M_max_plus1_sq)`.
+  Cubic moment update:
+    `e3_fac = Fr(1) + gam * Fr(7*p*p - 2*p + 1, (p - 1)**3)`; `M3 = ceil_div(M3 * e3_fac.numerator, e3_fac.denominator)`.
+  Grid transition (`ac = 20 if p <= 100 else (10 if p <= 2000 else 6)`):
+    `rem = Fr(1)`, `p_pow = p`: for `a in 0 .. ac - 1`: `tn = gam / Fr(p_pow)`, `kp = rem - tn` (assert `kp >= 0`),
+    store `(1 + a, kp.numerator, kp.denominator)`, `rem = tn`, `p_pow *= p`.
+    Initialize `new_prob = [0]*R`. For each `j` with `pj = prob[j] > 0`:
+      For `(mult, kn, kd)`: `vn = G[j] * mult`,
+        `idx2 = ((vn - 1) if vn <= exact_up_to else bisect_left(G, vn)) if vn <= g_max else (R - 1)`,
+        `new_prob[idx2] += ceil_div(pj * kn, kd)`.
+      `new_prob[R - 1] += ceil_div(pj * rem.numerator, rem.denominator)`.
+    Set `prob = new_prob`.
+- **Else (`B_head < p <= N_cut`):**
+  With `pm1_3 = (p - 1)^3`, `th_d_sq = th_d^2`, `th_n_sq = th_n^2`, `one_m_th_sq = (th_d - th_n)^2`:
+    `tail_Y      += ceil_div(32 * M3 * th_d_sq, 27 * one_m_th_sq * pm1_3)`
+    `tail_X      += ceil_div(32 * e3_0_int * th_d_sq, 27 * th_n_sq * pm1_3)`
+    `tail_J_base += ceil_div(32 * M3, 27 * pm1_3)`
+    `M3           = ceil_div(M3 * (pm1_3 + 2*(7*p*p - 2*p + 1)), pm1_3)`.
+
+### Step 5: Terminal Terms (`p > N_cut = 2^24`) & Output Totals
+Compute:
+  `term_Y      = ceil_div(32 * M3 * 37 * 2 * 40 * th_d_sq, 27 * one_m_th_sq * 10 * 24 * 3 * (N_cut ** 2))`
+  `term_J_base = ceil_div(32 * M3 * 37 * 2 * 40, 27 * 10 * 24 * 3 * (N_cut ** 2))`
+  `term_X_fr   = Fr(16, 27) * e3_0 / (Fr(th_n, th_d)**2 * Fr(N_cut - 1) * Fr(N_cut))`
+  `term_X      = ceil_div(S * term_X_fr.numerator, term_X_fr.denominator)`
+  `J_base_int  = head_J_base + tail_J_base + term_J_base`
+  `tail_tot    = tail_Y + tail_X + term_Y + term_X`
+For every endpoint `v in 0 .. n_v - 1`:
+  `OBJ_v = ceil_div(S * Ln_v, Ld_v) + head_loss_v[v] + tail_tot`.
+
+Report for each of the 22 certificates (under top-level key `"certificates"`) its exact scale-`S` integers as decimal strings
+(NO floats anywhere in output JSON!) without making any assumption about whether any computed integer is less than, equal to,
+or greater than `S`:
+- Required per-certificate keys (`"certificates"[tag]`):
+  `"type"`, `"n_endpoints_checked"`, `"OBJ_int"` (`max_v OBJ_v`), `"worst_L_H"` (`"<num>/<den>"`),
+  `"J_base_int"`, `"head_J_base"`, `"tail_J_base"`, `"term_J_base"`,
+  `"tail_Y"`, `"tail_X"`, `"term_Y"`, `"term_X"`, `"M3_final"`.
+- Additional required keys for `branch_livebox` and `cell45_livebox`:
+  `"max_cov_exact"` (`"<num>/<den>"`), `"min_M_minus_1mL_exact"` (`"<num>/<den>"`), and `"groups"` mapping each group name
+  (`Case2_unsplit`, `Case1`, `Case0` for `branch_livebox`; `SubA`, `SubB_w4_15`, `SubB_w0`, `Case1`, `Case0` for `cell45_livebox`)
+  to `{"count": <int>, "max_OBJ_int": "<int str>", "worst_L_H": "<num>/<den>"}`.
+- When CLI flag `--with-ablation` is passed, ALSO include top-level key `"ablation_no45_V8_35_11_17"` with keys
+  `"n_endpoints_checked"` (`83`), `"max_OBJ_int"`, `"worst_L_H"`, `"J_base_int"`, `"M3_final"`.
+- Required CLI flags: `--schedules <path>` (required), `--out <path>` (optional; write pretty JSON to `--out` or stdout),
+  `--with-ablation` (`action="store_true"`), `--only <tag>` (optional; if provided, compute ONLY that single certificate tag
+  into `"certificates"` — useful for single-certificate perturbation checks).
+*(Performance note: the 22 certificates are independent and may be computed in parallel via `multiprocessing.Pool`;
+for `branch_livebox`/`cell45_livebox`, caching the 9 `d12` triples on `{p1, p2}` and transposing `exc_int` by `k` yields
+identical exact results rapidly.)*

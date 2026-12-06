@@ -1,0 +1,1195 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\weighted_repeat_height.py",
+  "sha256": "3e30a747386cd4128849e170129d5b961d397b30b5b5bb1ceb173ad98f2b3f62",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\weighted_repeat_height.py"
+  ],
+  "exit_code": 0,
+  "source_sha256": "c0f0d5abbb288842b7be4b03f8b21a65072c65851ddc4eee37ca7f514cdcd51c",
+  "height_budget": {
+    "0": "974351691083178375467023/4500000000000000000000000",
+    "1": "974351691083178375467023/4500000000000000000000000",
+    "2": "51315705213404734910960771/346500000000000000000000000",
+    "3": "65464923619669770753413025998207/702742540500000000000000000000000",
+    "4": "300703130149583657269990580846641/4116063451500000000000000000000000",
+    "5": "4450675708133604420656506414271/67295596500000000000000000000000",
+    "6": "42508773183136600844144816855443/666236434500000000000000000000000",
+    "7": "3460930581824552086016703603002747/54914309950500000000000000000000000",
+    "8": "1590269006106067503757671849451837/25337343685500000000000000000000000",
+    "9": "30964202413284098839649357276739521/494028005971500000000000000000000000"
+  },
+  "summary": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 7,
+    "5": 25,
+    "6": 41,
+    "7": 53,
+    "8": 54,
+    "9": 55,
+    "cases_raised_by_finite_occupancy": 55,
+    "max_mandatory_moduli": 12
+  },
+  "records": [
+    {
+      "cofactors": [
+        35,
+        55
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "281/3080",
+      "first_possible_ternary_height": 2,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        55,
+        105
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        55
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "211/3080",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        165,
+        315,
+        495
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "3338/36855",
+      "first_possible_ternary_height": 2,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        65,
+        105
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "1510/22113",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        195,
+        315,
+        585
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        77
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2083/24640",
+      "first_possible_ternary_height": 2,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        77,
+        105
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        77
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "1633/24640",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        231,
+        315,
+        693,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        85
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "1886/23205",
+      "first_possible_ternary_height": 2,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        85,
+        105
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        85
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "4538/69615",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        255,
+        315,
+        765,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        91
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "344/4095",
+      "first_possible_ternary_height": 2,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        91,
+        105
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        91
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "116/1755",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        273,
+        315,
+        819,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        95
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "258/3325",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        95,
+        105
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        95
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "638/9975",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        285,
+        315,
+        855,
+        945,
+        2565,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        115
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2287/30590",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        115,
+        315
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        115
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "5783/91770",
+      "first_possible_ternary_height": 6,
+      "first_height_with_occupancy_correction": 8,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        345,
+        945,
+        1035,
+        2835,
+        3105,
+        8505,
+        9315
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        119
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "592/7735",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 4,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        119
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        119
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "492/7735",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        357,
+        945,
+        1071,
+        2835,
+        3213
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        133
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "137/1862",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        133,
+        315,
+        399
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        143
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "799/10920",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        143,
+        315,
+        429
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        145
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "8734/121975",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        145,
+        315,
+        435
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        155
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "21814/310695",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        155,
+        315,
+        465
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        161
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "17449/244720",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        161,
+        315,
+        483
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        175
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "12/175",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        175,
+        315,
+        525
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        185
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "186/2765",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        185,
+        315,
+        555
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        187
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "46771/680680",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        187,
+        315,
+        561
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        203
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "671/9758",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        203,
+        315,
+        609
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        205
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "3474/51695",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        205,
+        315,
+        615
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        209
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "15671/234080",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        209,
+        315,
+        627
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        215
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "57086/858375",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        215,
+        315,
+        645,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        217
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "14011/207130",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        217,
+        315,
+        651
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        221
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "185942/2714985",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        221,
+        315,
+        663
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        235
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "15362/235025",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        235,
+        315,
+        705,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        245
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "16/245",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        245,
+        315,
+        735,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        247
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "742/11115",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        247,
+        315,
+        741,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        253
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "256819/3915520",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        253,
+        315,
+        759,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        259
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "361/5530",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        259,
+        315,
+        777,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        265
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "51998/801675",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        265,
+        315,
+        795,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        275
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "197/3080",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        275,
+        315,
+        825,
+        945,
+        2475,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        287
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "23603/361865",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        287,
+        315,
+        861,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        295
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "21326/334635",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        295,
+        315,
+        885,
+        945,
+        2655,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        299
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "234161/3579030",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        299,
+        315,
+        897,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        301
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2467/38150",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        301,
+        315,
+        903,
+        945
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        305
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "83434/1315545",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        305,
+        315,
+        915,
+        945,
+        2745,
+        2835
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        319
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "550223/8587040",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        319,
+        945,
+        957,
+        2871
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        323
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "554/8645",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        323,
+        945,
+        969,
+        2907
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        325
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "11762/184275",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        325,
+        945,
+        975,
+        2835,
+        2925
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        329
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "5993/94010",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        329,
+        945,
+        987,
+        2835,
+        2961
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        335
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "44894/715575",
+      "first_possible_ternary_height": 7,
+      "first_height_with_occupancy_correction": 9,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        335,
+        945,
+        1005,
+        2835,
+        3015,
+        8505,
+        9045,
+        25515,
+        27135
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        341
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2311511/36454880",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        341,
+        945,
+        1023,
+        2835,
+        3069
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        371
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2257/35630",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        371,
+        945,
+        1113,
+        2835,
+        3339
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        377
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "20278/317135",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        377,
+        945,
+        1131,
+        2835,
+        3393
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        385
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "397/6160",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        385,
+        945,
+        1155
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        391
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "426733/6760390",
+      "first_possible_ternary_height": 6,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        391,
+        945,
+        1173,
+        2835,
+        3519
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        403
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "209138/3304665",
+      "first_possible_ternary_height": 5,
+      "first_height_with_occupancy_correction": 7,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        403,
+        945,
+        1209,
+        2835,
+        3627
+      ]
+    },
+    {
+      "cofactors": [
+        35,
+        455
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "158/2457",
+      "first_possible_ternary_height": 4,
+      "first_height_with_occupancy_correction": 6,
+      "necessary_actual_moduli_at_all_heights": [
+        35,
+        105,
+        315,
+        455,
+        945,
+        1365
+      ]
+    },
+    {
+      "cofactors": [
+        55,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "31283/463320",
+      "first_possible_ternary_height": 3,
+      "first_height_with_occupancy_correction": 5,
+      "necessary_actual_moduli_at_all_heights": [
+        55,
+        65,
+        165,
+        195,
+        495,
+        585
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"anchors": 49100, "at_or_above_five_threshold": 0, "coarse_nonpositive": 1815, "coarse_worst": -320899779, "hardest_unresolved_count": 0, "worst": {"uniform": ["1382/447", {"eleven": [0, 1], "seven": [0, 1, 2], "ternary": [0, 1, 0, 3, 12, 0, 0, 6]}], "weighted": ["8128/2679", {"eleven": [0, 1], "seven": [0, 1, 2], "ternary": [0, 1, 0, 3, 12, 0, 2, 6]}]}}

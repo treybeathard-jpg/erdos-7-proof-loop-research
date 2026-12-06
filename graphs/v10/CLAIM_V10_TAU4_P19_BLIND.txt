@@ -1,0 +1,333 @@
+# Exact Zero-Float Scale-10^30 Computation Specification: V10 (`cert_v10_tau4_p19` — Theorem XVI + Reciprocal Sums)
+
+## 1. Mathematical Definitions & Scope
+This specification defines a deterministic, 100% zero-float integer computation (exact Python `int` and `fractions.Fraction`)
+evaluating the coupled head-and-exterior distortion upper bound with **All-Stage Secant Branch-Coherence** across **17** heads:
+- **7 explicit 5-prime `45`-LiveBox heads (`type = "allstage_secant_5prime_cell45"`, `893` endpoints each):**
+  * `V10_19_23_29` (`[3, 5, 19, 23, 29]`), `V10_19_23_31` (`[3, 5, 19, 23, 31]`), `V10_19_23_37` (`[3, 5, 19, 23, 37]`),
+    `V10_19_23_41` (`[3, 5, 19, 23, 41]`), `V10_19_23_43` (`[3, 5, 19, 23, 43]`), `V10_19_29_31` (`[3, 5, 19, 29, 31]`),
+    `V10_23_29_31` (`[3, 5, 23, 29, 31]`).
+- **10 All-Stage Secant transversal heads (`type = "allstage_secant_transversal"`, `11`, `29`, or `83` endpoints each):**
+  * `8` transversal tails completing the exhaustive partition of all 3-element subsets of $\mathcal{P}_{\ge 19}$:
+    `V10_tail_19_23_p47` (`base=[3,5,19,23], p0=47, sigma=23/1000`),
+    `V10_tail_19_29_p37` (`base=[3,5,19,29], p0=37, sigma=3/100`),
+    `V10_tail_19_31_p37` (`base=[3,5,19,31], p0=37, sigma=3/100`),
+    `V10_tail_19_p37` (`base=[3,5,19], p0=37, sigma=11/200`),
+    `V10_tail_23_29_p37` (`base=[3,5,23,29], p0=37, sigma=3/100`),
+    `V10_tail_23_p31` (`base=[3,5,23], p0=31, sigma=16/250`),
+    `V10_tail_29_p31` (`base=[3,5,29], p0=31, sigma=16/250`),
+    `V10_tail_35_p31` (`base=[3,5], p0=31, sigma=9/100`).
+  * `2` global reciprocal-sum heads:
+    `V10_recip_35_p11` (`base=[3,5], p0=11, sigma=93/1000`),
+    `V10_recip_357_p11` (`base=[3,5,7], p0=11, sigma=1/20`).
+
+- **Tail Prime-Counting Reference (for `p > N_cut = 2^24`):**
+  Rosser & Schoenfeld (1962), *Approximate formulas for some functions of prime numbers*, Illinois J. Math. 6(1), p. 69,
+  Theorem 2 (3.3)–(3.4) (DOI: `10.1215/ijm/1255631807`), together with Corollary 1 (3.5) and Theorem 1 (3.2) for `x >= 2^22`,
+  and corroborated by the elementary binomial dyadic bound `C(2n, n) < 4^n => pi(2^{k+1}) - pi(2^k) < 2 * 2^k / k` (`k >= 1`).
+
+---
+
+## 2. Exact Directed-Rounding Integer Computation Algorithm (Zero Floats, Scale `S = 10^30`)
+
+### Input JSON Schema (`schedules_v10.json`)
+Load strictly with `parse_float`, `parse_constant`, and `object_pairs_hook` rejecting ANY float literal, `NaN`, `Infinity`,
+or duplicate key. Top-level keys:
+- `"schema"`: `"erdos7_v10_tau4_p19_schedules"`
+- `"scale_S"`: integer `1000000000000000000000000000000` (`S = 10^30`)
+- `"B_head"`: integer `60000`
+- `"N_cut"`: integer `16777216` (`2^24`), `"N_cut_exp"`: integer `24`
+- `"theta"`: `[th_n, th_d]` (`[1, 20]`)
+- `"max_k"`: integer `400`
+- `"K_sec_5p"`: integer `12`
+- `"K_sec_t"`: integer `14`
+- `"r_lim"`: integer `9`
+- `"grid_spec"`: `{"exact_up_to": 256, "max_val": 2000000, "ratio_num": 101, "ratio_den": 100}`
+- `"certificates"`: dict of 17 certificate entries keyed by tag (`V10_*`):
+  * For `type == "allstage_secant_5prime_cell45"`:
+    `{"type": "allstage_secant_5prime_cell45", "head_primes": [3, 5, p1, p2, p3], "head_schedule": [[p, gn, gd], ...]}`
+  * For `type == "allstage_secant_transversal"`:
+    `{"type": "allstage_secant_transversal", "base_primes": [...], "p0": <int>, "sigma": [sn, sd], "head_schedule": [[p, gn, gd], ...]}`
+
+Define integer ceiling division `ceil_div(n, d) := -((-n) // d)` for `d > 0`.
+
+Build integer grid `G = [g_0, ..., g_{R-1}]`:
+- Start with `G = [1, 2, ..., exact_up_to]`, `cur = exact_up_to`.
+- While `cur < max_val`: set `nxt = ceil_div(cur * ratio_num, ratio_den)`; if `nxt == cur`: `nxt += 1`; append `nxt`; `cur = nxt`.
+- Let `R = len(G)` and `g_max = G[-1]`.
+- Precompute transition index table `M2D[a][j]` for `a in 0 .. 19`, `j in 0 .. R - 1`:
+  `vn = G[j] * (1 + a)`; `M2D[a][j] = vn - 1` if `vn <= exact_up_to` else (`bisect_left(G, vn)` if `vn <= g_max` else `R - 1`).
+
+### Step 1: Global Structural, Transversal, & Terminal Assertions
+Assert:
+1. `schema == "erdos7_v10_tau4_p19_schedules"` and `S == 10**30`.
+2. `N_cut == (1 << N_cut_exp)` and `N_cut_exp == 24` and `0 < th_n < th_d`.
+3. `max_k < (1 << r_lim)` and `g_max > B_head`.
+4. `1 <= K_sec_5p <= max_k` and `1 <= K_sec_t <= max_k`.
+5. `10 * (3520 ** 64) <= 37 * (3449 ** 64)`.
+6. `10 * 2 * (7 * N_cut^2 - 2 * N_cut + 1) * N_cut <= 142 * ((N_cut - 1) ** 3)`.
+7. Exact global $\binom{\mathcal{P}_{\ge 19}}{3}$ transversal coverage inequalities (using the actual `sigma = Fr(sn, sd)` and `p0` loaded from each named certificate in `"certificates"`):
+   - On `V10_tail_19_23_p47`: `base_primes == [3, 5, 19, 23]`, `p0 == 47`, and `Fr(1, 47 - 2) < sigma`.
+   - On `V10_tail_19_29_p37`: `base_primes == [3, 5, 19, 29]`, `p0 == 37`, and `Fr(1, 37 - 2) < sigma`.
+   - On `V10_tail_19_31_p37`: `base_primes == [3, 5, 19, 31]`, `p0 == 37`, and `Fr(1, 37 - 2) < sigma`.
+   - On `V10_tail_19_p37`:    `base_primes == [3, 5, 19]`,     `p0 == 37`, and `Fr(1, 37 - 2) + Fr(1, 41 - 2) < sigma`.
+   - On `V10_tail_23_29_p37`: `base_primes == [3, 5, 23, 29]`, `p0 == 37`, and `Fr(1, 37 - 2) < sigma`.
+   - On `V10_tail_23_p31`:    `base_primes == [3, 5, 23]`,     `p0 == 31`, and `Fr(1, 31 - 2) + Fr(1, 37 - 2) < sigma`.
+   - On `V10_tail_29_p31`:    `base_primes == [3, 5, 29]`,     `p0 == 31`, and `Fr(1, 31 - 2) + Fr(1, 37 - 2) < sigma`.
+   - On `V10_tail_35_p31`:    `base_primes == [3, 5]`,         `p0 == 31`, and `Fr(1, 31 - 2) + Fr(1, 37 - 2) + Fr(1, 41 - 2) < sigma`.
+
+### Step 2: Inlined Exact-Q Helpers
+
+#### Helper 2A: Exact Rational Exponential Bounds & Compound-Poisson `T` PMF
+- `exp_upper_rational(x, N)`: assert `Fr(0) <= x < Fr(N + 1)`; compute `s = sum_{k=0}^N x^k / k!` with `term = x^N / N!`;
+  return `s + term * (x / Fr(N + 1)) * Fr(N + 1, Fr(N + 1) - x)`.
+- `exp_neg_upper_rational(lam, M = 7)`: assert `Fr(0) <= lam <= Fr(1)`;
+  return `sum_{n=0}^{2*M} ((-lam)^n / n!)` (even-order alternating Taylor upper bound `>= e^{-lam}`).
+- `exp_neg_lower_rational(lam, M = 7)`: assert `Fr(0) <= lam <= Fr(1)`;
+  return `sum_{n=0}^{2*M + 1} ((-lam)^n / n!)` (odd-order alternating Taylor lower bound `<= e^{-lam}`; assert `> Fr(0)`).
+- `build_T_pmf_Q(p0, sigma, max_k, r_lim)`:
+  * Assert `p0 >= 5` and `Fr(0) <= sigma <= Fr(1, 2)`.
+  * `lam = sigma * Fr(p0 - 1, p0)`.
+  * `e1_T = exp_upper_rational(sigma, 14)`.
+  * `e3_T = exp_upper_rational(sigma * Fr(7*p0*p0 - 2*p0 + 1, (p0 - 1)**2), 16)`.
+  * `eneg_up = exp_neg_upper_rational(lam, 7)`, `eneg_lo = exp_neg_lower_rational(lam, 7)`.
+  * Assert `Fr(0) < eneg_lo <= eneg_up`.
+  * For `a in 1 .. max_k - 1`: `pz[1 + a] = Fr(p0 - 1, p0**a)`.
+  * Initialize `pmf = {1: eneg_up}`, `cur = {1: Fr(1)}`, `w = eneg_up`.
+  * For `r in 1 .. r_lim - 1`:
+    `w = w * lam / Fr(r)`; `nxt = {}`;
+    for `(v, pr)` in `cur`: `lim = max_k // v`; for `(mu, mp)` in `pz`: if `mu <= lim` and `mp > 0`: `nxt[v*mu] += pr * mp`;
+    `cur = nxt`; for `(v, pr)` in `cur`: `pmf[v] += w * pr`.
+  * Return `(pmf, e1_T, e3_T, eneg_up, eneg_lo)`.
+
+#### Helper 2B: Exact Unshrunk Excess Table `build_unshrunk_exc_Q(head_primes, c3_cap, max_k, init_pmf=None, init_e1=Fr(1), init_e3=Fr(1))`
+- Start with `pmf = dict(init_pmf)` (or `{1: Fr(1)}`), `e1 = init_e1`, `e3 = init_e3`.
+- For each `p in head_primes`:
+  * `cp = c3_cap` if `p == 3` else `Fr(p - 1, p - 2)`.
+  * `e1 *= Fr(1) + cp / Fr(p - 1)`; `e3 *= Fr(1) + cp * Fr(7*p*p - 2*p + 1, (p - 1)**3)`.
+  * Build 1-prime PMF `pp[1 + a]` (`a = 0 .. max_k - 1`): start `rem = Fr(1)`, `tn = cp / Fr(p)`; for `a in 0 .. max_k - 1`:
+    `t2 = min(Fr(1), tn)`, `pp[1 + a] = rem - t2`, `rem = t2`, `tn /= Fr(p)`.
+  * Convolve `pmf` with `pp`, retaining products `v * mu <= max_k` with `mp > 0`.
+- Compute `exc[0 .. max_k + 1]`: start `bm = Fr(0)`, `bw = Fr(0)`; for `k in 0 .. max_k + 1`:
+  if `k > 0`: `pr = pmf.get(k - 1, Fr(0))`, `bm += pr`, `bw += Fr(k - 1) * pr`;
+  `exc[k] = max(Fr(0), e1 - Fr(k) + Fr(k) * bm - bw)`.
+- Return `(exc, e3)`.
+
+#### Helper 2C: Exact 1D Breakpoint Grid `make_1d_Q(tlen, p_val, cp, n_exps, qmax=None)`
+- If `tlen <= Fr(0)`: return `([], [])`.
+- If `qmax is not None` (prime `3`):
+  `rs = [tlen, min(tlen, qmax)] + [min(tlen, min(qmax, cp / Fr(3**a))) for a in range(3, n_exps + 1)]` (assert `n_exps >= 3`).
+- Else (`p_val >= 5`):
+  `rs = [min(tlen, cp / Fr(p_val**e)) for e in range(1, n_exps + 1)]` (assert `n_exps >= 1`).
+- Let `pts = sorted(set([Fr(0), tlen] + [r for r in rs if Fr(0) < r < tlen]))`.
+- For each consecutive pair `(pts[k], pts[k+1])` with `w = pts[k+1] - pts[k] > 0`:
+  `mid = (pts[k] + pts[k+1]) / 2`; `lv = sum(1 for r in rs if mid <= r)`; append `(w, lv)`.
+- Return `(ws, ls)`.
+
+#### Helper 2D: Exact 5-Prime `cell45` Endpoints (`type == "allstage_secant_5prime_cell45"`, `893` Endpoints)
+Let `head_primes = [3, 5, p1, p2, p3]` (assert `head_primes[0] == 3`, `head_primes[1] == 5`, `5 < p1 < p2 < p3`, all prime).
+Let `s = [Fr(1, 3), Fr(1, p1 - 2), Fr(1, p2 - 2), Fr(1, p3 - 2)]`.
+- **Assert 4-factor `disc_4` monotonicity (`>=`):**
+  For each `l in {0, 1, 2, 3}`, let `{o0, o1, o2} = {0, 1, 2, 3} \ {l}`; assert:
+  `(1 - 2*s[o0]) * (1 - 2*s[o1]) * (1 - 2*s[o2]) >= 3 * (s[o0]*s[o1] + s[o0]*s[o2] + s[o1]*s[o2])`.
+- Unshrunk tables: `(exc_u, e3_0) = build_unshrunk_exc_Q(head_primes, Fr(2), max_k)`,
+  `(exc_c1, _) = build_unshrunk_exc_Q(head_primes, Fr(18, 11), max_k)`,
+  `(exc_c0, _) = build_unshrunk_exc_Q(head_primes, Fr(6, 5), max_k)`.
+- Let `pairs = [(i, j) for i in range(4) for j in range(i+1, 4)]`,
+  `trips = [(i, j, k) for i in range(4) for j in range(i+1, 4) for k in range(j+1, 4)]`,
+  `pair_sum = sum(s[i]*s[j] for i, j in pairs)`,
+  `hi_non3 = sum(s[i]*s[j]*s[k] for i, j, k in trips) + s[0]*s[1]*s[2]*s[3]`,
+  `sum_s = sum(s)`, `non3 = pair_sum + hi_non3`.
+- `L_c1 = Fr(9, 11) * sum_s + Fr(20, 11) * non3`; `L_c0 = Fr(3, 5) * sum_s + Fr(8, 5) * non3`.
+- **5D Secant truncation parameters:** `A_M = 10, B5_M = 6, B1_M = 3, B2_M = 3, B3_M = 3`.
+  Let `c1 = Fr(p1 - 1, p1 - 2)`, `c2 = Fr(p2 - 1, p2 - 2)`, `c3p = Fr(p3 - 1, p3 - 2)`.
+  Exact rational uniform tail:
+  `TAIL_5P = Fr(2, 3**A_M)*Fr(4, 3)*c1*c2*c3p + Fr(8, 3)*Fr(1, 3 * 5**B5_M)*c1*c2*c3p + Fr(8, 3)*Fr(4, 3)*Fr(1, (p1 - 2)*(p1**B1_M))*c2*c3p + Fr(8, 3)*Fr(4, 3)*c1*Fr(1, (p2 - 2)*(p2**B2_M))*c3p + Fr(8, 3)*Fr(4, 3)*c1*c2*Fr(1, (p3 - 2)*(p3**B3_M))`.
+- **5D box secant primitive `box5_sec_Q(qlen, qmax, c3, t5_spec, v1, v2, v3, t_fr)`:**
+  * `w3, l3 = make_1d_Q(qlen, 3, c3, A_M, qmax=qmax)`.
+  * If `t5_spec == ("ATOM0", w0)`: `w5, l5 = ([w0], [0])`; else `("STD", len5)`: `w5, l5 = make_1d_Q(len5, 5, Fr(4, 3), B5_M)`.
+  * `w1, l1 = make_1d_Q(Fr(1) - v1, p1, c1, B1_M)`, `w2, l2 = make_1d_Q(Fr(1) - v2, p2, c2, B2_M)`, `w_3, l_3 = make_1d_Q(Fr(1) - v3, p3, c3p, B3_M)`.
+  * Accumulate 5D weight histogram `H_w[a][b5][b1][b2][b3]` over `(A_M+1) x (B5_M+1) x (B1_M+1) x (B2_M+1) x (B3_M+1)` from the outer product of `(w3, w5, w1, w2, w_3)` binned at `(l3, l5, l1, l2, l_3)`.
+  * For every nonzero cell `(a, b5, b1, b2, b3)` with weight `wt > 0`:
+    `A0 = (1 + b5) * (1 + b1) * (1 + b2) * (1 + b3)`, `M = a * A0`,
+    `b0 = max(Fr(0), Fr(A0) - t_fr)`, `bM = max(Fr(0), Fr(A0 + M) - t_fr)`,
+    accumulate `base += wt * b0` and `H[a][b5][b1][b2][b3] = wt * (bM - b0) / Fr(M)` (note `a >= 1` for every cell since `tlen` is included in `rs`).
+  * Compute 5D suffix sums `S[a][b5][b1][b2][b3] = sum_{a' >= a, b5' >= b5, b1' >= b1, b2' >= b2, b3' >= b3} H[a'][b5'][b1'][b2'][b3']` for `a in 1..A_M, b5 in 0..B5_M, b1 in 0..B1_M, b2 in 0..B2_M, b3 in 0..B3_M`.
+  * Return `(base, S)`.
+- **5D endpoint secant evaluator `secant_5p_Q(M3_s, q, vR, vB, w0, t_fr)`:**
+  * `qR = q[0]+q[1]+q[2]`, `qRc = q[1]+q[2]`, `qB = q[3]+q[4]`, `qmax = max(q)`, `c3 = Fr(1)/M3_s`.
+  * `bR, SR = box5_sec_Q(qR, qmax, c3, ("STD", Fr(1) - vR[0] - w0), vR[1], vR[2], vR[3], t_fr)`.
+  * `bB, SB = box5_sec_Q(qB, qmax, c3, ("STD", Fr(1) - vB[0]),      vB[1], vB[2], vB[3], t_fr)`.
+  * If `w0 > 0`: `bRc, SRc = box5_sec_Q(qRc, qmax, c3, ("ATOM0", w0), vR[1], vR[2], vR[3], t_fr)`; set `bR += bRc` and `SR += SRc` elementwise.
+  * Return `bR + bB + TAIL_5P + sum_{a=1..A_M, b5..b3} max(SR[...], SB[...])`.
+- **Exact `max_L_5prime_Q(M3_s, q, vR, vB, y5_mode, w0)`:**
+  * `c3 = Fr(1, 18) / M3_s`, `pR = q[0]+q[1]+q[2]`, `pB = q[3]+q[4]`, `m3_mult = Fr(1) + max(pR, pB) + max(q) + c3`,
+    `base = c3 * sum_s + c3 * pair_sum + hi_non3 * m3_mult`.
+  * Candidate 5-cell allocations `cands5`:
+    - If `y5_mode == "B"`: `[(ym, yh, Fr(4, 15), Fr(1, 15)) for ym in (3, 4) for yh in range(5)]`.
+    - If `y5_mode == "R0"`: `[(0, yh, w0, Fr(1, 15)) for yh in range(5)]`.
+  * Over all `(ym, yh, wm, wh) in cands5` and `(y1, y2, y3) in {0..4}^3`:
+    - Set `c0[i] = (vR[0] if i < 3 else vB[0]) + (wm if i == ym else 0) + (wh if i == yh else 0)`, `r0[i] = 1 - c0[i]`;
+    - For `j in (1, 2, 3)`: `r_j[i] = 1 - (vR[j] if i < 3 else vB[j]) - (s[j] if i == y_j else 0)`; assert all `r_j[i] > 0` and `r0[i] > 0`;
+    - `v12 = Fr(1) - sum_{i=0}^4 q[i] * r0[i] * r1[i] * r2[i] * r3[i]`;
+    - `disc = sum_{(j1, j2) in pairs, {l1, l2} = {0..3} \ {j1, j2}} s[j1]*s[j2] * (sum_{i=0}^4 w_i + max(w_0+w_1+w_2, w_3+w_4) + max_{i=0}^4 w_i)` where `w_i = q[i] * r_{l1}[i] * r_{l2}[i]`.
+    - Take `L_v = max(v12 + disc + base)`; assert `Fr(0) <= L_v < Fr(1)`.
+- **Register all `n_v = 893` endpoints:**
+  Define `verts_s_3`:
+  * `v_B`: `M3_s = Fr(1, 2)`, `q = [Fr(2,9), Fr(2,9), Fr(2,9), Fr(2,9), Fr(1,9)]`
+  * `v_R`: `M3_s = Fr(1, 2)`, `q = [Fr(2,9), Fr(2,9), Fr(1,9), Fr(2,9), Fr(2,9)]`
+  * `v_none`: `M3_s = Fr(5, 9)`, `q = [Fr(1,5)] * 5`
+  Define `verts_s_4`:
+  * `v_B`: `M3_s = Fr(1, 2)`, `q = [Fr(2,9), Fr(2,9), Fr(2,9), Fr(2,9), Fr(1,9)]`
+  * `v_R_other`: `M3_s = Fr(1, 2)`, `q = [Fr(2,9), Fr(2,9), Fr(1,9), Fr(2,9), Fr(2,9)]`
+  * `v_R_0`: `M3_s = Fr(1, 2)`, `q = [Fr(1,9), Fr(2,9), Fr(2,9), Fr(2,9), Fr(2,9)]`
+  * `v_none`: `M3_s = Fr(5, 9)`, `q = [Fr(1,5)] * 5`
+  For each `ch in {0, 1, 2}^4` (`vR = [s[j] if ch[j]==0 else Fr(0)]`, `vB = [s[j] if ch[j]==1 else Fr(0)]`):
+  * For `(snm, M3_s, q) in verts_s_3`: endpoint `f"SubA:{snm}:{ch}"` with `y5_mode="B"`, `w0=Fr(0)`.
+  * For `(snm, M3_s, q) in verts_s_4`: endpoint `f"SubB45:{snm}:{ch}"` with `y5_mode="R0"`, `w0=Fr(4, 15)`.
+  * For `(snm, M3_s, q) in verts_s_4`: endpoint `f"SubB0:{snm}:{ch}"` with `y5_mode="R0"`, `w0=Fr(0)`.
+  For each of these `891` Case-2 endpoints (`use_secant[v] = True`):
+  * `tab_fr[v][k] = secant_5p_Q(..., Fr(k))` for `k in 0 .. K_sec_5p - 1`,
+  * `tab_fr[v][K_sec_5p] = max(secant_5p_Q(..., Fr(K_sec_5p)), exc_u[K_sec_5p])`,
+  * `tab_fr[v][k] = exc_u[k]` for `k in K_sec_5p + 1 .. max_k + 1`.
+  Plus 2 unshrunk endpoints (`use_secant[v] = False`):
+  * `"Case1"`: `L_c1`, `tab_fr = exc_c1`,
+  * `"Case0"`: `L_c0`, `tab_fr = exc_c0`.
+  Assert `n_v == 893`.
+
+  *(Exact-Arithmetic Implementation Note — Bit-for-Bit Identical: Because only `168` unique `(qlen, qmax, c3, t5_spec, v1, v2, v3)` 5D boxes appear across all 891 endpoints, memoizing `box5_sec_Q` and clearing the common integer denominator inside the 5D suffix sum and inside `max_L_5prime_Q` [common denominator `45 * 15 * (p1-2) * (p2-2) * (p3-2)`] produces the exact same `Fraction` values while running ~50x faster in pure Python `int`.)*
+
+#### Helper 2E: Exact All-Stage Secant Transversal Endpoints (`type == "allstage_secant_transversal"`)
+Let `base_primes = [3, 5, ...]` (`len(base_primes) in {2, 3, 4}`), `rest = base_primes[1:]`, `s_b = [Fr(1, p - 2) for p in rest]`, `sigma = Fr(sn, sd)`.
+- Compute `(pmf_T, e1_T, e3_T, eneg_up, eneg_lo) = build_T_pmf_Q(p0, sigma, max_k, r_lim)`.
+- Unshrunk tables (using upper-bounded `pmf_T` since weights enter positively in `exc`):
+  `(exc_u, e3_0) = build_unshrunk_exc_Q(base_primes, Fr(2), max_k, pmf_T, e1_T, e3_T)`,
+  `(exc_c1, _) = build_unshrunk_exc_Q(base_primes, Fr(18, 11), max_k, pmf_T, e1_T, e3_T)`,
+  `(exc_c0, _) = build_unshrunk_exc_Q(base_primes, Fr(6, 5), max_k, pmf_T, e1_T, e3_T)`.
+- Let `ex1 = exp_upper_rational(sigma, 14) - Fr(1)`, `prod_b = prod(1 + sv for sv in s_b)`,
+  `rem_non3 = (prod_b - Fr(1) - sum(s_b)) + (prod_b * ex1 - sigma)`, `sum_s = sum(s_b) + sigma`.
+- `L_c1 = Fr(9, 11) * sum_s + Fr(20, 11) * rem_non3`; `L_c0 = Fr(3, 5) * sum_s + Fr(8, 5) * rem_non3`.
+- Lower-bounded transversal PMF weights for secant convolution (where each `pr_lo` multiplies `-(sec_base(0) - sec_base(t/m)) <= 0`, so lower-bounding `pr_lo <= p_T^{exact}(m)` is strictly conservative):
+  Let `T_items = [(m, pr * eneg_lo / eneg_up) for m, pr in sorted(pmf_T.items()) if m <= 60 and pr > 0]`.
+  Assert `sum(pr_lo for _, pr_lo in T_items) <= Fr(1)` and `e1_T_rem = e1_T - sum(Fr(m) * pr_lo for m, pr_lo in T_items) >= Fr(0)`.
+- **d-dimensional `base` Secant (`d = len(base_primes)`):**
+  * Truncation depths: `exps = [14] + [8 if p == 5 else 4 for p in rest]`.
+  * `c_prod = [Fr(4, 3) if p == 5 else Fr(p - 1, p - 2) for p in rest]`.
+  * Exact rational uniform tail:
+    `TAIL_BASE = Fr(2, 3**exps[0]) * prod(c_prod) + sum_{j=0..len(rest)-1} Fr(8, 3) * Fr(1, (rest[j] - 2) * (rest[j]**exps[1+j])) * prod_{k != j} c_prod[k]`.
+  * For a `(M3_s, q, vR, vB)` endpoint (`qR = q[0]+q[1]+q[2]`, `qB = q[3]+q[4]`, `qmax = max(q)`, `c3 = Fr(1)/M3_s`):
+    - Build `boxR` from `make_1d_Q(qR, 3, c3, exps[0], qmax=qmax)` and `[make_1d_Q(1 - vR[j], rest[j], c_prod[j], exps[1+j]) for j]`,
+      and `boxB` analogously with `qB, vB`.
+    - For any rational `t_fr >= 0`, compute `(bR, SR)` and `(bB, SB)` via the exact d-dimensional analogue of Helper 2D (`A0 = prod_{j >= 1} (1 + idx[j])`, `M = idx[0] * A0`, `b0 = max(0, A0 - t_fr)`, `bM = max(0, A0 + M - t_fr)`, `H[idx] = wt * (bM - b0) / M`, d-dimensional suffix sum `S`), and set:
+      `sec_base(t_fr) = bR + bB + TAIL_BASE + sum_{idx[0] >= 1} max(SR[idx], SB[idx])`.
+    - Convolve with `T`:
+      `sec_base_U_T(t_fr) = e1_T_rem * sec_base(Fr(0)) + sum_{(m, pr) in T_items} pr * Fr(m) * sec_base(t_fr / Fr(m))`.
+- **Exact `max_L_transversal_Q(base_primes, sigma, M3_s, q, vR, vB)`:**
+  * `c3 = Fr(1, 18) / M3_s`, `pR = q[0]+q[1]+q[2]`, `pB = q[3]+q[4]`,
+    `base = c3 * sum_s + rem_non3 * (Fr(1) + max(pR, pB) + max(q) + c3)`.
+  * Over all `xb_T in (0, 1)`, `y_T in 0..4`, and `ys in {0..4}^{len(rest)}`:
+    - `rT[i] = Fr(1) - ((sigma if xb_T == (0 if i < 3 else 1) else Fr(0)) + (sigma if y_T == i else Fr(0)))` (assert `rT[i] > 0`);
+    - `v12 = sum_{i=0}^4 q[i] * (Fr(1) - rT[i] * prod_{j=0..len(rest)-1} (Fr(1) - (vR[j] if i < 3 else vB[j]) - (s_b[j] if ys[j] == i else Fr(0))))` (assert each factor `> 0`);
+    - Take `L_v = max(v12 + base)`; assert `Fr(0) <= L_v < Fr(1)`.
+- **Register all `n_v = 3 * 3^len(rest) + 2` endpoints:**
+  * For each `(snm, M3_s, q) in verts_s_3` and each `ch in {0, 1, 2}^{len(rest)}` (`vR[j] = s_b[j] if ch[j]==0 else 0`, `vB[j] = s_b[j] if ch[j]==1 else 0`):
+    endpoint `f"{snm}:{ch}"` (`use_secant[v] = True`):
+    - `tab_fr[v][k] = sec_base_U_T(Fr(k))` for `k in 0 .. K_sec_t - 1`,
+    - `tab_fr[v][K_sec_t] = max(sec_base_U_T(Fr(K_sec_t)), exc_u[K_sec_t])`,
+    - `tab_fr[v][k] = exc_u[k]` for `k in K_sec_t + 1 .. max_k + 1`.
+  * Plus `"Case1"` (`L_c1`, `exc_c1`, `use_secant=False`) and `"Case0"` (`L_c0`, `exc_c0`, `use_secant=False`).
+
+### Step 3: Unified Monotonicity Check & Integer Table Scaling (ALL `n_v` Endpoints)
+For EVERY certificate and EVERY endpoint `v in 0 .. n_v - 1` (covering all Case-2, Case-1, and Case-0 endpoints uniformly):
+1. Assert `Fr(0) <= L_v < Fr(1)`.
+2. Assert `tab_fr[v][k] >= tab_fr[v][k + 1] >= Fr(0)` for all `k in 0 .. max_k`.
+3. Scale upward: `tab_int[v][k] = ceil_div(S * tab_fr[v][k].numerator, tab_fr[v][k].denominator)` for all `k in 0 .. max_k + 1`.
+4. Scale `e3_0_int = ceil_div(S * e3_0.numerator, e3_0.denominator)`.
+
+### Step 4: Exact Stage-by-Stage Head DP Loop (`p in P_head`) & Tail Loop (`B_head < p <= 2^24`)
+Sieve all primes up to `N_cut = 16,777,216`.
+For each certificate, let `H_set = set(head_primes)` (for 5-prime) or `set(base_primes)` (for transversal).
+Let `P_ext = [p prime : 3 <= p <= N_cut and p not in H_set]` and `P_head = [p in P_ext : p <= B_head]`.
+Parse `head_schedule` rows `[p, gn, gd]`: assert `0 < gd < gn < p * gd` and `sorted(sched.keys()) == P_head`.
+
+Initialize `prob = [0] * R` with `prob[0] = S`; `M3 = S`; `head_loss_v = [0] * n_v`; `head_J_base = 0`; `G_MAX_P1_SQ = (g_max + 1)**2`.
+
+For each `idx, p` in `enumerate(P_head)`:
+- Let `gam = sched[p]`, `Kp = Fr(p - 1) * (Fr(1) - Fr(1) / gam) = Kn / Kd` (assert `Kp >= 0`), `fac = gam / Fr(p - 1) = Fn / Fd`.
+- **Stage `idx == 0` (deterministic `Y = 1`):**
+  * For every endpoint `v in 0 .. n_v - 1`:
+    - If `use_secant[v]` is True:
+      evaluate exact rational `val_fr = secant_fn[v](Kp)` (at exact `Kp`!),
+      `val_int = ceil_div(S * val_fr.numerator, val_fr.denominator)`,
+      `head_loss_v[v] += ceil_div(Fn * val_int, Fd)`.
+    - Else (`Case1` / `Case0`):
+      if `Kn <= max_k * Kd`:
+        `k_int, rem_t = divmod(Kn, Kd)`;
+        `ex_0 = tab_int[v][k_int]` if `rem_t == 0` else `ceil_div((Kd - rem_t)*tab_int[v][k_int] + rem_t*tab_int[v][k_int + 1], Kd)`
+      else:
+        `ex_0 = ceil_div(4 * e3_0_int * Kd * Kd, 27 * Kn * Kn)`;
+      `head_loss_v[v] += ceil_div(Fn * ex_0, Fd)`.
+- **Stage `idx >= 1` (`Y` distributed on grid `G` via `prob`):**
+  * Initialize `bin_w = [0] * (max_k + 2)`, `neg_p_sum = 0`, `neg_u_num = 0`, `sum_hi = 0`.
+  * For each `j in 0 .. R - 1` with `pj = prob[j] > 0`:
+    let `t_n = Kn + Kd - G[j] * Kd` (so `t = (Kp + 1) - G[j] = t_n / Kd`):
+    - If `t_n <= 0`:
+      `neg_p_sum += pj`; `neg_u_num += pj * (-t_n)`.
+    - Else if `t_n <= max_k * Kd`:
+      `k_int, rem_t = divmod(t_n, Kd)`;
+      `bin_w[k_int] += pj * (Kd - rem_t)`;
+      `bin_w[k_int + 1] += pj * rem_t`.
+    - Else (`t_n > max_k * Kd`):
+      `ex_hi = ceil_div(4 * e3_0_int * Kd * Kd, 27 * t_n * t_n)`;
+      `sum_hi += pj * ex_hi`.
+  * Let `nz_bins = [(k, w) for k, w in enumerate(bin_w) if w > 0]`.
+  * Overflow `ov_int = ceil_div(M3, G_MAX_P1_SQ)`.
+  * Update `head_J_base += ceil_div(Fn * neg_u_num, Fd * Kd) + ceil_div(Fn * ov_int, Fd)`.
+  * For each endpoint `v in 0 .. n_v - 1` (`L_v = Ln_v / Ld_v`):
+    `sum_mid_v = sum(w * tab_int[v][k] for k, w in nz_bins)`
+    `head_loss_v[v] += ceil_div(Fn * sum_mid_v, Fd * Kd * S)`
+                    `+ ceil_div(Fn * sum_hi, Fd * S)`
+                    `+ ceil_div(Fn * neg_p_sum * tab_int[v][0], Fd * S)`
+                    `+ ceil_div(Fn * (Ld_v - Ln_v) * neg_u_num, Fd * Ld_v * Kd)`
+                    `+ ceil_div(Fn * (S + tab_int[v][0]) * ov_int, Fd * S)`.
+- **Transition `M3` and `prob` through prime `p`:**
+  * `e3_fac = Fr(1) + gam * Fr(7*p*p - 2*p + 1, (p - 1)**3)`; `M3 = ceil_div(M3 * e3_fac.numerator, e3_fac.denominator)`.
+  * `ac = 20 if p <= 100 else (10 if p <= 2000 else 6)`.
+  * Compute exact rational transition weights `kp[a]` (`a = 0 .. ac - 1`): start `rem = Fr(1)`, `tn = gam / Fr(p)`;
+    for `a in 0 .. ac - 1`: `kp[a] = rem - tn`, `rem = tn`, `tn /= Fr(p)` (assert `kp[0] > 0`).
+  * Build `new_prob = [0] * R`:
+    - For `j in 0 .. R - 1` with `pj = prob[j] > 0`:
+      for `a in 0 .. ac - 1`: if `kp[a] > 0`: `new_prob[M2D[a][j]] += ceil_div(pj * kp[a].numerator, kp[a].denominator)`.
+    - If `rem > 0`: `new_prob[R - 1] += ceil_div(sum(prob) * rem.numerator, rem.denominator)`.
+  * Set `prob = new_prob`.
+
+### Step 5: Tail Loop (`B_head < p <= 2^24`), RS1962 Terminal Terms (`p > 2^24`), & Output Schema
+Initialize `tail_a = 0`, `tail_jb = 0`, `tail_x = 0`, `om_n = th_d - th_n` (`= 19`), `th_d = 20`.
+For each prime `p in P_ext` with `p > B_head` (`gam = 2`, `Kp = (p - 1) / 2`):
+- `pm1_3 = (p - 1)**3`
+- `tail_a  += ceil_div(32 * M3 * (th_d**2), 27 * (om_n**2) * pm1_3)`
+- `tail_jb += ceil_div(32 * M3, 27 * pm1_3)`
+- `tail_x  += ceil_div(32 * e3_0_int * (th_d**2), 27 * (th_n**2) * pm1_3)`
+- `M3 = ceil_div(M3 * (pm1_3 + 2 * (7*p*p - 2*p + 1)), pm1_3)`.
+
+RS1962 Terminal Terms (`p > N_cut = 2^24`):
+- `term_a  = ceil_div(32 * M3 * 37 * 2 * 40 * (th_d**2), 27 * (om_n**2) * 10 * 24 * 3 * (N_cut**2))`
+- `term_jb = ceil_div(32 * M3 * 37 * 2 * 40, 27 * 10 * 24 * 3 * (N_cut**2))`
+- `term_x_fr = Fr(16, 27) * e3_0 / (Fr(th_n, th_d)**2 * Fr(N_cut - 1) * Fr(N_cut))`
+- `term_x  = ceil_div(S * term_x_fr.numerator, term_x_fr.denominator)`
+- `J_base_int = head_J_base + tail_jb + term_jb`
+- `tail_tot   = tail_a + tail_x + term_a + term_x`.
+
+For every endpoint `v in 0 .. n_v - 1`:
+- `OBJ_v = ceil_div(S * Ln_v, Ld_v) + head_loss_v[v] + tail_tot`.
+
+Report all exact scale-`S` integers under top-level `"certificates": {tag: {...}}` for all 17 tags as decimal strings (NO floats anywhere in output JSON!) without making any assumption about whether any computed integer is less than, equal to, or greater than `S`:
+- Required keys inside `"certificates"[tag]`:
+  `"type"`, `"n_endpoints_checked"`, `"OBJ_int"` (`max_v OBJ_v`), `"worst_vertex"`, `"worst_L_H"` (`"<num>/<den>"`),
+  `"J_base_int"`, `"head_J_base"`, `"tail_jb"`, `"term_jb"`,
+  `"tail_tot"`, `"tail_a"`, `"tail_x"`, `"term_a"`, `"term_x"`, `"M3_final"`, `"R_grid"`, `"g_max"`.
+  (For 5-prime heads include `"head_primes"`; for transversal heads include `"base_primes"`, `"p0"`, `"sigma"` as `"<num>/<den>"`.)
+- When CLI flag `--with-ablation` is passed, ALSO include top-level key `"ablation_no_secant_19_23_29"` evaluating `V10_19_23_29` with `use_secant[v] = False` and `tab_fr[v] = exc_u` on all 891 Case-2 endpoints (keeping Case-1 and Case-0 unchanged), with keys:
+  `"n_endpoints_checked"` (`893`), `"max_OBJ_int"`, `"worst_vertex"`, `"worst_L_H"`, `"J_base_int"`, `"M3_final"`.
+- Required CLI flags: `--schedules <path>` (required), `--out <path>` (optional; write pretty JSON to `--out` or stdout),
+  `--with-ablation` (`action="store_true"`).

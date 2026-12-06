@@ -1,0 +1,63 @@
+{
+  "archive_sha256": "7076fb9d495f20015a5090e268cda3a380b0001e1f39015e23b346f65ee7606b",
+  "checker_sha256": "6722b5b110e0ba01e571373162b759d6eb3fa5d75dd57300b88a079db925b37f",
+  "crossing_count_histogram": {
+    "0": 25,
+    "1": 9,
+    "2": 16,
+    "3": 11,
+    "4": 22,
+    "5": 4,
+    "6": 8,
+    "7": 2,
+    "8": 7,
+    "9": 1,
+    "10": 1,
+    "12": 2,
+    "16": 1
+  },
+  "distinct_phase_profiles": 109,
+  "labeled_partitions_enumerated": 4140,
+  "open_profile_counts": [
+    {
+      "b2431": 0,
+      "excluded_profiles": 84,
+      "largest_unexcluded_K": 0,
+      "remaining_profiles": 25
+    },
+    {
+      "b2431": 1,
+      "excluded_profiles": 75,
+      "largest_unexcluded_K": 1,
+      "remaining_profiles": 34
+    },
+    {
+      "b2431": 2,
+      "excluded_profiles": 59,
+      "largest_unexcluded_K": 2,
+      "remaining_profiles": 50
+    },
+    {
+      "b2431": 3,
+      "excluded_profiles": 48,
+      "largest_unexcluded_K": 3,
+      "remaining_profiles": 61
+    },
+    {
+      "b2431": 4,
+      "excluded_profiles": 26,
+      "largest_unexcluded_K": 4,
+      "remaining_profiles": 83
+    }
+  ],
+  "physical_expectation_lower_bound_counterexample": {
+    "compared_expected_reward": "2/51",
+    "physical_expected_reward": "1/26"
+  },
+  "positive_monotone_union_controls": 9261,
+  "python": "3.13.17",
+  "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+  "system": "Windows",
+  "upper_if_K_is_16_with_all_b2431": "71914785103114504669906783/72930000000000000000000000",
+  "upper_if_K_is_5_with_all_b2431": "72914054642098635937074923/72930000000000000000000000"
+}

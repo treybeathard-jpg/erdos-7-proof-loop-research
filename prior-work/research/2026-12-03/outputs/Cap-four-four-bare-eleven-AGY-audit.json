@@ -1,0 +1,31 @@
+{
+  "check_a": {
+    "min_stay_weight": "23/26",
+    "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+    "tail_growth_verified_at": 300001
+  },
+  "check_b_credit": {
+    "infinite_tail": "25345581087027804753/10000000000000000000000",
+    "joint_credit": "34937841399878551043/625000000000000000000",
+    "scalar_with_tail": "5214060182665015104657/5000000000000000000000",
+    "total_decimal": 0.9869114902931974,
+    "total_upper": "4934557451465986696313/5000000000000000000000"
+  },
+  "check_c_bellman": {
+    "boundary": 980,
+    "infinite_tail": "25345581087027804753/10000000000000000000000",
+    "joint_prefix_upper": "9758877162884851786593/10000000000000000000000",
+    "suffix_16000": "63239607205057599571/10000000000000000000000",
+    "total_decimal": 0.9847462351176938,
+    "total_upper": "9847462351176937190917/10000000000000000000000"
+  },
+  "check_d_b13_le_3_and_lean": {
+    "audited_lean_files": 64,
+    "b13_le_3_total_decimal": 0.9784550574920897,
+    "b13_le_3_total_upper": "9784550574920897709277/10000000000000000000000",
+    "forbidden_token_hits": 0,
+    "official_r3_sha256": "62ca618e6eb45113c6b70844cbf3b292ebbdd8605e3006f38466ffc930c10fdc"
+  },
+  "script_path": "C:\\Users\\researcher\\.gemini\\antigravity-cli\\brain\\b3970e8c-bf36-44cc-abeb-88768e6025cb\\scratch\\verify\\verify_codex_b11_3_and_r3h1.py",
+  "script_sha256": "9fe7150ee51378939b5f1b190d0c1b097f4f4ee322b0d624d65e99cb0b4a8cbc"
+}

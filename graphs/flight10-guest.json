@@ -1,0 +1,25 @@
+{
+  "verdict": "PASS",
+  "theorems": [
+    "E7.squarefree_all_stage_secant"
+  ],
+  "source_sha256": "c8ae91249f2c7d23288c86814d294a32af9448d88a916ab0e62436b4054d339c",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "policy_sha256": "732f1ae19a835d2a99d73e6fcce9114a4192aea3e49f3624942706b9e88a6cc0",
+  "failed_steps": [],
+  "skipped_steps": [],
+  "tool_commits": {
+    "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+    "nanoda_lib": "3a2407216ee84a75f9e1aead6803d0578be06ae7",
+    "comparator": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+    "lean4lean": "8223d223ed98661882e95d9d6a7126df7097cd76",
+    "landrun": "811cfff51ceaf3d9843708aa6d22e9b84ccac8b4"
+  },
+  "policy_deviations": [],
+  "original_receipt_sha256": "3fb63b1f717198e64aa5229ce2be759f1bd50d74583d54a37602d49b894d58f0",
+  "process_audit_ok": true
+}

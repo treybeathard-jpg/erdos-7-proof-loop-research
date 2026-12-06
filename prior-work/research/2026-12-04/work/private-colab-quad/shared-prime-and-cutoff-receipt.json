@@ -1,0 +1,328 @@
+{
+  "scope": "Private source-conditional arithmetic. The S13 and six-prime schedules are distinct.",
+  "colab": {
+    "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\private-shared-prime-run.py",
+    "sha256": "4b53ae006743461f1c962e6b19bd0832caa6b29bea30a385d7f90f6177fbdd37",
+    "command": "colab run --session pl-support-cutoff --timeout 1800 work/private-colab-quad/private-shared-prime-run.py",
+    "exit_code": 0,
+    "terminated": true,
+    "log_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\private-shared-prime-colab.log",
+    "log_sha256": "4d93217fe1f9ed04478c664e34ee1fcef0e4afe7da212dc531c39b88440d0739",
+    "matching": {
+      "top_100_primes": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83,
+        89,
+        101,
+        103,
+        97,
+        107,
+        109,
+        113,
+        127,
+        131,
+        137,
+        139,
+        149,
+        151,
+        157,
+        163,
+        167,
+        173,
+        179,
+        181,
+        191,
+        193,
+        197,
+        199,
+        211,
+        223,
+        227,
+        229,
+        233,
+        239,
+        241,
+        251,
+        257,
+        263,
+        269,
+        271,
+        277,
+        281,
+        283,
+        293,
+        307,
+        311,
+        313,
+        317,
+        331,
+        337,
+        347,
+        349,
+        353,
+        359,
+        367,
+        373,
+        379,
+        383,
+        389,
+        397,
+        401,
+        409,
+        419,
+        421,
+        431,
+        433,
+        439,
+        443,
+        449,
+        457,
+        461,
+        463,
+        467,
+        479,
+        487,
+        491,
+        499,
+        503,
+        509,
+        521,
+        523,
+        541,
+        547,
+        557
+      ],
+      "top_pairs_cap_ceiling_1e16": 933531711323464,
+      "finite_rest": "2838505708013/10000000000000000",
+      "infinite_rest": "3/40000",
+      "matching_cap_ceiling_1e16": 937120217031477,
+      "s13_background": "58307857305863286835576684949884945920829876231/64510248874430598864124500000000000000000000000",
+      "total_ceiling_1e16": 9975661894239964,
+      "strictly_excluded": true
+    },
+    "cutoff_record": {
+      "prime_cutoff": 240000,
+      "background": "1683591139974713377205405534863669/1807052247000000000000000000000000",
+      "charge": "31283/463320",
+      "gap": "1450368350286622794594465136331/1807052247000000000000000000000000",
+      "eliminated": true,
+      "corners": 64,
+      "forward_anchors": 3
+    }
+  },
+  "postprocess": {
+    "previous_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\repeat-cutoff-120000.json",
+    "previous_sha256": "48f15ebcf35542fd8cdc32c01535ab6073e12f28087e4426d0ddf24d773a953b",
+    "before": 28,
+    "after_uniform_charge_screen": 18,
+    "remaining_patterns": [
+      {
+        "cofactors": [
+          35,
+          55
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          55
+        ],
+        "starts": [
+          0,
+          1
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          65
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          77
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          85
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          91
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          95
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          115
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          119
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          133
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          143
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          145
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          155
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          161
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          175
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          187
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          203
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      },
+      {
+        "cofactors": [
+          35,
+          221
+        ],
+        "starts": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "native": {
+    "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\check_s13_prime_load.py",
+    "sha256": "c881de95782008834bfa1f6c0d6351c3d4afb1170d3b951a755061578ed671f7",
+    "command": "python -B -I -X utf8 work/private-colab-quad/check_s13_prime_load.py",
+    "exit_code": 0,
+    "output": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\s13-shared-prime-load.json",
+    "output_sha256": "45fb674d3cbef55e9e359e2a641aacdac7ac836b7ec31ed865a9ba4a3a2dd558"
+  }
+}

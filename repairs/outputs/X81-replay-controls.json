@@ -1,0 +1,1 @@
+[{"control": "changed mod-9 anchor", "rejected": true, "reason": "fixed old geometry"}, {"control": "one omitted ternary orbit", "rejected": true, "reason": "complete enumeration"}]

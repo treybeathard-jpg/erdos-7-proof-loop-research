@@ -1,0 +1,2554 @@
+{
+  "cap_summaries": [
+    {
+      "D17": "220/17",
+      "analytic_tail": "26652259687186961603/10000000000000000000000",
+      "beta13": "2048378229606821323527/2500000000000000000000",
+      "beta17": "4542134268109687578037/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "elapsed_seconds": 65.469,
+      "finite_suffix": "66174697158964286939/10000000000000000000000",
+      "label": "ordinary pure-17 cap 13/68",
+      "ordinary_upper": "2519714990590309611491/2500000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "cap_summary",
+      "scalar_control": "5475917172424317311711/5000000000000000000000",
+      "strict_cells_out_of_25": 19,
+      "suffix_total": "46413478423075624271/5000000000000000000000",
+      "undecided_cells_out_of_25": 6
+    },
+    {
+      "D17": "3756/289",
+      "analytic_tail": "26609654281796819157/10000000000000000000000",
+      "beta13": "8197307404552065229623/10000000000000000000000",
+      "beta17": "4542134268109687578037/5000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "elapsed_seconds": 64.938,
+      "finite_suffix": "16521889343521157749/2500000000000000000000",
+      "label": "<=3 effective 289 cap 217/1156",
+      "ordinary_upper": "2516112971917617900323/2500000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "cap_summary",
+      "scalar_control": "437462532058864373743/400000000000000000000",
+      "strict_cells_out_of_25": 20,
+      "suffix_total": "92697211655881450153/10000000000000000000000",
+      "undecided_cells_out_of_25": 5
+    },
+    {
+      "D17": "63644/4913",
+      "analytic_tail": "26642202123071231917/10000000000000000000000",
+      "beta13": "8194408656588599695327/10000000000000000000000",
+      "beta17": "4542134268109687578037/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "elapsed_seconds": 65.323,
+      "finite_suffix": "66154126671122228361/10000000000000000000000",
+      "label": "no new 4913 cap 3741/19652",
+      "ordinary_upper": "5037729373785151707587/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "cap_summary",
+      "scalar_control": "10948229414993556085543/10000000000000000000000",
+      "strict_cells_out_of_25": 20,
+      "suffix_total": "46398164397096730139/5000000000000000000000",
+      "undecided_cells_out_of_25": 5
+    }
+  ],
+  "completion": {
+    "complete": true,
+    "record_type": "complete",
+    "total_cells": 75,
+    "total_elapsed_seconds": 326.141,
+    "total_excluded": 59,
+    "total_phase_refinement_cells": 15,
+    "total_undecided": 16
+  },
+  "controls": [
+    {
+      "cap_name": "ordinary_pure17",
+      "no_debit_b221_4_b2431_4_upper": "2519714990590309611491/2500000000000000000000",
+      "no_debit_matches_archived": true,
+      "pure_17_union_cap": "13/68"
+    },
+    {
+      "b221_3_b2431_4_decimal": "0.9988544998943153155653",
+      "b221_3_b2431_4_upper": "9988544998943153155653/10000000000000000000000",
+      "b221_3_matches_archived_to_last_digit": true,
+      "cap_name": "effective289_at_most_3",
+      "no_debit_b221_4_b2431_4_upper": "2516112971917617900323/2500000000000000000000",
+      "no_debit_matches_archived": true,
+      "pure_17_union_cap": "217/1156"
+    },
+    {
+      "b221_3_b2431_4_decimal": "0.9999303781524537319533",
+      "b221_3_b2431_4_upper": "9999303781524537319533/10000000000000000000000",
+      "b221_3_matches_archived_to_last_digit": true,
+      "cap_name": "no_new_4913",
+      "no_debit_b221_4_b2431_4_upper": "5037729373785151707587/5000000000000000000000",
+      "no_debit_matches_archived": true,
+      "pure_17_union_cap": "3741/19652"
+    }
+  ],
+  "count_grid_75_cells": [
+    {
+      "D17": "220/17",
+      "b221": 0,
+      "b2431": 0,
+      "branch_native_decimal": "0.9727732481749580461547",
+      "branch_native_upper": "9727732481749580461547/10000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "6791/78650000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 4,
+      "post_hoc_upper": "19127153992240112582515091/19662500000000000000000000",
+      "prefix_upper": "1926981104980685842601/2000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 0,
+      "b2431": 1,
+      "branch_native_decimal": "0.9739282727822332368929",
+      "branch_native_upper": "9739282727822332368929/10000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "5481/78650000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 3,
+      "post_hoc_upper": "4787466165895165255101319/4915625000000000000000000",
+      "prefix_upper": "9646455770976181120387/10000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 0,
+      "b2431": 2,
+      "branch_native_decimal": "0.9750832973895084276311",
+      "branch_native_upper": "9750832973895084276311/10000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "4171/78650000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 2,
+      "post_hoc_upper": "19172575334921209458295461/19662500000000000000000000",
+      "prefix_upper": "9658006017048933027769/10000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 0,
+      "b2431": 3,
+      "branch_native_decimal": "0.9762383219967836183693",
+      "branch_native_upper": "9762383219967836183693/10000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "2861/78650000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 1,
+      "post_hoc_upper": "9597643003130878948092823/9831250000000000000000000",
+      "prefix_upper": "9669556263121684935151/10000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 0,
+      "b2431": 4,
+      "branch_native_decimal": "0.9773933466040588091075",
+      "branch_native_upper": "390957338641623523643/400000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "141/7150000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 0,
+      "post_hoc_upper": "1747090607054755121279621/1787500000000000000000000",
+      "prefix_upper": "9681106509194436842533/10000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 1,
+      "b2431": 0,
+      "branch_native_decimal": "0.9803964105829743050270",
+      "branch_native_upper": "980396410582974305027/1000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "6151/39325000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 4,
+      "post_hoc_upper": "2409630552885966534073789/2457812500000000000000000",
+      "prefix_upper": "75868258976434310951/78125000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 1,
+      "b2431": 1,
+      "branch_native_decimal": "0.9815514351902494957652",
+      "branch_native_upper": "2453878587975623739413/2500000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "687/4915625000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 3,
+      "post_hoc_upper": "19299755094428280710480497/19662500000000000000000000",
+      "prefix_upper": "972268739505634370911/1000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 1,
+      "b2431": 2,
+      "branch_native_decimal": "0.9827064597975246865034",
+      "branch_native_upper": "4913532298987623432517/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "4841/39325000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 2,
+      "post_hoc_upper": "9661232882884414574185341/9831250000000000000000000",
+      "prefix_upper": "2433559410282273904123/2500000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 1,
+      "b2431": 3,
+      "branch_native_decimal": "0.9838614844047998772416",
+      "branch_native_upper": "153728356938249980819/156250000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "161/1512500000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 1,
+      "post_hoc_upper": "1488090495162259814327759/1512500000000000000000000",
+      "prefix_upper": "4872893943600923761937/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 1,
+      "b2431": 4,
+      "branch_native_decimal": "0.9850165090120750679798",
+      "branch_native_upper": "4925082545060375339899/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "321/3575000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 0,
+      "post_hoc_upper": "440179252464771046003433/446875000000000000000000",
+      "prefix_upper": "1219667266659324928907/1250000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 2,
+      "b2431": 0,
+      "branch_native_decimal": "0.9880195729909905638992",
+      "branch_native_upper": "617512233119369102437/625000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "2487/19662500000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 4,
+      "post_hoc_upper": "19426934853935351962665533/19662500000000000000000000",
+      "prefix_upper": "195747375461275087809/200000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 2,
+      "b2431": 1,
+      "branch_native_decimal": "0.9891745975982657546374",
+      "branch_native_upper": "4945872987991328773187/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "4319/39325000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 3,
+      "post_hoc_upper": "9724822762637950200277859/9831250000000000000000000",
+      "prefix_upper": "1224864877392063287229/1250000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 2,
+      "b2431": 2,
+      "branch_native_decimal": "0.9903296222055409453756",
+      "branch_native_upper": "2475824055513852363439/2500000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "229/2457812500000000000000000",
+      "missing_221": 2,
+      "missing_2431": 2,
+      "post_hoc_upper": "19472356196616448838445903/19662500000000000000000000",
+      "prefix_upper": "4905234632604629102607/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 2,
+      "b2431": 3,
+      "branch_native_decimal": "0.9914846468128161361138",
+      "branch_native_upper": "4957423234064080680569/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "3009/39325000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 1,
+      "post_hoc_upper": "2436883358494624659542011/2457812500000000000000000",
+      "prefix_upper": "2455504877820502528149/2500000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 2,
+      "b2431": 4,
+      "branch_native_decimal": "0.9926396714200913268520",
+      "branch_native_upper": "248159917855022831713/250000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "107/1787500000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 0,
+      "post_hoc_upper": "1774343412663413246747843/1787500000000000000000000",
+      "prefix_upper": "4916784878677381009989/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 3,
+      "b2431": 0,
+      "branch_native_decimal": "0.9956427353990068227714",
+      "branch_native_upper": "4978213676995034113857/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "3797/39325000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 4,
+      "post_hoc_upper": "9788412642391485826370377/9831250000000000000000000",
+      "prefix_upper": "2465900099285979244793/2500000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 3,
+      "b2431": 1,
+      "branch_native_decimal": "0.9967977600062820135096",
+      "branch_native_upper": "1245997200007852516887/1250000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "1571/19662500000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 3,
+      "post_hoc_upper": "19599535956123520090630939/19662500000000000000000000",
+      "prefix_upper": "4937575321608334443277/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 3,
+      "b2431": 2,
+      "branch_native_decimal": "0.9979527846135572042478",
+      "branch_native_upper": "4989763923067786021239/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "2487/39325000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 2,
+      "post_hoc_upper": "4905561656866017132130281/4915625000000000000000000",
+      "prefix_upper": "617918805580588799621/625000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 3,
+      "b2431": 3,
+      "branch_native_decimal": "0.9991078092208323949860",
+      "branch_native_upper": "499553904610416197493/500000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "229/4915625000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 1,
+      "post_hoc_upper": "19644957298804616966411309/19662500000000000000000000",
+      "prefix_upper": "4949125567681086350659/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "220/17",
+      "b221": 3,
+      "b2431": 4,
+      "branch_native_decimal": "1.0002628338281075857242",
+      "branch_native_upper": "5001314169140537928621/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "107/3575000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 0,
+      "post_hoc_upper": "893984907733871154740977/893750000000000000000000",
+      "prefix_upper": "99098013814349246087/100000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "220/17",
+      "b221": 4,
+      "b2431": 0,
+      "branch_native_decimal": "1.0032658978070230816436",
+      "branch_native_upper": "2508164744517557704109/2500000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "131/1966250000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 4,
+      "post_hoc_upper": "789068628625223653712639/786500000000000000000000",
+      "prefix_upper": "4969916010612039783947/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "220/17",
+      "b221": 4,
+      "b2431": 1,
+      "branch_native_decimal": "1.0044209224142982723818",
+      "branch_native_upper": "5022104612071491361909/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "393/7865000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 3,
+      "post_hoc_upper": "246867829837139247258827/245781250000000000000000",
+      "prefix_upper": "2487845566824207868819/2500000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "220/17",
+      "b221": 4,
+      "b2431": 2,
+      "branch_native_decimal": "1.0055759470215734631200",
+      "branch_native_upper": "12569699337769668289/12500000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "131/3932500000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 2,
+      "post_hoc_upper": "3954427411662337643719269/3932500000000000000000000",
+      "prefix_upper": "4981466256684791691329/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "220/17",
+      "b221": 4,
+      "b2431": 3,
+      "branch_native_decimal": "1.0067309716288486538582",
+      "branch_native_upper": "5033654858144243269291/5000000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "131/7865000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 1,
+      "post_hoc_upper": "1979484772965223665648653/1966250000000000000000000",
+      "prefix_upper": "249362068986058382251/250000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "220/17",
+      "b221": 4,
+      "b2431": 4,
+      "branch_native_decimal": "1.0078859962361238445964",
+      "branch_native_upper": "2519714990590309611491/2500000000000000000000",
+      "cap_name": "ordinary_pure17",
+      "difference_native_minus_post_hoc": "0",
+      "missing_221": 0,
+      "missing_2431": 0,
+      "post_hoc_upper": "2519714990590309611491/2500000000000000000000",
+      "prefix_upper": "4993016502757543598711/5000000000000000000000",
+      "pure_17_union_cap": "13/68",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "3756/289",
+      "b221": 0,
+      "b2431": 0,
+      "branch_native_decimal": "0.9714820157774944215317",
+      "branch_native_upper": "9714820157774944215317/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "25357/1342770000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 4,
+      "post_hoc_upper": "326119226581386546100023863/335692500000000000000000000",
+      "prefix_upper": "2405530736529765691291/2500000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 0,
+      "b2431": 1,
+      "branch_native_decimal": "0.9726321201521507616172",
+      "branch_native_upper": "2431580300380376904043/2500000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "8301/111897500000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 3,
+      "post_hoc_upper": "6802193916545330615503271/6993593750000000000000000",
+      "prefix_upper": "9633623989865626166019/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 0,
+      "b2431": 2,
+      "branch_native_decimal": "0.9737822245268071017026",
+      "branch_native_upper": "4868911122634035508513/5000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "3959/134277000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 2,
+      "post_hoc_upper": "326891389406965192988290153/335692500000000000000000000",
+      "prefix_upper": "9645125033612189566873/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 0,
+      "b2431": 3,
+      "branch_native_decimal": "0.9749323289014634417881",
+      "branch_native_upper": "9749323289014634417881/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "22769/268554000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 1,
+      "post_hoc_upper": "163638735409877258216211649/167846250000000000000000000",
+      "prefix_upper": "603539129834922060483/625000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 0,
+      "b2431": 4,
+      "branch_native_decimal": "0.9760824332761197818735",
+      "branch_native_upper": "1952164866552239563747/2000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "1631/40690000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 0,
+      "post_hoc_upper": "9929198552501328481107771/10172500000000000000000000",
+      "prefix_upper": "4834063560552658184291/5000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 1,
+      "b2431": 0,
+      "branch_native_decimal": "0.9790727046502262660956",
+      "branch_native_upper": "2447681761625565665239/2500000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "-5417/335692500000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 4,
+      "post_hoc_upper": "16433368195289804041565131/16784625000000000000000000",
+      "prefix_upper": "9698029834846381210803/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 1,
+      "b2431": 1,
+      "branch_native_decimal": "0.9802228090248826061811",
+      "branch_native_upper": "9802228090248826061811/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "17529/447590000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 3,
+      "post_hoc_upper": "21936896354572360285029051/22379500000000000000000000",
+      "prefix_upper": "4854765439296472305829/5000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 1,
+      "b2431": 2,
+      "branch_native_decimal": "0.9813729133995389462665",
+      "branch_native_upper": "1962745826799077892533/2000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "-1487/268554000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 2,
+      "post_hoc_upper": "32943952673137472771956891/33569250000000000000000000",
+      "prefix_upper": "303782247573109625391/312500000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 1,
+      "b2431": 3,
+      "branch_native_decimal": "0.9825230177741952863520",
+      "branch_native_upper": "61407688610887205397/62500000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "257/5164500000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 1,
+      "post_hoc_upper": "5074240125294831556364647/5164500000000000000000000",
+      "prefix_upper": "9732532966086071413367/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 1,
+      "b2431": 4,
+      "branch_native_decimal": "0.9836731221488516264374",
+      "branch_native_upper": "4918365610744258132187/5000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "103/20345000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 0,
+      "post_hoc_upper": "6254009271911995731209/6357812500000000000000",
+      "prefix_upper": "9744034009832634814221/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 2,
+      "b2431": 0,
+      "branch_native_decimal": "0.9866633935229581106596",
+      "branch_native_upper": "2466658483807395276649/2500000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "4099/83923125000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 4,
+      "post_hoc_upper": "331215501230205615562581377/335692500000000000000000000",
+      "prefix_upper": "9773936723573699656443/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 2,
+      "b2431": 1,
+      "branch_native_decimal": "0.9878134978976144507451",
+      "branch_native_upper": "9878134978976144507451/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "46613/447590000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 3,
+      "post_hoc_upper": "55266930440499156501119087/55948750000000000000000000",
+      "prefix_upper": "4892718883660131528649/5000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 2,
+      "b2431": 2,
+      "branch_native_decimal": "0.9889636022722707908305",
+      "branch_native_upper": "1977927204544541581661/2000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "79817/1342770000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 2,
+      "post_hoc_upper": "331987664055784262450847667/335692500000000000000000000",
+      "prefix_upper": "1224617351383353307269/1250000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 2,
+      "b2431": 3,
+      "branch_native_decimal": "0.9901137066469271309159",
+      "branch_native_upper": "9901137066469271309159/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "3959/268554000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 1,
+      "post_hoc_upper": "83093436367143396473745203/83923125000000000000000000",
+      "prefix_upper": "4904219927406694929503/5000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 2,
+      "b2431": 4,
+      "branch_native_decimal": "0.9912638110215834710014",
+      "branch_native_upper": "4956319055107917355007/5000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "57/813800000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 0,
+      "post_hoc_upper": "10083631117617057858761029/10172500000000000000000000",
+      "prefix_upper": "9819940898559953259861/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 3,
+      "b2431": 0,
+      "branch_native_decimal": "0.9942540823956899552235",
+      "branch_native_upper": "1988508164791379910447/2000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "18559/1342770000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 4,
+      "post_hoc_upper": "166881819277307575146930067/167846250000000000000000000",
+      "prefix_upper": "4924921806150509051041/5000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 3,
+      "b2431": 1,
+      "branch_native_decimal": "0.9954041867703462953090",
+      "branch_native_upper": "995404186770346295309/1000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "15469/223795000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 3,
+      "post_hoc_upper": "111383239989134824579331093/111897500000000000000000000",
+      "prefix_upper": "9861344656047581502937/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 3,
+      "b2431": 2,
+      "branch_native_decimal": "0.9965542911450026353944",
+      "branch_native_upper": "1245692863931253294243/1250000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "4099/167846250000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 2,
+      "post_hoc_upper": "41816975172524224647765803/41961562500000000000000000",
+      "prefix_upper": "9872845699794144903791/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 3,
+      "b2431": 3,
+      "branch_native_decimal": "0.9977043955196589754799",
+      "branch_native_upper": "9977043955196589754799/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "107047/1342770000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 1,
+      "post_hoc_upper": "334921882792983120626259569/335692500000000000000000000",
+      "prefix_upper": "4942173371770354152323/5000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 3,
+      "b2431": 4,
+      "branch_native_decimal": "0.9988544998943153155653",
+      "branch_native_upper": "9988544998943153155653/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "57/1627600000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 0,
+      "post_hoc_upper": "5080423700087461273793829/5086250000000000000000000",
+      "prefix_upper": "19791695574574543411/20000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "3756/289",
+      "b221": 4,
+      "b2431": 0,
+      "branch_native_decimal": "1.0018447712684217997874",
+      "branch_native_upper": "5009223856342108998937/5000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "-14233/671385000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 4,
+      "post_hoc_upper": "336311775879024685025138891/335692500000000000000000000",
+      "prefix_upper": "9925750501028336547721/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "3756/289",
+      "b221": 4,
+      "b2431": 1,
+      "branch_native_decimal": "1.0029948756430781398729",
+      "branch_native_upper": "10029948756430781398729/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "15263/447590000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 3,
+      "post_hoc_upper": "28058154774317834039106003/27974375000000000000000000",
+      "prefix_upper": "310539110774215623393/312500000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "3756/289",
+      "b221": 4,
+      "b2431": 2,
+      "branch_native_decimal": "1.0041449800177344799583",
+      "branch_native_upper": "10041449800177344799583/10000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "-14233/1342770000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 2,
+      "post_hoc_upper": "337083938704603331913405181/335692500000000000000000000",
+      "prefix_upper": "994875258852146334943/1000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "3756/289",
+      "b221": 4,
+      "b2431": 3,
+      "branch_native_decimal": "1.0052950843923908200438",
+      "branch_native_upper": "5026475421961954100219/5000000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "30011/671385000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 1,
+      "post_hoc_upper": "168735010058696327678769163/167846250000000000000000000",
+      "prefix_upper": "1992050726453605350057/2000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "3756/289",
+      "b221": 4,
+      "b2431": 4,
+      "branch_native_decimal": "1.0064451887670471601292",
+      "branch_native_upper": "2516112971917617900323/2500000000000000000000",
+      "cap_name": "effective289_at_most_3",
+      "difference_native_minus_post_hoc": "0",
+      "missing_221": 0,
+      "missing_2431": 0,
+      "post_hoc_upper": "2516112971917617900323/2500000000000000000000",
+      "prefix_upper": "9971754676014590151139/10000000000000000000000",
+      "pure_17_union_cap": "217/1156",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 0,
+      "b2431": 0,
+      "branch_native_decimal": "0.9724684358511017156465",
+      "branch_native_upper": "1944936871702203431293/2000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "434787/22752730000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 4,
+      "post_hoc_upper": "11063155877221218769320577579/11376365000000000000000000000",
+      "prefix_upper": "9631888029716823696187/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 0,
+      "b2431": 1,
+      "branch_native_decimal": "0.9736222989730072625502",
+      "branch_native_upper": "4868111494865036312751/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "57251/812597500000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 3,
+      "post_hoc_upper": "1582326092179436538060157787/1625195000000000000000000000",
+      "prefix_upper": "1205428332616984895653/1250000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 0,
+      "b2431": 2,
+      "branch_native_decimal": "0.9747761620949128094538",
+      "branch_native_upper": "4873880810474564047269/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "123999/5688182500000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 2,
+      "post_hoc_upper": "11089409413290892763521631439/11376365000000000000000000000",
+      "prefix_upper": "482748264607746731713/500000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 0,
+      "b2431": 3,
+      "branch_native_decimal": "0.9759300252168183563575",
+      "branch_native_upper": "390372010086727342543/400000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "1664237/22752730000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 1,
+      "post_hoc_upper": "11102536181325729760622158369/11376365000000000000000000000",
+      "prefix_upper": "9666503923373990103297/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 0,
+      "b2431": 4,
+      "branch_native_decimal": "0.9770838883387239032611",
+      "branch_native_upper": "9770838883387239032611/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "10131/413686000000000000000000000",
+      "missing_221": 4,
+      "missing_2431": 0,
+      "post_hoc_upper": "1010514813578233341611153209/1034215000000000000000000000",
+      "prefix_upper": "9678042554593045572333/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 1,
+      "b2431": 0,
+      "branch_native_decimal": "0.9800839324556783252106",
+      "branch_native_upper": "4900419662278391626053/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "7717/203149375000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 4,
+      "post_hoc_upper": "1592827506607306135740579331/1625195000000000000000000000",
+      "prefix_upper": "2427010748940647447957/2500000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 1,
+      "b2431": 1,
+      "branch_native_decimal": "0.9812377955775838721143",
+      "branch_native_upper": "9812377955775838721143/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "406509/4550546000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 3,
+      "post_hoc_upper": "11162919314285979947284582247/11376365000000000000000000000",
+      "prefix_upper": "1943916325396329052173/2000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 1,
+      "b2431": 2,
+      "branch_native_decimal": "0.9823916586994894190179",
+      "branch_native_upper": "9823916586994894190179/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "925513/22752730000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 2,
+      "post_hoc_upper": "11176046082320816944385109177/11376365000000000000000000000",
+      "prefix_upper": "9731120258200700729901/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 1,
+      "b2431": 3,
+      "branch_native_decimal": "0.9835455218213949659216",
+      "branch_native_upper": "614715951138371853701/625000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "80529/875105000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 1,
+      "post_hoc_upper": "860705603873511841652741239/875105000000000000000000000",
+      "prefix_upper": "4871329444709878099469/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 1,
+      "b2431": 4,
+      "branch_native_decimal": "0.9846993849433005128252",
+      "branch_native_upper": "2461748462358251282063/2500000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "44851/1034215000000000000000000000",
+      "missing_221": 3,
+      "missing_2431": 0,
+      "post_hoc_upper": "1018390874399135539871469367/1034215000000000000000000000",
+      "prefix_upper": "4877098760319405833987/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 2,
+      "b2431": 0,
+      "branch_native_decimal": "0.9876994290602549347746",
+      "branch_native_upper": "4938497145301274673873/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "-245363/5688182500000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 4,
+      "post_hoc_upper": "2247285843056213426209506611/2275273000000000000000000000",
+      "prefix_upper": "2446049490452088971867/2500000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 2,
+      "b2431": 1,
+      "branch_native_decimal": "0.9888532921821604816783",
+      "branch_native_upper": "9888532921821604816783/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "186789/22752730000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 3,
+      "post_hoc_upper": "2249911196663180825629611997/2275273000000000000000000000",
+      "prefix_upper": "1959147318605482271301/2000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 2,
+      "b2431": 2,
+      "branch_native_decimal": "0.9900071553040660285820",
+      "branch_native_upper": "495003577652033014291/500000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "135503/2275273000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 2,
+      "post_hoc_upper": "2252536550270148225049717383/2275273000000000000000000000",
+      "prefix_upper": "4903637612123233412771/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 2,
+      "b2431": 3,
+      "branch_native_decimal": "0.9911610184259715754856",
+      "branch_native_upper": "1238951273032464469357/1250000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "123999/11376365000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 1,
+      "post_hoc_upper": "2255161903877115624469822769/2275273000000000000000000000",
+      "prefix_upper": "4909406927732761147289/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 2,
+      "b2431": 4,
+      "branch_native_decimal": "0.9923148815478771223892",
+      "branch_native_upper": "2480787203869692805973/2500000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "-39047/1034215000000000000000000000",
+      "missing_221": 2,
+      "missing_2431": 0,
+      "post_hoc_upper": "41050677408801509525271421/41368600000000000000000000",
+      "prefix_upper": "4915176243342288881807/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 3,
+      "b2431": 0,
+      "branch_native_decimal": "0.9953149256648315443387",
+      "branch_native_upper": "9953149256648315443387/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "-110387/4550546000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 4,
+      "post_hoc_upper": "11323065884310991311911010793/11376365000000000000000000000",
+      "prefix_upper": "9860352927854121983109/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 3,
+      "b2431": 1,
+      "branch_native_decimal": "0.9964687887867370912424",
+      "branch_native_upper": "1245585985983421364053/1250000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "308153/11376365000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 3,
+      "post_hoc_upper": "11336192652345828309011537723/11376365000000000000000000000",
+      "prefix_upper": "4935945779536588726073/5000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 3,
+      "b2431": 2,
+      "branch_native_decimal": "0.9976226519086426381461",
+      "branch_native_upper": "9976226519086426381461/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "1784547/22752730000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 2,
+      "post_hoc_upper": "11349319420380665306112064653/11376365000000000000000000000",
+      "prefix_upper": "9883430190292232921183/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 3,
+      "b2431": 3,
+      "branch_native_decimal": "0.9987765150305481850497",
+      "branch_native_upper": "9987765150305481850497/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "135503/4550546000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 1,
+      "post_hoc_upper": "11362446188415502303212591583/11376365000000000000000000000",
+      "prefix_upper": "9894968821511288390219/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 3,
+      "b2431": 4,
+      "branch_native_decimal": "0.9999303781524537319533",
+      "branch_native_upper": "9999303781524537319533/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "-39047/2068430000000000000000000000",
+      "missing_221": 1,
+      "missing_2431": 0,
+      "post_hoc_upper": "1034142996040939936392101683/1034215000000000000000000000",
+      "prefix_upper": "1981301490546068771851/2000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "excluded",
+      "strict_below_1": true
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 4,
+      "b2431": 0,
+      "branch_native_decimal": "1.0029304222694081539028",
+      "branch_native_upper": "2507326055673520384757/2500000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "-61209/11376365000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 4,
+      "post_hoc_upper": "11409702553340915492774488531/11376365000000000000000000000",
+      "prefix_upper": "7949206315119910463/8000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 4,
+      "b2431": 1,
+      "branch_native_decimal": "1.0040842853913137008065",
+      "branch_native_upper": "2008168570782627401613/2000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "1045823/22752730000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 3,
+      "post_hoc_upper": "11422829321375752489875015461/11376365000000000000000000000",
+      "prefix_upper": "9948046525118943547787/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 4,
+      "b2431": 2,
+      "branch_native_decimal": "1.0052381485132192477101",
+      "branch_native_upper": "10052381485132192477101/10000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "-61209/22752730000000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 2,
+      "post_hoc_upper": "11435956089410589486975542391/11376365000000000000000000000",
+      "prefix_upper": "9959585156337999016823/10000000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 4,
+      "b2431": 3,
+      "branch_native_decimal": "1.0063920116351247946138",
+      "branch_native_upper": "5031960058175623973069/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "138379/2844091250000000000000000000",
+      "missing_221": 0,
+      "missing_2431": 1,
+      "post_hoc_upper": "11449082857445426484076069321/11376365000000000000000000000",
+      "prefix_upper": "498556189377852724293/500000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    },
+    {
+      "D17": "63644/4913",
+      "b221": 4,
+      "b2431": 4,
+      "branch_native_decimal": "1.0075458747570303415174",
+      "branch_native_upper": "5037729373785151707587/5000000000000000000000",
+      "cap_name": "no_new_4913",
+      "difference_native_minus_post_hoc": "0",
+      "missing_221": 0,
+      "missing_2431": 0,
+      "post_hoc_upper": "5037729373785151707587/5000000000000000000000",
+      "prefix_upper": "623916401173506872181/625000000000000000000",
+      "pure_17_union_cap": "3741/19652",
+      "record_type": "grid_cell",
+      "status": "undecided",
+      "strict_below_1": false
+    }
+  ],
+  "metadata": {
+    "core_sha256": "7539403a82516cdea2a37c662623c256751b1b34fff702eca3754e8e7c95ca27",
+    "cpu_count": 2,
+    "d11_d13_trigger": "D11 >= 2 and D13 >= 2 (missing 2431 slots)",
+    "d13_trigger": "D13 >= 2 (missing 221 slots)",
+    "driver_sha256": "158263200677fab47b39ae629cdcc53a7916e9122a1b53fb8ad62e574d88e943",
+    "hostname": "2355d3bcb365",
+    "lower_depth": 2,
+    "machine": "x86_64",
+    "prefix_limit": 16000,
+    "python": "3.13.18",
+    "record_type": "metadata",
+    "release": "6.6.159+",
+    "scalar_limit": 300000,
+    "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+    "system": "Linux",
+    "unit": 10000000000000000000000
+  },
+  "phase_placement_refinement_separate": {
+    "crossing_count_histogram": {
+      "0": 25,
+      "1": 9,
+      "10": 1,
+      "12": 2,
+      "16": 1,
+      "2": 16,
+      "3": 11,
+      "4": 22,
+      "5": 4,
+      "6": 8,
+      "7": 2,
+      "8": 7,
+      "9": 1
+    },
+    "distinct_phase_profiles": 109,
+    "labeled_partitions_enumerated": 4140,
+    "note": "Separate from the 75-cell count profiles: evaluates coupled (187, 221) 17-slice crossing count K = sum_r a_r b_r inside the stage-17 recurrence gated by D11>=2 and D13>=2 for unresolved b221=4 count cells (assuming b187=4).",
+    "refinements": [
+      {
+        "b221": 4,
+        "b2431": 0,
+        "boundary_excluded_upper": "9998008239851975094289/10000000000000000000000",
+        "boundary_undecided_upper": "10009558485924727001671/10000000000000000000000",
+        "cap_name": "ordinary_pure17",
+        "excluded_profiles_out_of_109": 59,
+        "first_excluded_K": 3,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0021108731997478909053",
+            "branch_native_upper": "10021108731997478909053/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0009558485924727001671",
+            "branch_native_upper": "10009558485924727001671/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "0.9998008239851975094289",
+            "branch_native_upper": "9998008239851975094289/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9986457993779223186907",
+            "branch_native_upper": "9986457993779223186907/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9974907747706471279525",
+            "branch_native_upper": "398996309908258851181/400000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9963357501633719372143",
+            "branch_native_upper": "9963357501633719372143/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9951807255560967464760",
+            "branch_native_upper": "248795181389024186619/250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9940257009488215557378",
+            "branch_native_upper": "4970128504744107778689/5000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 2,
+        "pure_17_union_cap": "13/68",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 50
+      },
+      {
+        "b221": 4,
+        "b2431": 1,
+        "boundary_excluded_upper": "9998008239851975094289/10000000000000000000000",
+        "boundary_undecided_upper": "10009558485924727001671/10000000000000000000000",
+        "cap_name": "ordinary_pure17",
+        "excluded_profiles_out_of_109": 48,
+        "first_excluded_K": 4,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0032658978070230816436",
+            "branch_native_upper": "2508164744517557704109/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0021108731997478909053",
+            "branch_native_upper": "10021108731997478909053/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0009558485924727001671",
+            "branch_native_upper": "10009558485924727001671/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9998008239851975094289",
+            "branch_native_upper": "9998008239851975094289/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9986457993779223186907",
+            "branch_native_upper": "9986457993779223186907/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9974907747706471279525",
+            "branch_native_upper": "398996309908258851181/400000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9963357501633719372143",
+            "branch_native_upper": "9963357501633719372143/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9951807255560967464760",
+            "branch_native_upper": "248795181389024186619/250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9940257009488215557378",
+            "branch_native_upper": "4970128504744107778689/5000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 3,
+        "pure_17_union_cap": "13/68",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 61
+      },
+      {
+        "b221": 4,
+        "b2431": 2,
+        "boundary_excluded_upper": "9998008239851975094289/10000000000000000000000",
+        "boundary_undecided_upper": "10009558485924727001671/10000000000000000000000",
+        "cap_name": "ordinary_pure17",
+        "excluded_profiles_out_of_109": 26,
+        "first_excluded_K": 5,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0044209224142982723818",
+            "branch_native_upper": "5022104612071491361909/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0032658978070230816436",
+            "branch_native_upper": "2508164744517557704109/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0021108731997478909053",
+            "branch_native_upper": "10021108731997478909053/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0009558485924727001671",
+            "branch_native_upper": "10009558485924727001671/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9998008239851975094289",
+            "branch_native_upper": "9998008239851975094289/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9986457993779223186907",
+            "branch_native_upper": "9986457993779223186907/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9974907747706471279525",
+            "branch_native_upper": "398996309908258851181/400000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9963357501633719372143",
+            "branch_native_upper": "9963357501633719372143/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9951807255560967464760",
+            "branch_native_upper": "248795181389024186619/250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9940257009488215557378",
+            "branch_native_upper": "4970128504744107778689/5000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 4,
+        "pure_17_union_cap": "13/68",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 83
+      },
+      {
+        "b221": 4,
+        "b2431": 3,
+        "boundary_excluded_upper": "9998008239851975094289/10000000000000000000000",
+        "boundary_undecided_upper": "10009558485924727001671/10000000000000000000000",
+        "cap_name": "ordinary_pure17",
+        "excluded_profiles_out_of_109": 22,
+        "first_excluded_K": 6,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0055759470215734631200",
+            "branch_native_upper": "12569699337769668289/12500000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0044209224142982723818",
+            "branch_native_upper": "5022104612071491361909/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0032658978070230816436",
+            "branch_native_upper": "2508164744517557704109/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0021108731997478909053",
+            "branch_native_upper": "10021108731997478909053/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "1.0009558485924727001671",
+            "branch_native_upper": "10009558485924727001671/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9998008239851975094289",
+            "branch_native_upper": "9998008239851975094289/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9986457993779223186907",
+            "branch_native_upper": "9986457993779223186907/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9974907747706471279525",
+            "branch_native_upper": "398996309908258851181/400000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9963357501633719372143",
+            "branch_native_upper": "9963357501633719372143/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9951807255560967464760",
+            "branch_native_upper": "248795181389024186619/250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 11,
+            "branch_native_decimal": "0.9940257009488215557378",
+            "branch_native_upper": "4970128504744107778689/5000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 5,
+        "pure_17_union_cap": "13/68",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 87
+      },
+      {
+        "b221": 4,
+        "b2431": 4,
+        "boundary_excluded_upper": "9998008239851975094289/10000000000000000000000",
+        "boundary_undecided_upper": "10009558485924727001671/10000000000000000000000",
+        "cap_name": "ordinary_pure17",
+        "excluded_profiles_out_of_109": 14,
+        "first_excluded_K": 7,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0067309716288486538582",
+            "branch_native_upper": "5033654858144243269291/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0055759470215734631200",
+            "branch_native_upper": "12569699337769668289/12500000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0044209224142982723818",
+            "branch_native_upper": "5022104612071491361909/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0032658978070230816436",
+            "branch_native_upper": "2508164744517557704109/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "1.0021108731997478909053",
+            "branch_native_upper": "10021108731997478909053/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "1.0009558485924727001671",
+            "branch_native_upper": "10009558485924727001671/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9998008239851975094289",
+            "branch_native_upper": "9998008239851975094289/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9986457993779223186907",
+            "branch_native_upper": "9986457993779223186907/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9974907747706471279525",
+            "branch_native_upper": "398996309908258851181/400000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9963357501633719372143",
+            "branch_native_upper": "9963357501633719372143/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 11,
+            "branch_native_decimal": "0.9951807255560967464760",
+            "branch_native_upper": "248795181389024186619/250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 12,
+            "branch_native_decimal": "0.9940257009488215557378",
+            "branch_native_upper": "4970128504744107778689/5000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 6,
+        "pure_17_union_cap": "13/68",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 95
+      },
+      {
+        "b221": 4,
+        "b2431": 0,
+        "boundary_excluded_upper": "1999089125038218239233/2000000000000000000000",
+        "boundary_undecided_upper": "500347333446882729851/500000000000000000000",
+        "cap_name": "effective289_at_most_3",
+        "excluded_profiles_out_of_109": 75,
+        "first_excluded_K": 2,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0006946668937654597020",
+            "branch_native_upper": "500347333446882729851/500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "0.9995445625191091196165",
+            "branch_native_upper": "1999089125038218239233/2000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "0.9983944581444527795311",
+            "branch_native_upper": "9983944581444527795311/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9972443537697964394456",
+            "branch_native_upper": "1246555442212245549307/1250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9960942493951400993602",
+            "branch_native_upper": "4980471246975700496801/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9949441450204837592748",
+            "branch_native_upper": "2487360362551209398187/2500000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9937940406458274191893",
+            "branch_native_upper": "9937940406458274191893/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9926439362711710791039",
+            "branch_native_upper": "9926439362711710791039/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 1,
+        "pure_17_union_cap": "217/1156",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 34
+      },
+      {
+        "b221": 4,
+        "b2431": 1,
+        "boundary_excluded_upper": "1999089125038218239233/2000000000000000000000",
+        "boundary_undecided_upper": "500347333446882729851/500000000000000000000",
+        "cap_name": "effective289_at_most_3",
+        "excluded_profiles_out_of_109": 59,
+        "first_excluded_K": 3,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0018447712684217997874",
+            "branch_native_upper": "5009223856342108998937/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0006946668937654597020",
+            "branch_native_upper": "500347333446882729851/500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "0.9995445625191091196165",
+            "branch_native_upper": "1999089125038218239233/2000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9983944581444527795311",
+            "branch_native_upper": "9983944581444527795311/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9972443537697964394456",
+            "branch_native_upper": "1246555442212245549307/1250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9960942493951400993602",
+            "branch_native_upper": "4980471246975700496801/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9949441450204837592748",
+            "branch_native_upper": "2487360362551209398187/2500000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9937940406458274191893",
+            "branch_native_upper": "9937940406458274191893/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9926439362711710791039",
+            "branch_native_upper": "9926439362711710791039/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 2,
+        "pure_17_union_cap": "217/1156",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 50
+      },
+      {
+        "b221": 4,
+        "b2431": 2,
+        "boundary_excluded_upper": "1999089125038218239233/2000000000000000000000",
+        "boundary_undecided_upper": "500347333446882729851/500000000000000000000",
+        "cap_name": "effective289_at_most_3",
+        "excluded_profiles_out_of_109": 48,
+        "first_excluded_K": 4,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0029948756430781398729",
+            "branch_native_upper": "10029948756430781398729/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0018447712684217997874",
+            "branch_native_upper": "5009223856342108998937/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0006946668937654597020",
+            "branch_native_upper": "500347333446882729851/500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9995445625191091196165",
+            "branch_native_upper": "1999089125038218239233/2000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9983944581444527795311",
+            "branch_native_upper": "9983944581444527795311/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9972443537697964394456",
+            "branch_native_upper": "1246555442212245549307/1250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9960942493951400993602",
+            "branch_native_upper": "4980471246975700496801/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9949441450204837592748",
+            "branch_native_upper": "2487360362551209398187/2500000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9937940406458274191893",
+            "branch_native_upper": "9937940406458274191893/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9926439362711710791039",
+            "branch_native_upper": "9926439362711710791039/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 3,
+        "pure_17_union_cap": "217/1156",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 61
+      },
+      {
+        "b221": 4,
+        "b2431": 3,
+        "boundary_excluded_upper": "1999089125038218239233/2000000000000000000000",
+        "boundary_undecided_upper": "500347333446882729851/500000000000000000000",
+        "cap_name": "effective289_at_most_3",
+        "excluded_profiles_out_of_109": 26,
+        "first_excluded_K": 5,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0041449800177344799583",
+            "branch_native_upper": "10041449800177344799583/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0029948756430781398729",
+            "branch_native_upper": "10029948756430781398729/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0018447712684217997874",
+            "branch_native_upper": "5009223856342108998937/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0006946668937654597020",
+            "branch_native_upper": "500347333446882729851/500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9995445625191091196165",
+            "branch_native_upper": "1999089125038218239233/2000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9983944581444527795311",
+            "branch_native_upper": "9983944581444527795311/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9972443537697964394456",
+            "branch_native_upper": "1246555442212245549307/1250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9960942493951400993602",
+            "branch_native_upper": "4980471246975700496801/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9949441450204837592748",
+            "branch_native_upper": "2487360362551209398187/2500000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9937940406458274191893",
+            "branch_native_upper": "9937940406458274191893/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 11,
+            "branch_native_decimal": "0.9926439362711710791039",
+            "branch_native_upper": "9926439362711710791039/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 4,
+        "pure_17_union_cap": "217/1156",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 83
+      },
+      {
+        "b221": 4,
+        "b2431": 4,
+        "boundary_excluded_upper": "1999089125038218239233/2000000000000000000000",
+        "boundary_undecided_upper": "500347333446882729851/500000000000000000000",
+        "cap_name": "effective289_at_most_3",
+        "excluded_profiles_out_of_109": 22,
+        "first_excluded_K": 6,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0052950843923908200438",
+            "branch_native_upper": "5026475421961954100219/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0041449800177344799583",
+            "branch_native_upper": "10041449800177344799583/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0029948756430781398729",
+            "branch_native_upper": "10029948756430781398729/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0018447712684217997874",
+            "branch_native_upper": "5009223856342108998937/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "1.0006946668937654597020",
+            "branch_native_upper": "500347333446882729851/500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9995445625191091196165",
+            "branch_native_upper": "1999089125038218239233/2000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9983944581444527795311",
+            "branch_native_upper": "9983944581444527795311/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9972443537697964394456",
+            "branch_native_upper": "1246555442212245549307/1250000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9960942493951400993602",
+            "branch_native_upper": "4980471246975700496801/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9949441450204837592748",
+            "branch_native_upper": "2487360362551209398187/2500000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 11,
+            "branch_native_decimal": "0.9937940406458274191893",
+            "branch_native_upper": "9937940406458274191893/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 12,
+            "branch_native_decimal": "0.9926439362711710791039",
+            "branch_native_upper": "9926439362711710791039/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 5,
+        "pure_17_union_cap": "217/1156",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 87
+      },
+      {
+        "b221": 4,
+        "b2431": 0,
+        "boundary_excluded_upper": "9994688329036915131919/10000000000000000000000",
+        "boundary_undecided_upper": "2001245392051194120191/2000000000000000000000",
+        "cap_name": "no_new_4913",
+        "excluded_profiles_out_of_109": 59,
+        "first_excluded_K": 3,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0017765591475026069992",
+            "branch_native_upper": "1252220698934378258749/1250000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0006226960255970600955",
+            "branch_native_upper": "2001245392051194120191/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "0.9994688329036915131919",
+            "branch_native_upper": "9994688329036915131919/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9983149697817859662883",
+            "branch_native_upper": "9983149697817859662883/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9971611066598804193846",
+            "branch_native_upper": "4985805533299402096923/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9960072435379748724810",
+            "branch_native_upper": "996007243537974872481/1000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9948533804160693255773",
+            "branch_native_upper": "9948533804160693255773/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9936995172941637786737",
+            "branch_native_upper": "9936995172941637786737/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 2,
+        "pure_17_union_cap": "3741/19652",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 50
+      },
+      {
+        "b221": 4,
+        "b2431": 1,
+        "boundary_excluded_upper": "9994688329036915131919/10000000000000000000000",
+        "boundary_undecided_upper": "2001245392051194120191/2000000000000000000000",
+        "cap_name": "no_new_4913",
+        "excluded_profiles_out_of_109": 48,
+        "first_excluded_K": 4,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0029304222694081539028",
+            "branch_native_upper": "2507326055673520384757/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0017765591475026069992",
+            "branch_native_upper": "1252220698934378258749/1250000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0006226960255970600955",
+            "branch_native_upper": "2001245392051194120191/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "0.9994688329036915131919",
+            "branch_native_upper": "9994688329036915131919/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9983149697817859662883",
+            "branch_native_upper": "9983149697817859662883/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9971611066598804193846",
+            "branch_native_upper": "4985805533299402096923/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9960072435379748724810",
+            "branch_native_upper": "996007243537974872481/1000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9948533804160693255773",
+            "branch_native_upper": "9948533804160693255773/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9936995172941637786737",
+            "branch_native_upper": "9936995172941637786737/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 3,
+        "pure_17_union_cap": "3741/19652",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 61
+      },
+      {
+        "b221": 4,
+        "b2431": 2,
+        "boundary_excluded_upper": "9994688329036915131919/10000000000000000000000",
+        "boundary_undecided_upper": "2001245392051194120191/2000000000000000000000",
+        "cap_name": "no_new_4913",
+        "excluded_profiles_out_of_109": 26,
+        "first_excluded_K": 5,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0040842853913137008065",
+            "branch_native_upper": "2008168570782627401613/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0029304222694081539028",
+            "branch_native_upper": "2507326055673520384757/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0017765591475026069992",
+            "branch_native_upper": "1252220698934378258749/1250000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0006226960255970600955",
+            "branch_native_upper": "2001245392051194120191/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "0.9994688329036915131919",
+            "branch_native_upper": "9994688329036915131919/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9983149697817859662883",
+            "branch_native_upper": "9983149697817859662883/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9971611066598804193846",
+            "branch_native_upper": "4985805533299402096923/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9960072435379748724810",
+            "branch_native_upper": "996007243537974872481/1000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9948533804160693255773",
+            "branch_native_upper": "9948533804160693255773/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9936995172941637786737",
+            "branch_native_upper": "9936995172941637786737/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 4,
+        "pure_17_union_cap": "3741/19652",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 83
+      },
+      {
+        "b221": 4,
+        "b2431": 3,
+        "boundary_excluded_upper": "9994688329036915131919/10000000000000000000000",
+        "boundary_undecided_upper": "2001245392051194120191/2000000000000000000000",
+        "cap_name": "no_new_4913",
+        "excluded_profiles_out_of_109": 22,
+        "first_excluded_K": 6,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0052381485132192477101",
+            "branch_native_upper": "10052381485132192477101/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0040842853913137008065",
+            "branch_native_upper": "2008168570782627401613/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0029304222694081539028",
+            "branch_native_upper": "2507326055673520384757/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0017765591475026069992",
+            "branch_native_upper": "1252220698934378258749/1250000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "1.0006226960255970600955",
+            "branch_native_upper": "2001245392051194120191/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "0.9994688329036915131919",
+            "branch_native_upper": "9994688329036915131919/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9983149697817859662883",
+            "branch_native_upper": "9983149697817859662883/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9971611066598804193846",
+            "branch_native_upper": "4985805533299402096923/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9960072435379748724810",
+            "branch_native_upper": "996007243537974872481/1000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9948533804160693255773",
+            "branch_native_upper": "9948533804160693255773/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 11,
+            "branch_native_decimal": "0.9936995172941637786737",
+            "branch_native_upper": "9936995172941637786737/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 5,
+        "pure_17_union_cap": "3741/19652",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 87
+      },
+      {
+        "b221": 4,
+        "b2431": 4,
+        "boundary_excluded_upper": "9994688329036915131919/10000000000000000000000",
+        "boundary_undecided_upper": "2001245392051194120191/2000000000000000000000",
+        "cap_name": "no_new_4913",
+        "excluded_profiles_out_of_109": 14,
+        "first_excluded_K": 7,
+        "in_recurrence_K_sweep": [
+          {
+            "K": 1,
+            "branch_native_decimal": "1.0063920116351247946138",
+            "branch_native_upper": "5031960058175623973069/5000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 2,
+            "branch_native_decimal": "1.0052381485132192477101",
+            "branch_native_upper": "10052381485132192477101/10000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 3,
+            "branch_native_decimal": "1.0040842853913137008065",
+            "branch_native_upper": "2008168570782627401613/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 4,
+            "branch_native_decimal": "1.0029304222694081539028",
+            "branch_native_upper": "2507326055673520384757/2500000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 5,
+            "branch_native_decimal": "1.0017765591475026069992",
+            "branch_native_upper": "1252220698934378258749/1250000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 6,
+            "branch_native_decimal": "1.0006226960255970600955",
+            "branch_native_upper": "2001245392051194120191/2000000000000000000000",
+            "strict_below_1": false
+          },
+          {
+            "K": 7,
+            "branch_native_decimal": "0.9994688329036915131919",
+            "branch_native_upper": "9994688329036915131919/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 8,
+            "branch_native_decimal": "0.9983149697817859662883",
+            "branch_native_upper": "9983149697817859662883/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 9,
+            "branch_native_decimal": "0.9971611066598804193846",
+            "branch_native_upper": "4985805533299402096923/5000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 10,
+            "branch_native_decimal": "0.9960072435379748724810",
+            "branch_native_upper": "996007243537974872481/1000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 11,
+            "branch_native_decimal": "0.9948533804160693255773",
+            "branch_native_upper": "9948533804160693255773/10000000000000000000000",
+            "strict_below_1": true
+          },
+          {
+            "K": 12,
+            "branch_native_decimal": "0.9936995172941637786737",
+            "branch_native_upper": "9936995172941637786737/10000000000000000000000",
+            "strict_below_1": true
+          }
+        ],
+        "largest_undecided_K": 6,
+        "pure_17_union_cap": "3741/19652",
+        "record_type": "phase_placement_refinement",
+        "remaining_profiles_out_of_109": 95
+      }
+    ]
+  },
+  "tail_verification": {
+    "all_finite_lower_below_upper": true,
+    "boundary": 980,
+    "finite_lower_samples": 40,
+    "low19_and_upper19": {
+      "1": {
+        "lower19": "457865731890312421963/5000000000000000000000",
+        "upper19": "464733105889665841543/5000000000000000000000"
+      },
+      "2": {
+        "lower19": "2826593569268382169389/2500000000000000000000",
+        "upper19": "1423561941291074402331/1250000000000000000000"
+      },
+      "3": {
+        "lower19": "10719893027498792185109/2500000000000000000000",
+        "upper19": "43067896193491221661387/10000000000000000000000"
+      }
+    },
+    "tail_elapsed_seconds": 130.183,
+    "upper19_affine_slope": "45531144590619634533667/2500000000000000000000",
+    "upper19_monotone": true
+  }
+}

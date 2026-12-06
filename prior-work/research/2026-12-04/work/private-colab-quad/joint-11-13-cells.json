@@ -1,0 +1,70 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\joint_11_13_cells.py",
+  "sha256": "b5a5362a6735e21ba6e76a590900769639d4520efeb3d571a9ced09355da358f",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\joint_11_13_cells.py"
+  ],
+  "exit_code": 0,
+  "source_sha256": "12e6de4717879cd8022fd0be4229ebc141f3fe1af30b66b2e123edd4cbba9435",
+  "delta3": "664292602860888934851/2000000000000000000000",
+  "delta4": "3127298417022267682659/10000000000000000000000",
+  "integrated_19_cap_in_three_core": "1618731/21428960",
+  "controls": [
+    {
+      "lifted_rows_required_per_cell": 4,
+      "max_fillable_cells": 42,
+      "relaxed_maximum_strips_11": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "relaxed_maximum_strips_13": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "lifted_rows_required_per_cell": 5,
+      "max_fillable_cells": 30,
+      "relaxed_maximum_strips_11": [
+        4,
+        4,
+        4,
+        0,
+        0,
+        0
+      ],
+      "relaxed_maximum_strips_13": [
+        5,
+        5,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "board": [
+    6,
+    8
+  ],
+  "potentially_masked_cells": 12,
+  "min_clean_cells": 36,
+  "min_cells_with_another_overflow_label": 6
+}

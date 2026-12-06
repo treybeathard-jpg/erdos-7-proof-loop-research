@@ -1,0 +1,83 @@
+{
+  "driver_sha256": "1e23efdb952fd24aad19f8eb48ce85e48f5cf7e1effaade6df630dd2596144a4",
+  "missing_effective_221_credit": "3938030410451099130158079/517107500000000000000000000",
+  "replay": [
+    {
+      "checker_sha256": "1e23efdb952fd24aad19f8eb48ce85e48f5cf7e1effaade6df630dd2596144a4",
+      "lower_depth": 2,
+      "only_replaced_input": "D_17 = 16 * surviving Haar mass lower bound",
+      "prefix_limit": 16000,
+      "python": "3.13.17",
+      "scalar_limit": 300000,
+      "schedule": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-03\\x20-look-at-obsidian-think-deeply\\work\\sol_analytic\\s4-four-11\\s4-k4-late-refined.json",
+      "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+      "source": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-03\\x20-look-at-obsidian-think-deeply\\work\\sol_analytic\\s4-four-11\\check_s4_saturated_rolling.py",
+      "source_sha256": "7539403a82516cdea2a37c662623c256751b1b34fff702eca3754e8e7c95ca27",
+      "system": "Windows"
+    },
+    {
+      "D_17": "63644/4913",
+      "analytic_tail": "26642202123071231917/10000000000000000000000",
+      "approx_total": 1.0075458747570303,
+      "beta_13": "8194408656588599695327/10000000000000000000000",
+      "beta_17": "4542134268109687578037/5000000000000000000000",
+      "case": "bare17_3_and_new4913_zero",
+      "directed_trace": {
+        "baseline_digest": "4c94c2f623f0c684ab7e04ce74edb1ada7ae2df813e390762855d2132bb38279",
+        "finite_state_count": 40,
+        "first_axes": [
+          [
+            13,
+            "1805591343411400304673/10000000000000000000000"
+          ],
+          [
+            17,
+            "457865731890312421963/5000000000000000000000"
+          ],
+          [
+            19,
+            "28253018106261481893/625000000000000000000"
+          ],
+          [
+            23,
+            "120460152154386642523/5000000000000000000000"
+          ],
+          [
+            29,
+            "71056578596837634533/5000000000000000000000"
+          ],
+          [
+            31,
+            "17058762118701668329/2000000000000000000000"
+          ],
+          [
+            37,
+            "10864207558530605989/2000000000000000000000"
+          ],
+          [
+            41,
+            "35442546476882188667/10000000000000000000000"
+          ]
+        ],
+        "infinite_boundary": 980,
+        "max_baseline": "1805591343411400304673/10000000000000000000000",
+        "positive_baselines": 1335
+      },
+      "elapsed_seconds": 44.215,
+      "finite_suffix": "66154126671122228361/10000000000000000000000",
+      "pure_union_cap": "3741/19652",
+      "rolling_prefix": "623916401173506872181/625000000000000000000",
+      "scalar_control": "10948229414993556085543/10000000000000000000000",
+      "strict": false,
+      "total_upper": "5037729373785151707587/5000000000000000000000"
+    },
+    {
+      "cases": [
+        "bare17_3_and_new4913_zero"
+      ],
+      "complete": true
+    }
+  ],
+  "script_sha256": "ff2d7fe343a9c4b880c56688fec5d69510555a68e653d772b844fefe45b7b7da",
+  "upper_with_3_bare_17_3_effective_221_and_no_new4913": "1034142996040939936392101683/1034215000000000000000000000"
+}

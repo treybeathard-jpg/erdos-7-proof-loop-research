@@ -1,0 +1,350 @@
+{
+  "independent_joint": {
+    "colab_runtime_released": true,
+    "elapsed_seconds": 212.835,
+    "environment": {
+      "caps": [
+        3,
+        2
+      ],
+      "colab_release": "release-colab-external-images_20261202-060054_RC00",
+      "cpus": 2,
+      "gamma11": "5/3",
+      "job": "S4-BARE13-COUNTS-GIVEN-BARE11-FOUR-secondary",
+      "limit": 300000,
+      "machine": "x86_64",
+      "method": "two normalized backward branches",
+      "prefixes": [
+        16000
+      ],
+      "python": "3.13.18",
+      "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+      "source_sha256": "8a5517c6f33f55f1ac573c03dd999f76fa06d432d968adb954ae77c8c54680b8",
+      "system": "Linux"
+    },
+    "exit_code": 0,
+    "raw_log_sha256": "34ebafa5ac93c6194609d90570b8ccadf78783ae0f6d6371157021cd8b2e21a6",
+    "records": [
+      {
+        "finite_suffix": "64766809147109533943/10000000000000000000000",
+        "k": 3,
+        "scalar_regression": "2674591790050713513047/2500000000000000000000",
+        "tail": "26013874634190537583/10000000000000000000000"
+      },
+      {
+        "approx_total": 1.0115297389747595,
+        "elapsed_sec": 107.162,
+        "joint_prefix_upper": "5012258352983147468173/5000000000000000000000",
+        "k": 3,
+        "prefix": 16000,
+        "strict": false,
+        "total_upper": "79025760857403085999/78125000000000000000"
+      },
+      {
+        "finite_suffix": "7789915924969191799/1250000000000000000000",
+        "k": 2,
+        "scalar_regression": "5131988500491465576931/5000000000000000000000",
+        "tail": "6214457177624197521/2500000000000000000000"
+      },
+      {
+        "approx_total": 0.9683891139910178,
+        "elapsed_sec": 105.64,
+        "joint_prefix_upper": "4798356991899963566641/5000000000000000000000",
+        "k": 2,
+        "prefix": 16000,
+        "strict": true,
+        "total_upper": "4841945569955088728879/5000000000000000000000"
+      }
+    ]
+  },
+  "mixed_inventory_frontier": {
+    "0": {
+      "bare13_cap_excluded": true,
+      "comparison_upper": "4523423045633530356683/5000000000000000000000"
+    },
+    "1": {
+      "bare13_cap_excluded": true,
+      "comparison_upper": "4673974112234160845401/5000000000000000000000"
+    },
+    "2": {
+      "bare13_cap_excluded": true,
+      "comparison_upper": "4841945569955088728879/5000000000000000000000"
+    },
+    "3": {
+      "allowed_profile_count": 8,
+      "bare13_cap_excluded": false,
+      "comparison_upper": "79025760857403085999/78125000000000000000",
+      "individually_required": [
+        4,
+        4,
+        3,
+        0
+      ],
+      "integer_budget": 562,
+      "integer_weights": [
+        765,
+        580,
+        396,
+        60
+      ],
+      "labels": [
+        143,
+        187,
+        221,
+        2431
+      ],
+      "minimal_counts_in_inventory_relaxation": [
+        [
+          4,
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      "missing_slot_weights": [
+        "5/319",
+        "20/1683",
+        "4/493",
+        "20/16269"
+      ]
+    },
+    "4": {
+      "allowed_profile_count": 223,
+      "bare13_cap_excluded": false,
+      "comparison_upper": "5334082635021461253313/5000000000000000000000",
+      "individually_required": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "integer_budget": 2923,
+      "integer_weights": [
+        765,
+        520,
+        396,
+        60
+      ],
+      "labels": [
+        143,
+        187,
+        221,
+        2431
+      ],
+      "minimal_counts_in_inventory_relaxation": [
+        [
+          1,
+          3,
+          4,
+          3
+        ],
+        [
+          1,
+          4,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          0
+        ],
+        [
+          2,
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          1,
+          1
+        ],
+        [
+          2,
+          4,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          4,
+          3
+        ],
+        [
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          3,
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          4
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          4,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          4
+        ],
+        [
+          4,
+          0,
+          3,
+          0
+        ],
+        [
+          4,
+          1,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ]
+      ],
+      "missing_slot_weights": [
+        "5/286",
+        "20/1683",
+        "2/221",
+        "10/7293"
+      ]
+    }
+  },
+  "necessary_bare13_count": 3,
+  "screen": {
+    "colab_runtime_released": true,
+    "elapsed_seconds": 386.267,
+    "environment": {
+      "colab_release": "release-colab-external-images_20261202-060054_RC00",
+      "core_sha256": "ff1252b6c05a9b5463a2acba6978bdbfc4e604c8d693d535d9090846e890a990",
+      "cpus": 2,
+      "cutoff": 300000,
+      "discount": 3750,
+      "future": 16000,
+      "gamma11": "5/3",
+      "job": "S4-BARE13-COUNTS-GIVEN-BARE11-FOUR",
+      "machine": "x86_64",
+      "method": "directed common-kernel saving",
+      "python": "3.13.18",
+      "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+      "source_sha256": "6c62de2c6aa01744a18ad82ccc0c58ca2288e57d2741aff4c20ca43c91dfb245",
+      "system": "Linux"
+    },
+    "exit_code": 0,
+    "raw_log_sha256": "d8f961276b9866f527c0d38a2b3a3bb9e06bc174b4a6f53c3d71c29d1d34d70a",
+    "records": [
+      {
+        "D13": "152/13",
+        "approx_total": 0.9046846091267061,
+        "elapsed_sec": 76.871,
+        "k": 0,
+        "saving_lower": "27705717545319024709/500000000000000000000",
+        "scalar_upper": "4800480221086720603773/5000000000000000000000",
+        "strict": true,
+        "tail_upper": "184746700510450667/80000000000000000000",
+        "total_upper": "4523423045633530356683/5000000000000000000000"
+      },
+      {
+        "D13": "140/13",
+        "approx_total": 0.9347948224468322,
+        "elapsed_sec": 77.34,
+        "k": 1,
+        "saving_lower": "34756593858270183793/625000000000000000000",
+        "scalar_upper": "990405372620064463149/1000000000000000000000",
+        "strict": true,
+        "tail_upper": "23899962088007685013/10000000000000000000000",
+        "total_upper": "4673974112234160845401/5000000000000000000000"
+      },
+      {
+        "D13": "128/13",
+        "approx_total": 0.9705507007644801,
+        "elapsed_sec": 77.375,
+        "k": 2,
+        "saving_lower": "558469993338129596013/10000000000000000000000",
+        "scalar_upper": "5131988500491465576931/5000000000000000000000",
+        "strict": true,
+        "tail_upper": "6214457177624197521/2500000000000000000000",
+        "total_upper": "9705507007644801557849/10000000000000000000000"
+      },
+      {
+        "D13": "116/13",
+        "approx_total": 1.0137043470099096,
+        "elapsed_sec": 76.764,
+        "k": 3,
+        "saving_lower": "140330922525939579467/2500000000000000000000",
+        "scalar_upper": "2674591790050713513047/2500000000000000000000",
+        "strict": false,
+        "tail_upper": "26013874634190537583/10000000000000000000000",
+        "total_upper": "126713043376238696679/125000000000000000000"
+      },
+      {
+        "D13": "8",
+        "approx_total": 1.0668165270042922,
+        "elapsed_sec": 77.806,
+        "k": 4,
+        "saving_lower": "112967186455367964357/2000000000000000000000",
+        "scalar_upper": "11233001202319762328411/10000000000000000000000",
+        "strict": false,
+        "tail_upper": "27436700386428996043/10000000000000000000000",
+        "total_upper": "5334082635021461253313/5000000000000000000000"
+      }
+    ]
+  }
+}

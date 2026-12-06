@@ -1,0 +1,13 @@
+# The two-row projection at period 630
+
+Take a finite covering by congruences with distinct numerical moduli greater than one, each dividing $630=2\cdot3^2\cdot5\cdot7$. Even moduli are allowed. Removing all factors of 3 from each modulus gives a pool of congruences modulo divisors of 70. At most two congruences per reduced numerical modulus suffice to cover all of $\mathbb Z$. In fact the proof selects two phases of the reduced modulus 2 alone. This is a finite transfer result for the even-exterior test.
+
+If the original rows with moduli $2,6,18$ use both parities, their two reduced rows modulo 2 already cover. Otherwise choose a parity missed by every such row and restrict to it. After substituting $x=2y+r$, the surviving projected period divides $315$. In the projected inventory a label $m$ can come from original $m$ or $2m$, so its multiplicity is at most two. The pure projected powers $3,9$ each occur at most once, because $6,18$ have been excluded. All projected moduli remain greater than one.
+
+Pad the pure classes at 3 and 9 to one each. If the class at 9 lies inside the pure class at 3, move it to an uncovered fine residue. This preserves coverage because the old 9-class was redundant. Pad the pure classes at 5 and 7 to two distinct residues per prime, moving duplicates to an unused residue if needed. The pure classes then leave five residues modulo 9, split as two and three among the live residues modulo 3, and a $3\times5$ product of quinary and septenary survivors at each fine ternary residue.
+
+The quinary-only labels on each such product come from projected 15 and 45 and the septenary-only labels from projected 21 and 63. For either axis at most two first-depth rows split between the two ternary roots, and at most two fine rows sit at the five fine ternary residues. Allow both slots at each depth even if some rows were absent or ineffective. For each axis there are $3\binom{6}{2}=45$ resulting upper count profiles. If a leaf has upper counts $a,b$, the remaining cells number at least $(3-a)_+(5-b)_+$.
+
+At most two projected 35 rows can fill isolated cells on each leaf. The two projected 105 rows may split with $z$ in the short ternary root and $2-z$ in the long root. Use their full budget in each leaf of their assigned root. Take the positive residual separately in the short and long roots. The minimum remaining requirement over all $45^2\cdot3$ profile triples is four isolated cells. Only two fine rows of projected modulus 315 are available and each fills at most one cell. Therefore no covering survives the opposite-parity restriction. Both original parity phases of modulus 2 must occur in the reduced pool.
+
+Run `python -B -I -X utf8 check_claude_parity_630.py` from the outputs directory.

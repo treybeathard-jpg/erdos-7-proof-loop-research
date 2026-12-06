@@ -1,0 +1,71 @@
+{
+  "public_notes": [
+    1358601,
+    1431126,
+    1433219,
+    1437066
+  ],
+  "period": 6237,
+  "domain": "x in [0,6237), normalized singleton branch x=0 mod 3, nine anchors as in X81-fixed-anchor-test.json.",
+  "tuple_axes": {
+    "v3": "Residues t9, t27, t63, t81, t99 of x modulo 9,27,9,81,9 respectively, each 0 mod 3.",
+    "v7": "Residues a7, b7, c7 for rows 7,63,21 respectively (branch order).",
+    "v11": "Residues a11, b11, c11 for rows 11,99,33 respectively (branch order)."
+  },
+  "membership": [
+    "x = 0 mod 3",
+    "(x = a7 mod 7) OR (x = a11 mod 11)",
+    "(x = c7 mod 7) OR (x = c11 mod 11)",
+    "(x=t9 mod 9) OR (x=t27 mod 27) OR (x=t63 mod 9 AND x=b7 mod 7) OR (x=t81 mod 81) OR (x=t99 mod 9 AND x=b11 mod 11)"
+  ],
+  "combine": "AND the four displayed predicates. If the 21 or 33 row misses the chosen first ternary digit, its cylinder can be enlarged by making it active. Every genuine U is contained in one such fully active U and in the distinguished ternary root.",
+  "symmetries": [
+    "On x=0 mod 3 the nine anchor cylinders put no further ternary marker. Use rooted automorphisms on (x/3) mod 27, i.e. independent child permutations at each node, preserving labelled depths 1,2,1,3,1.",
+    "On mod 7 fix named roots 0,1,2 pointwise and permute 3..6. On mod 11 fix 0,1 and permute 2..10. Each has three ordered labels."
+  ],
+  "public_witnesses": [
+    {
+      "v3": [
+        0,
+        3,
+        6,
+        12,
+        6
+      ],
+      "v7": [
+        1,
+        1,
+        1
+      ],
+      "v11": [
+        1,
+        1,
+        1
+      ],
+      "U_size": 374,
+      "in_R0": 330,
+      "union_of_congruences_file": "X81-public-U-congruences.json"
+    },
+    {
+      "v3": [
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      "v7": [
+        2,
+        1,
+        2
+      ],
+      "v11": [
+        1,
+        2,
+        1
+      ],
+      "in_R0": 153
+    }
+  ],
+  "scope_of_public_payload": "The five original numerical dual vectors are unavailable. Please replay the enumerated intersection (especially the largest and smallest removed counts), the largest-root debit and then the five support statements independently. A check on the original dual multipliers remains separate."
+}

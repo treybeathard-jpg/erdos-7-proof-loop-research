@@ -1,0 +1,33 @@
+{
+  "branch_helpers_sha256": "97a89e2c04eb69f0942f3dc23290b59ccc291a0efef0df700948f3a1a3b40cd7",
+  "checker_sha256": "1c51cc3a819f913884207ecaf08d5c618ef5e30336f0bcef8edfd6c2c0a1c345",
+  "core_sha256": "7539403a82516cdea2a37c662623c256751b1b34fff702eca3754e8e7c95ca27",
+  "decimal": 0.9992909893834527,
+  "high_endpoint_sha256": "23bf9bdaaf3d3a50ab94d11d84a6f72df07e3cd544de7f1534ba05c33e345794",
+  "late_upper_cross_audit": {
+    "affine_boundary": 980,
+    "affine_slope": "40065943214284974939583/2000000000000000000000",
+    "cross_increments_checked": 479710,
+    "least_cross_increment": "73942456244161916794919/10000000000000000000000"
+  },
+  "low_endpoint_sha256": "c444fd72b844cd4364935fea510ea9d993dcc87d8d1c5ac90e84f006aed482bd",
+  "multipliers": {
+    "11": {
+      "high": "5/3",
+      "low": "605/383",
+      "one_effective_square_bound": "605/378",
+      "quarter_diagonal": "1840/1149"
+    },
+    "13": {
+      "high": "3/2",
+      "low": "507/350",
+      "one_effective_square_bound": "507/347",
+      "quarter_diagonal": "1023/700"
+    }
+  },
+  "python": "3.13.17",
+  "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+  "shared_13_baseline": "1876350267281898224477/10000000000000000000000",
+  "strict_interpolated_upper": "19985819787669053880537/20000000000000000000000",
+  "system": "Windows"
+}

@@ -1,0 +1,75 @@
+{
+  "operation": "Full serial native replay of the archived 32k and 64k square-phase arithmetic",
+  "completed_observed_utc": "2026-12-05T03:34:41.719841+00:00",
+  "working_directory": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system",
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "-u",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "work/krishiv-packet/07-cap4-certificates/replay.py",
+    "--run",
+    "all",
+    "--save",
+    "work/krishiv-packet/07-cap4-certificates/verified"
+  ],
+  "exit_code": 0,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.16",
+  "launcher_at_start": {
+    "path": "launcher-at-start.py.txt",
+    "sha256": "4b249d3c13e2b4ea787e6a0cccd62cdb1817f4c5aaf01e3790396851e202b334",
+    "input_manifest": "input-hashes-at-start.json",
+    "input_manifest_sha256": "4c4a30ac2c7104640eec666d6d884cf4504595f1f18851225dd9d0bb8ac7c851"
+  },
+  "compared_fields": [
+    "prefix",
+    "limit",
+    "script_sha256",
+    "results"
+  ],
+  "expected_run_specific_fields": [
+    "elapsed_seconds",
+    "script_path"
+  ],
+  "status": "All listed result fields agree with each reference. The physical donor implication retains the assumptions stated in the certificate guide.",
+  "runs": {
+    "32k": {
+      "result_path": "32k-replay.json",
+      "result_sha256": "fc88ebab653bfc1487ded3db003b77be7255ec920a5c8eacdeec339e600dfb6e",
+      "elapsed_seconds_recorded_by_original_driver": 534.92,
+      "driver": "certify_32k_no3cluster_theorem.py",
+      "driver_sha256": "ddd16a16e8ff243ed90e5c89917da313c4edfc41aef824d2a1085909ff8bfa41",
+      "reference_sha256": {
+        "32k-original.json": "a47f469eb49170cfab51f8754659f7aa8c5255f1a3079e9521159f313be68d99"
+      }
+    },
+    "64k": {
+      "result_path": "64k-replay.json",
+      "result_sha256": "0e68853712e344f31435c6b647d4c50d214578e49a92b3e97dff97e6a86df823",
+      "elapsed_seconds_recorded_by_original_driver": 1878.7,
+      "driver": "certify_64k_sniper_3targets.py",
+      "driver_sha256": "cb58937f2dda1c6ae92c3df5e3ef75b86491577d943ffc1df8bf95625128aa30",
+      "reference_sha256": {
+        "64k-original.json": "00a8969fefba9ac5a4295c9db6f1831f23479f0f92efa012735e7b40512c2038",
+        "64k-second-run.json": "731317bfe4578ecffc3d32fc1aedf86f1bf099e6970274852daeb2b2b5e191e9"
+      },
+      "exact_effective_upper_and_gap": {
+        "T1_S7_two_clusters": {
+          "effective_upper": "635043404584832330947463612161517667/635344282519375000000000000000000000",
+          "gap_to_one": "300877934542669052536387838482333/635344282519375000000000000000000000"
+        },
+        "T2_121bal_forces_169_4": {
+          "effective_upper": "5596379683807747137952641529805711617/5598138433387500000000000000000000000",
+          "gap_to_one": "1758749579752862047358470194288383/5598138433387500000000000000000000000"
+        },
+        "T3_three_prime_11_23_29": {
+          "effective_upper": "213254079923327362991755204418148179/213262416510000000000000000000000000",
+          "gap_to_one": "8336586672637008244795581851821/213262416510000000000000000000000000"
+        }
+      }
+    }
+  }
+}

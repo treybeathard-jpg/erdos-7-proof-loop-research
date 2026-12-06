@@ -1,0 +1,7 @@
+{
+  "exact_finite_recursive_comparisons": 15,
+  "order_counterexample": {
+    "invalid_full_reference_gain": "9/950",
+    "propagated_gain": "9/1310"
+  }
+}

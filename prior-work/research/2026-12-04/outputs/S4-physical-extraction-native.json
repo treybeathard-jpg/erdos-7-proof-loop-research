@@ -1,0 +1,44 @@
+{
+  "decimal": 0.9999854413601497,
+  "exact_finite_virtual_credit": "833231937/98313965750",
+  "initial_upper_with_missing_221": "893984907733871154740977/893750000000000000000000",
+  "minimizing_edge_geometry": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    0,
+    0
+  ],
+  "minimum_187_mass": "3/121",
+  "operator_lipschitz_controls": 12844,
+  "physical_mask_credit": "1649928992444197423535252991501/5947994927875000000000000000000000",
+  "pure17_receipt_sha256": "23bf9bdaaf3d3a50ab94d11d84a6f72df07e3cd544de7f1534ba05c33e345794",
+  "python": "3.13.17",
+  "schedule_sha256": "1d8b8de62cccaa7de2350efb2b4cd5247d6dfcdf70725b288815f5be1820bd4a",
+  "script_sha256": "6add52739f54a1082d22fbe60a5d938176112b5e75277e8d47a56d26e9c4d15a",
+  "status": "exact arithmetic conditional on the archived comparison and physical extraction",
+  "strict_upper": "5947908333159013692073640081746439/5947994927875000000000000000000000",
+  "system": "Windows",
+  "total_virtual_extraction": "549976330814732474511750997167/49156982875000000000000000000000",
+  "weights_by_stage": {
+    "19": "0",
+    "23": "207031904972878166738667/71012500000000000000000000",
+    "29": "38342250875095200040967793/10296812500000000000000000000",
+    "31": "470772062226636918220343781/103488385000000000000000000000"
+  }
+}

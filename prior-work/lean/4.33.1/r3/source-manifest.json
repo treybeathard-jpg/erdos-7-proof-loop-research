@@ -1,0 +1,358 @@
+{
+  "git_remote": "https://github.com/treybeathard-jpg/erdos7-odd-coverings.git",
+  "git_head": "0e7f2f1b05a3299bfb0ae3f41a1e5dedb4146dfb",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_version": "v4.33.1",
+  "backend_module": "Flights.FD121T3.Solution",
+  "modules": [
+    {
+      "source": "Flights/FD121T3/AlignedBridge.lean",
+      "sha256": "2b8bfbae9029e3ae22fc07ed363ccb8bdc89e153c0f7ec3fc58ddf260d59f20e",
+      "git_blob": "ceed73d644403fe42893ea5920d86c5333a6079f",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedAssembly.lean",
+      "sha256": "43a072b73f3b88105b4b83c8377ac291e59ac59313c73b9ff4536789bdccb487",
+      "git_blob": "04d005f989da7f55130ce155d44ff42faf437168",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedConstants.lean",
+      "sha256": "c3823a652c79f194e2c37c8c314976d91412c75a9f7e461d9e2332f4154c484c",
+      "git_blob": "2c2c3e41c359e4b0d85d229788b3e7c809674e4f",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM1Proof.lean",
+      "sha256": "ecac24f8ccc1306755b2e140dfda0f6ca95c81191d7be12cc8eea2d08ad199f4",
+      "git_blob": "236f096417ab727c088efa2f9312aae8ed51062b",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM3Aligned.lean",
+      "sha256": "a2704bb032a1d6a7ef53a52904611507180b997f5caa877ba09ecdaf4aa3e1a3",
+      "git_blob": "3867133e4d33c57f8a1c0a36e444ed93e9476034",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM3Count.lean",
+      "sha256": "7628ebcb84cb53a268c3b5b1bbb865c321d387f9dd9af95bae5a96bca99c6974",
+      "git_blob": "7caf88f27bb867a308fa2ddb3482bcfe89424ee0",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM3Labels.lean",
+      "sha256": "65e84901130096943d5886e2a0f29217fa3d6c0ffd7c95d38f8acc354741f2a2",
+      "git_blob": "fc08b3526a02ab97319c1d43ecc2fb669b9f38b4",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM3Proof.lean",
+      "sha256": "b51e89c3cc592eb85f563f1c4b2ecda177bde8915db38e8114d1c9babaed2afe",
+      "git_blob": "a14cc57c1bef3544db50eda2d69fafee82b81cef",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Atoms.lean",
+      "sha256": "aa5ba724ebf0bb675509151495bdcfb8278258291700cda9ef925c2b1a97a76f",
+      "git_blob": "458d58d5e423920a03f0bc1d5b79810b7ea0a5f4",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Close.lean",
+      "sha256": "7289e8450b2abb5ecb8eb450894cd40da51edfadc776407d4c1346bdb9d7c84f",
+      "git_blob": "cca2d8a418920781bb0ce86d457091036f94b226",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Height.lean",
+      "sha256": "0c25de9fcfec4f7bb0042d720781f98158eb92a30d2133614cce6519a71313f7",
+      "git_blob": "d5ed6998ce2e09fd668e3fd7ecb90590aa08acf9",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Inv.lean",
+      "sha256": "cd356e603ac66ac8b10c447575a2d95f1a08d854c54e10c266d064237494438a",
+      "git_blob": "8a14ff0488830a724c932fd801036e8384fce9f9",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Loop.lean",
+      "sha256": "affe5e154030c69de71a89ab4c9d1b952388f5b8994efa3b1d2f51d7da47db3c",
+      "git_blob": "d2caaa4b4ac94b2c1f68f058b84963ba53b67e86",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Proposal.lean",
+      "sha256": "3fe759871cc04568d86755069c2776a61eeb522315871cf8784dc868e9ed121a",
+      "git_blob": "e894790e0f9c4cd3a1181f7370a0b07326e01076",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Run.lean",
+      "sha256": "cc270bc117d4be6759e641cfc646a8424b3e1ce160feb460af5207945c1d1f97",
+      "git_blob": "3d978b54003e7d0ca133fb51c95da86c6f0d4202",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Seed.lean",
+      "sha256": "5f79b404079415e517d8da895a0c944598520ae189e87b23b31cd56dc98845eb",
+      "git_blob": "01266fb48e4473fc0bb516634155c914e636c712",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Struct.lean",
+      "sha256": "d69c08a3101615f710dcbadcc6cdeb59c08743bfebdf457cb925c17cf8e4d5e0",
+      "git_blob": "58b37b656fd1c2fe3503919722edb26e94b7bd58",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Trunc.lean",
+      "sha256": "1ab14370341cb490af00db83f247250ce46d21d8e8030d3de8d3368e3abcf94e",
+      "git_blob": "cf310fa5ee3201dbf258b4491dda4c5d0e073ecb",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedM5Vector.lean",
+      "sha256": "4a2a7f9dd8aa0322488796a0dbc6e142ce323c2df9f49c4ffd76eb7b1193fd28",
+      "git_blob": "18ad07b1f4a316350e27ebb0ea29e38de21b3cc2",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedProposals.lean",
+      "sha256": "79f61fe66a18b74419becf7b80e5ab914446c10193aa9fdbf409c527f1711594",
+      "git_blob": "4554e0c9a53b2612b8d8e8a30b07d2eee94b76e8",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedTailBasic.lean",
+      "sha256": "1d142a7b0b33389c1c722e5ba83028cf34198b5f394f48ade1a90aa6a154fe74",
+      "git_blob": "afed025a678f0109d7feb31011002156c38fa6d2",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/CappedTailProof.lean",
+      "sha256": "52cca759ce802882877ddaf6a6b75949ae15d70aa032ac5d673b04b632eaf71d",
+      "git_blob": "4be5615dd264c53a06f7c8a01037b8b0dd43cdc8",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/Expect.lean",
+      "sha256": "e9ce27bc782befea73dde21584df8bc2271c34c7707c61ba4675a4dd30cf9e5d",
+      "git_blob": "70b7e2309c914ad8f59c5e9974a85da6bd02b604",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M1Base.lean",
+      "sha256": "8b153645c87e8b104f25c36a298027dde126871e1e838a3c88f9851d22262ce0",
+      "git_blob": "cfd4fd6349298d64d096f2d9af3bb1e8be8ede46",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M1Basic.lean",
+      "sha256": "6465653379783a2be2aa8069ac95afa060a71e8cfcb8c27631c2d21cf495ef77",
+      "git_blob": "6e87900495a1611765b22a175076f6ab37d27b28",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M1Kernel.lean",
+      "sha256": "dadffc2b8b53969899c15f17ab1702984dc9ca74c21b58551b30f4abbad7ac1b",
+      "git_blob": "481661a04564199b6a86af9594be3369372a5aae",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M1Proposals.lean",
+      "sha256": "205be9e3227dba19f77eaaf8456c9f1572f36764e531c4a59c7bf164548eb277",
+      "git_blob": "dacb96f827196bad432e84c10dd132df7ae78788",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M2Proof.lean",
+      "sha256": "47945b2dd6206f213e06e917011663b1cb8cef800d62f503cefbd7552167f002",
+      "git_blob": "bf4ceaa999f94b9da6de6e74d2d67f1bca9afe92",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M3Aligned.lean",
+      "sha256": "89db2b3dad87828b2ce5e970440a135db5db953e92b20392ac40bce53452522b",
+      "git_blob": "317603153376444be998328bf56ab90d45f2d8ab",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M3Count.lean",
+      "sha256": "c333c40d556e50b02547344a30e4feec4c6264711c27aecf9217ae402ef64a13",
+      "git_blob": "7da88d909ad91676396e35459db905d97d42bc12",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M3Height.lean",
+      "sha256": "4d2a9e47993f11ef61430a285ca84b20acf9c2350957ff5dec40450225719b10",
+      "git_blob": "8a6fa89f7999ad52825bc5378689126d9964ff92",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M3Labels.lean",
+      "sha256": "6442c71c9068c5da0c362a95bc07587efb02432e80cc84de3ef8ca617e98a5d7",
+      "git_blob": "dc1358010af1ac37cf2e75dc114b3e202b16c862",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M3Proof.lean",
+      "sha256": "61bdea0e8f7297c998acc8b2b4f66218a0c303e180679cb1ac1a0b936017ce50",
+      "git_blob": "710ac9324f309349ad1d3d46fa35598805894fb3",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M4Analytic.lean",
+      "sha256": "7500d96b842c92e4afd23661fc426a21a06b6290a3f3e83def197068508f0897",
+      "git_blob": "8180a034f002c76aefbdbc0084d159b7cc638403",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/M4M5Proposals.lean",
+      "sha256": "0a627e67fe0b8380ab5784c46868bf521eeff3b02d77e6e5442ba8fe06017e8d",
+      "git_blob": "d33b99159a75c6ca97b0302f650af7b6a4d2f01a",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M4Proof.lean",
+      "sha256": "0d63bb78816346c00d3c74c96a56ad0413eeffd2fbcabf44a7eb481dcefb6654",
+      "git_blob": "40d29a1784551f5f918075d74fad4b0aab3d7743",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/M5Check.lean",
+      "sha256": "56c3987cb00bfbd6e70cdf619d0cbbbc82a8795c9cea9e9ffb3ea05f918b0629",
+      "git_blob": "e1b4805867d0fb989cff9cf3cafd9269b74fc7a7",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Height.lean",
+      "sha256": "4157c873a81f0aec9e84fb9cb85c217e6784c8536e6c45abe0bc9cb1d03b03da",
+      "git_blob": "c216bd62f812b2fac5e6d93ea5c60bd6e898076a",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Inv.lean",
+      "sha256": "66e5225b78b5d4ac7c20006d9cb2b712b42f36e70f574ebd789374222f20cd49",
+      "git_blob": "e8874a6121db875067a7c9d254de0632d9d58a46",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5ListSound.lean",
+      "sha256": "fcb68fc4d6f1f06c87767d058ceb6e0e2d71f9dbe6d0406355b2879fa6a5379a",
+      "git_blob": "658012e9239d11024402d1fd7da394106f9531aa",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Loop.lean",
+      "sha256": "13797939dab7f6c566c61751027b9d950abd3395ff95cbabaa4672707396ec4b",
+      "git_blob": "bce98b6d6e2c261be81a420966ee9e402b92164b",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Prime.lean",
+      "sha256": "7963601f2d00cf45b039eb281623689ba44e2cf898d3a9bfcdf66b9a8e382561",
+      "git_blob": "939adf717c560548f61be01cbbe8b6ec51277c3e",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Run.lean",
+      "sha256": "80959c308e3573d0f78bec39fd37564eb87c95d4ba421845be1d29994bbdda6b",
+      "git_blob": "c6992d08181afd77df2460427823919c176caac0",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Struct.lean",
+      "sha256": "2d7ee77d834736d71943f1d43cbd7b58300216eeec567f4d9181f10e35650ff6",
+      "git_blob": "3e7b12213d537c58a7b83a81a719d3ae2ab8ac20",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/M5Trunc.lean",
+      "sha256": "93fee4b683e025066cdab03d1facf8dcf854a6800aafc07787b7a5cb929e7b38",
+      "git_blob": "346bd62fdc529dc03381ddf5c5ab7c928d4271a3",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/P5Data.lean",
+      "sha256": "901cbb244f75f8e9520ff5be1908c6077c704fa6e315e9c243c40f89d8c858a2",
+      "git_blob": "2ece6e6a8e93d67d61bf85a33cdd27a2e67ac0e3",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/Q024Statement.lean",
+      "sha256": "b87362d98d471c59cfb7ad4206760a494ad37cce02f89f422ccb76503320c7a5",
+      "git_blob": "611e085b29a989602324989bcd2a79c4f9cfb051",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/SeqKernel.lean",
+      "sha256": "e35f4e39f49a49c2b1c5d160c6158a258e0a5365c10ebfbacfcca9fa9599c985",
+      "git_blob": "7072649830c2d96070e734b25db25669977591ee",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/Solution.lean",
+      "sha256": "a159d423670501910c70d49a8846fdc952605c09a76dc63d3574f8c6c622b8e6",
+      "git_blob": "0183e31bd7944b1d0a17eb69a5b268c4a8273758",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/Statements.lean",
+      "sha256": "535b49cb3d18191a4441b5bd59c1dddf011d683d5544d1de5bc70b3ae03fdba7",
+      "git_blob": "49d4203d25c6f8e81badf1678d60db41e674bce4",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/SupportProof.lean",
+      "sha256": "1d06045356491196997e4394699c76920c74a0a8d866b6fbf716bc0b8ec22651",
+      "git_blob": "f7ddb4e2c7945aeca01633e13c127d9c61d93e2e",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/SupportProposals.lean",
+      "sha256": "c5ca7f4cdf27033012939d93c30e5c34f4b39f7cecd7518a6a3305eb8226790e",
+      "git_blob": "e47a08c3b2bc02c0756a136b3d447e870f4e3280",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/Tau3HeadMoment.lean",
+      "sha256": "596780553e734ff50515660e58045714c0cca7b1afe8bbf38becd3183d86b95b",
+      "git_blob": "115c5fbb99133ec4bb7ed144278c4632536340da",
+      "is_identical_to_git": true
+    },
+    {
+      "source": "Flights/FD121T3/Tau3Tail.lean",
+      "sha256": "fd950938257a775a773c6127dd802a631c050549fbc677c6ce07677c9dbd08e7",
+      "git_blob": "a710fd9e16e1c568322afaae7eb2da7a4f1da7c9",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/TQ024UChebyshevTail.lean",
+      "sha256": "83653cbcdb5a3d1a25d2f21be98145408fd922b7e4452a6f63456398ab95e077",
+      "git_blob": "54f0ee9f6bbc5d5e30f269b2b97906ea462dfd33",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/TQ024UIntegerTail.lean",
+      "sha256": "f4f240131b5952e4bd329209a2e997b71da9e8e06de6954207968f83a217eae8",
+      "git_blob": "12301bd31f3b789793dfe394954fc17f5adda3de",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/TQ024UIntegerTail20.lean",
+      "sha256": "44e122382c52e595e0bd7c27dcce32938975f8a1f2f956f77a6317d205fe217d",
+      "git_blob": "1904f760a49630cf1bf872f310f09026674166c2",
+      "is_identical_to_git": false
+    },
+    {
+      "source": "Flights/FD121T3/TQ024UProduct.lean",
+      "sha256": "68a3c1141e19ff2d5a339b7b41cb4f0b59b891af92813e7f9692f782fa0cd72d",
+      "git_blob": "c194e22a6add79e50d52c12c55bf9aae62a25810",
+      "is_identical_to_git": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "One reconstructed singleton in the public X81 restricted five-fresh model; integer numerical replay, row-model identification still required",
+  "ordered_moduli": [
+    3,
+    7,
+    9,
+    11,
+    21,
+    27,
+    33,
+    63,
+    81
+  ],
+  "phases": [
+    1,
+    0,
+    2,
+    0,
+    8,
+    5,
+    23,
+    23,
+    8
+  ],
+  "survivors": 2196,
+  "packed_sha256": "2225fdee8c780d1df5dc13196caa76ad1c0a649043ab20dfa9f7b576db8a0005",
+  "coarse_margin": -283574697,
+  "ratio_numerator": 5062,
+  "ratio_denominator": 1658,
+  "ratio_exact": "2531/829",
+  "five_prime_threshold": "2128896/671837",
+  "strict_cross_product_margin": 128870674,
+  "cloud_source_sha256": "f706cca0b0133abab737eab7eecc945a351c275d135d8caab2ac6290f27b3d6c",
+  "local_evaluator_sha256": "a017578db11aa94eea93f981a9c78e7d877d4b3b408e5481617c0484af923906"
+}

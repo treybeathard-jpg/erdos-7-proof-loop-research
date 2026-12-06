@@ -1,0 +1,12 @@
+module
+public import RequestProject.FinalQ024
+open Lean in
+run_cmd do
+  let env ← getEnv
+  let modules : List String := ["RequestProject.CappedM5Height", "RequestProject.CappedM5Struct", "RequestProject.CappedM5Inv", "RequestProject.CappedM5Loop", "RequestProject.CappedM5Atoms", "RequestProject.CappedM5Vector", "RequestProject.CappedM5Run", "RequestProject.CappedM5Seed", "RequestProject.CappedM5Trunc", "RequestProject.CappedM5Close", "RequestProject.CappedAssembly", "RequestProject.FinalQ024", "RequestProject.Q024Data.C000", "RequestProject.Q024Data.C001", "RequestProject.Q024Data.C002", "RequestProject.Q024Data.C003", "RequestProject.Q024Data.C004", "RequestProject.Q024Data.C005", "RequestProject.Q024Data.C006", "RequestProject.Q024Data.C007", "RequestProject.Q024Data.C008", "RequestProject.Q024Data.C009", "RequestProject.Q024Data.C010", "RequestProject.Q024Data.C011", "RequestProject.Q024Data.C012", "RequestProject.Q024Data.C013", "RequestProject.Q024Data.C014", "RequestProject.Q024Data.C015", "RequestProject.Q024Data.C016", "RequestProject.Q024Data.C017", "RequestProject.Q024Data.C018", "RequestProject.Q024Data.C019", "RequestProject.Q024Data.C020", "RequestProject.Q024Data.C021", "RequestProject.Q024Data.C022", "RequestProject.Q024Data.C023", "RequestProject.Q024Data.C024", "RequestProject.Q024Data.C025", "RequestProject.Q024Data.C026", "RequestProject.Q024Data.C027", "RequestProject.Q024Data.C028", "RequestProject.Q024Data.C029", "RequestProject.Q024Data.C030", "RequestProject.Q024Data.C031", "RequestProject.Q024Data.C032", "RequestProject.Q024Data.C033", "RequestProject.Q024Data.C034", "RequestProject.Q024Data.C035", "RequestProject.Q024Data.C036", "RequestProject.Q024Data.C037", "RequestProject.Q024Data.C038", "RequestProject.Q024Data.C039", "RequestProject.Q024Data.C040", "RequestProject.Q024Data.C041", "RequestProject.Q024Data.C042", "RequestProject.Q024Data.C043", "RequestProject.Q024Data.C044", "RequestProject.Q024Data.C045", "RequestProject.Q024Data.C046", "RequestProject.Q024Data.C047", "RequestProject.Q024Data.C048", "RequestProject.Q024Data.C049", "RequestProject.Q024Data.Run", "RequestProject.Q024Data.Close"]
+  let moduleNames := env.header.moduleNames
+  for (n, _) in env.constants.toList do
+    if let some idx := env.getModuleIdxFor? n then
+      let mod := moduleNames[idx.toNat]!
+      if modules.contains mod.toString then
+        logInfo m!"NEWDECL {mod} {n}"

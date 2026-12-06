@@ -1,0 +1,42 @@
+{
+  "script_path": "C:\\Users\\researcher\\AppData\\Local\\Temp\\tmpmpvhp_ta\\certify_32k_no3cluster_theorem.py",
+  "script_sha256": "ddd16a16e8ff243ed90e5c89917da313c4edfc41aef824d2a1085909ff8bfa41",
+  "prefix": 32000,
+  "limit": 300000,
+  "results": {
+    "23": {
+      "num_primes": 5,
+      "killed_triples_of_27": 27,
+      "killed_profiles_of_81": 81,
+      "mono_checks": 27,
+      "exact_suffix_calls": 2,
+      "worst_triple": "((2, 2), (2, 1, 1), (2, 2))",
+      "worst_eff_exact": "27533812413658311568716234886750805657557152761/27536184185313703024125000000000000000000000000",
+      "worst_eff_float": 0.9999138670906822,
+      "all_killed": true
+    },
+    "29": {
+      "num_primes": 6,
+      "killed_triples_of_27": 27,
+      "killed_profiles_of_81": 81,
+      "mono_checks": 27,
+      "exact_suffix_calls": 2,
+      "worst_triple": "((2, 2), (2, 1, 1), (2, 2))",
+      "worst_eff_exact": "41285631909886003432081983348646995688822396771/41304276277970554536187500000000000000000000000",
+      "worst_eff_float": 0.9995486092539407,
+      "all_killed": true
+    },
+    "31": {
+      "num_primes": 7,
+      "killed_triples_of_27": 27,
+      "killed_profiles_of_81": 81,
+      "mono_checks": 27,
+      "exact_suffix_calls": 2,
+      "worst_triple": "((2, 2), (2, 1, 1), (2, 2))",
+      "worst_eff_exact": "1965411253545030358028371014868811646390465913/1966870298950978787437500000000000000000000000",
+      "worst_eff_float": 0.999258189313893,
+      "all_killed": true
+    }
+  },
+  "elapsed_seconds": 534.92
+}

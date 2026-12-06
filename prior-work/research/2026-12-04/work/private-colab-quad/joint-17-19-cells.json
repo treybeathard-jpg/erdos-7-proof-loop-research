@@ -1,0 +1,376 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\joint_17_19_cells.py",
+  "sha256": "e0d9972b24482f5d06e3e4467de646efb0e78dc5ad8d036c45c9184844c73aa6",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\joint_17_19_cells.py"
+  ],
+  "exit_code": 0,
+  "premises": [
+    "four bare classes at 17",
+    "four bare classes at 19",
+    "both counts necessary for every cap-four donor"
+  ],
+  "grid": [
+    13,
+    15
+  ],
+  "minimum_overflow_cells": 188,
+  "max_with_two_induced_labels": 168,
+  "minimum_distinct_induced_overflow_labels": 3,
+  "saturation_census": [
+    {
+      "square_shapes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          2,
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 1
+    },
+    {
+      "square_shapes": [
+        [
+          4
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 2
+    },
+    {
+      "square_shapes": [
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "max_cells_with_four_at_each_prime": 3
+    }
+  ],
+  "zero_bare_clean_cells": 87,
+  "both_zero_core_upper": "521410591875177048900658110718986034910014330617721/600532913641611659176962136320000000000000000000000",
+  "both_zero_core_deficit": "79122321766434610276304025601013965089985669382279/600532913641611659176962136320000000000000000000000",
+  "one_bare11_cap": "5/33"
+}

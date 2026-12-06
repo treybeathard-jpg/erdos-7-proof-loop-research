@@ -1,0 +1,19 @@
+{
+  "command": "node work/x81-critic2/replay.js",
+  "exit_code": 0,
+  "cwd": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system",
+  "files": [
+    {
+      "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\x81-critic2\\replay.js",
+      "sha256": "2e58a4410e8083c2ad4cf43806594a851d6995400792225a81fff4c3722e5f7b"
+    },
+    {
+      "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\x81-critic2\\replay.json",
+      "sha256": "3dd05936c79d3456e14b9e08d814df3edebfafd099ac397459bed82dd8a98f83"
+    },
+    {
+      "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\x81-critic2\\argument.md",
+      "sha256": "954fce76b6af5d83b1ccb26dc41cb73097ff7e09d8c573f9ba8cca58eb987377"
+    }
+  ]
+}

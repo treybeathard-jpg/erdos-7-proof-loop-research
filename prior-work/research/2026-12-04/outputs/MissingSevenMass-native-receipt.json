@@ -1,0 +1,28 @@
+{
+  "status": "Native Windows verification; Linux publication judge and cross-family verdict pending for this lemma",
+  "utc": "2026-12-05T00:29:20.6102696Z",
+  "cwd": "C:/Users/researcher/code/ProofLoop-V3/lean",
+  "source": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\MissingSevenMass.lean",
+  "source_sha256": "a5fc9cb6f4282182e34ce04d294d31da05fd1471c4c06ae0c1521d5b6a0edf48",
+  "version": "Lean (version 4.34.0, x86_64-w64-windows-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)",
+  "command": "lake env lean --trust=0 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\MissingSevenMass.lean\"",
+  "exit_code": 0,
+  "stdout": [
+    "'MissingSevenMass.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'MissingSevenMass.finiteFibre' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'MissingSevenMass.missingSevenFibre' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'MissingSevenMass.zeroAtomTable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "stdout_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\MissingSeven-host.log",
+  "stdout_sha256": "ae06de219f3ad1f196d0ccab0527da6365a8205bb101d44d27dc5aaa835c02cc",
+  "control_command": "python -B -I -X utf8 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-missing-seven-stage.py\"",
+  "control_exit_code": 0,
+  "control_source": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-missing-seven-stage.py",
+  "control_source_sha256": "8c9e47fb042f9051d931005770b6f390d1adc9a67f4a88d2bf0540eda4238b15",
+  "control_stdout_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\missing-seven-control.txt",
+  "control_stdout_sha256": "63423f574b016b783a3e4a2d61065e6e4ee45f056f5acbeaa03d613fb3f0c79d",
+  "control_stdout": [
+    "depth-2 cardinality cases=4594",
+    "zero weights=11/14,11/14,11/14,9/14,3/7"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Krishiv's fixed X81 anchor over all compatible exterior phases. Arithmetic transfer is conditional on the public LP/physical identification.",
+  "source_note": 1437066,
+  "public_board": "https://lefttosolve.com/api/desk/board?problem=Erdos7.erdos_7&since=1437065",
+  "reported_bundle_sha256": "ded518ba64ac579a342a620a0d875a8339a83152f2cc9f60be25ee0d46098cd5",
+  "old_period": 6237,
+  "anchor_moduli": [
+    3,
+    7,
+    9,
+    11,
+    21,
+    27,
+    33,
+    63,
+    81
+  ],
+  "anchor_residues": [
+    1,
+    0,
+    2,
+    0,
+    8,
+    5,
+    23,
+    44,
+    14
+  ],
+  "residual_size": 2169,
+  "free_old_divisors": [
+    77,
+    99,
+    189,
+    231,
+    297,
+    567,
+    693,
+    891,
+    2079,
+    6237
+  ],
+  "exterior_orbit_axes": [
+    55,
+    77,
+    37
+  ],
+  "compression": "C(H) = sum over all 20 positive divisors d of M of the largest count of elements of H in one class mod d. The d=1 summand is |H|.",
+  "published_objective": {
+    "H": 2128896,
+    "C": -671837,
+    "reported_minimum_dual_lower_bound": 12625927
+  },
+  "eight_prime_objective": {
+    "H": 86216787069,
+    "C": -27661290617,
+    "required_integer_lower_bound": 1
+  },
+  "controls": [
+    "Independent reconstruction yields |R0|=2169. Verify all actual old divisors are accounted for once.",
+    "Fix class phases; the hole variables must identify exactly R0 minus the exterior and the selected old classes. A verified LP lower bound must extend to every integral assignment.",
+    "Check all dual signs and stationarity with exact arithmetic. A corrupted used multiplier must fail. Perturb a live RHS independently and recompute the objective.",
+    "Enforce positive |H| before division, including the empty-hole negative control. An objective equal to zero fails the strict test.",
+    "For the explicit public first exterior witness (#1433219), |R0 minus U|=1839. Phases [26,71,23,20,212,527,125,311,1070,104] in the stated divisor order give |H|=1682, C(H)=4879 and five-prime margin 302910349. A single witness cannot certify an orbit."
+  ],
+  "output_expected": "A small independently replayable witness/dual or a counterexample, with numerical and physical scope stated separately."
+}

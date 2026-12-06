@@ -1,0 +1,3 @@
+# Transporting a physical law through the actual exterior CRT
+
+For the real exterior period M > 0, use the canonical isomorphism from Fin M to the product of residues modulo p raised to its exponent in M. A projected row with a positive numerical cofactor d dividing M and a signed phase a is hit exactly when every prime-power component of d agrees with the corresponding reduction of this product point. Pulling any nonnegative normalized rational mass on that product back along the same isomorphism must preserve normalization and every event mass. Test M = 1, cofactor 1, a proper power divisor, negative phase, absent primes, and every residue of 175 before formalization. This step neither constructs the adaptive product law nor proves its schedule bounds.

@@ -1,0 +1,42 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\clean_19_response.py",
+  "sha256": "f8265aa6382c53953cb1170e2e0d891aa4452aa6c0ade7f3f8e70945685f26a1",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\clean_19_response.py"
+  ],
+  "exit_code": 0,
+  "put_table_sha256": "849d8751af6ec227e344b3a64acbaaee4cc17e4bfab5116ccf2a7849884fb61b",
+  "comparisons": [
+    {
+      "bare17_bound": 3,
+      "first19": "9/169",
+      "gamma19": "171/169",
+      "delta19": "38/169",
+      "rolling_prefix": "9168225397364441672457/10000000000000000000000",
+      "finite_suffix": "54880839213689378762212107/9222400000000000000000000000",
+      "analytic_tail": "77547442131556511317294161319933870879/33041858699230406274476913721344000000000",
+      "trials": 31,
+      "bound": "31332433647909752643135504118214468131685547731771/33868496325919764303588499200000000000000000000000",
+      "strict": true,
+      "unchanged_delta_result": "26624152347081067999785134541125030535226854876974503/28618879395402200836532281824000000000000000000000000"
+    },
+    {
+      "bare17_bound": 4,
+      "first19": "9/169",
+      "gamma19": "171/169",
+      "delta19": "38/169",
+      "rolling_prefix": "9415137322748329533297/10000000000000000000000",
+      "finite_suffix": "1022190601561500974681849/167680000000000000000000000",
+      "analytic_tail": "3592343321771488904467199243441395838839/1486883641465368282351461117460480000000000",
+      "trials": 31,
+      "bound": "137947057701372475559328413099266787069139944280823/145203480611852371323384874752000000000000000000000",
+      "strict": true,
+      "unchanged_delta_result": "4474240542639529682233169390530692104883428727353141/4683089355611269227796191571200000000000000000000000"
+    }
+  ]
+}

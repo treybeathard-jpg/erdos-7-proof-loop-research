@@ -1,0 +1,252 @@
+# Exact Zero-Float Scale-10^30 Computation Specification: V9 (Theorem XV — `H = {3, 5}` Squarefree `k = 2` All-Stage `Sec_35(0..12)`)
+
+## 1. Mathematical Definitions & Scope
+This specification defines a deterministic, 100% zero-float integer computation (exact Python `int` and `fractions.Fraction`)
+evaluating the 11-endpoint unsplit `H = {3, 5}` squarefree `k = 2` (`mu^2(d) = 1`) objective with All-Stage 2D Secant
+Branch-Coherence `Sec_35(0..K_sec)` and zero-subtraction pure-positive tail for a given pure-integer rational head schedule
+`schedules_v9.json`, plus an optional `--with-ablation` no-Secant variant (`ablation_no_secant`).
+
+- **Tail Prime-Counting Reference (for `p > N_cut = 2^24`):**
+  Rosser & Schoenfeld (1962), *Approximate formulas for some functions of prime numbers*, Illinois J. Math. 6(1), p. 69,
+  Theorem 2 (3.3)–(3.4) (DOI: `10.1215/ijm/1255631807`), together with Corollary 1 (3.5) and Theorem 1 (3.2) for `x >= 2^22`,
+  and corroborated by the elementary binomial dyadic bound `C(2n, n) < 4^n => pi(2^{k+1}) - pi(2^k) < 2 * 2^k / k` (`k >= 1`),
+  justifying the exact integer assertions in Section 2 Step 1 and the terminal bounds in Step 5.
+
+---
+
+## 2. Exact Directed-Rounding Integer Computation Algorithm (Zero Floats, Scale `S = 10^30`)
+
+### Input JSON Schema (`schedules_v9.json`)
+Load strictly with `parse_float`, `parse_constant`, and `object_pairs_hook` rejecting ANY float literal, `NaN`, `Infinity`,
+or duplicate key. Top-level keys:
+- `"schema"`: `"erdos7_v9_squarefree_k2_schedule"`
+- `"scale_S"`: integer `1000000000000000000000000000000` (`S = 10^30`)
+- `"B_head"`: positive integer (head cutoff prime bound)
+- `"N_cut"`: integer `16777216` (`2^24`), `"N_cut_exp"`: integer `24`
+- `"max_k"`: integer `400`
+- `"K_sec"`: integer `12`
+- `"secant_cutoffs"`: `[A_M, B5_M]` (`[18, 12]`)
+- `"K_max_sf"`: integer `24` (squarefree divisor powers `2^0 .. 2^{K_max_sf - 1}`)
+- `"A_max_ext"`: integer `14`
+- `"tail_split_pct"`: `[a1_p, a2_p, a3_p]` (positive integers with `a1_p + a2_p + a3_p == 100`)
+- `"R_grid_spec"`: `{"exact_four_r_up_to": 40, "r_max_target": 500000, "ratio_num": 105, "ratio_den": 100}`
+- `"certificates"`: dict with single key `"V9_THM15_SQFREE_35"`:
+  `{"type": "squarefree_k2_unsplit_allstage_sec35", "head_primes": [3, 5], "head_schedule": [[p, gn, gd], ...]}`
+
+Define integer ceiling division `ceil_div(n, d) := -((-n) // d)` for `d > 0`.
+
+Build the exact integer-quadrupled `R` grid `FOUR_R = [four_r_0, ..., four_r_{NR-1}]` (where bin `j` represents exact rational `R_j = FOUR_R[j] / 4`):
+- Start with `FOUR_R = list(range(4, exact_four_r_up_to + 1))` (`[4, 5, ..., 40]`, covering `R = 1, 5/4, 3/2, ..., 10` exactly).
+- While `FOUR_R[-1] < 4 * r_max_target`: set `nxt = ceil_div(FOUR_R[-1] * ratio_num, ratio_den)`; if `nxt == FOUR_R[-1]`: `nxt += 1`; append `nxt` to `FOUR_R`.
+- Let `NR = len(FOUR_R)`, `FOUR_R_MAX = FOUR_R[-1]`, and `YSF_MAX = 1 << (K_max_sf - 1)`.
+- Precompute transition map `R_MULT[a][j]` for `a in 0 .. A_max_ext - 1`, `j in 0 .. NR - 1`:
+  * If `a <= 1`: `R_MULT[a][j] = j`.
+  * Else (`a >= 2`, multiplying `R` by `(1 + a)/2`): set `req = ceil_div(FOUR_R[j] * (1 + a), 2)`;
+    `idx = bisect_left(FOUR_R, req)`; `R_MULT[a][j] = idx if idx < NR else (NR - 1)`.
+
+### Step 1: Global Structural & RS1962 Assertions
+Assert:
+1. `N_cut == (1 << N_cut_exp)` and `N_cut_exp == 24`.
+2. `a1_p > 0 and a2_p > 0 and a3_p > 0 and a1_p + a2_p + a3_p == 100`.
+3. `0 < K_sec < max_k`, `FOUR_R_MAX >= 4 * r_max_target`, `B_head < N_cut`, `YSF_MAX > B_head`, `FOUR_R_MAX > 4 * B_head`, `A_M >= 3 and B5_M >= 1`, and `A_max_ext >= 10`.
+4. `10 * (3520 ** 64) <= 37 * (3449 ** 64)`.
+5. `10 * 2 * (7 * N_cut^2 - 2 * N_cut + 1) * N_cut <= 142 * ((N_cut - 1) ** 3)`.
+6. `head_primes == [3, 5]`.
+
+### Step 2: Inlined Exact-Q Helpers
+
+#### Helper 2A: `exact_exc_unshrunk_35(max_k, c3_cap)`
+- Initialize `pmf = {1: Fr(1)}`, `e1_tot = Fr(1)`, `e3_tot = Fr(1)`.
+- For `(p, cp)` in `[(3, c3_cap), (5, Fr(4, 3))]`:
+  * Assert `Fr(0) < cp <= Fr(p)`.
+  * `e1_tot *= Fr(1) + cp / Fr(p - 1)`
+  * `e3_tot *= Fr(1) + cp * Fr(7*p*p - 2*p + 1, (p - 1)**3)`
+  * `pp = {}`, `rem = Fr(1)`, `p_pow = p`:
+    for `a in 0 .. max_k - 1`: `tn = min(Fr(1), cp / Fr(p_pow))`, `pp[1 + a] = rem - tn`, `rem = tn`, `p_pow *= p`.
+  * Convolve `pmf` with `pp`, keeping ALL `nv = v * mu <= max_k`.
+- Compute `exc[k] = e1_tot - Fr(k) + sum_{m < k} (k - m)*pmf[m]` for `k = 0 .. max_k + 1`; assert `exc[k] >= 0`.
+- Return `(exc, e1_tot, e3_tot)`.
+
+Evaluate:
+- Conservative cubic-moment reference (`c3_cap = Fr(2, 1)`): `_, _, e3_0 = exact_exc_unshrunk_35(max_k, Fr(2, 1))`
+  (assert `e3_0 == Fr(3317, 48)`), `e3_0_int = ceil_div(S * e3_0.numerator, e3_0.denominator)`.
+- Case 1 unshrunk (`c3_cap = Fr(18, 11)`): `exc_c1_fr, e1_c1, e3_c1 = exact_exc_unshrunk_35(max_k, Fr(18, 11))` (assert `e3_c1 <= e3_0`).
+- Case 0 unshrunk (`c3_cap = Fr(6, 5)`): `exc_c0_fr, e1_c0, e3_c0 = exact_exc_unshrunk_35(max_k, Fr(6, 5))` (assert `e3_c0 <= e3_0`).
+
+#### Helper 2B: `exact_exc_box35_unsplit(M3_s, q, v5R, v5B, max_k, e3_0_ref, L_v)`
+Given `(M3_s, q, v5R, v5B)`:
+- Let `qR = q[0]+q[1]+q[2]`, `qB = q[3]+q[4]`, `qmax = max(q)`, `c3_cap = Fr(1)/M3_s`, `phi5 = Fr(4, 15)`.
+- Assert `sum(q) == 1`, `qR > qmax > c3_cap / 27`, `qB > qmax > c3_cap / 27`.
+- `tR = Fr(1) - v5R`, `tB = Fr(1) - v5B`; assert `tR > phi5` and `tB > phi5`.
+- `len_A = min(tR, tB)`, `len_C = max(Fr(0), tR - tB)`, `len_E = max(Fr(0), tB - tR)`.
+- `M_br = qR * tR + qB * tB`; assert `M_br >= Fr(1) - L_v`.
+- `phi1(qb) = 2*qb + min(qb, qmax) + c3_cap/18`, `pair1(qa, qb) = phi1(max(qa, qb)) + min(qa, qb)`.
+- `E1_br = (len_A + Fr(1, 3)) * pair1(qR, qB) + len_C * phi1(qR) + len_E * phi1(qB)`.
+- Exact third moment `E3_br`:
+  * `e3_jump_5 = Fr(4, 3) * Fr(7*25 - 10 + 1, 64)` (`= Fr(83, 24)`).
+  * `phi3(qb) = 8*qb + 19*min(qb, qmax) + c3_cap * Fr(101, 36)`, `pair3(qa, qb) = phi3(max(qa, qb)) + min(qa, qb)`.
+  * `E3_br = (len_A + e3_jump_5) * pair3(qR, qB) + len_C * phi3(qR) + len_E * phi3(qB)`; assert `E3_br <= e3_0_ref`.
+- Exact zero-dropped-mass `pmf[val <= max_k]`:
+  * `atoms_5 = [(1 + b, Fr(4, 3)/Fr(5**b) - Fr(4, 3)/Fr(5**(b+1))) for b in 1 .. max_k - 1]`.
+  * `d5_A = [(1, len_A - phi5)] + atoms_5`.
+  * Uniform-`qmax` `add_phi(m, wt, qb)` and `add_pair(m, wt, qa, qb)` (no-op if `wt <= 0`; keeping ALL values `<= max_k`):
+    - `add_phi`: if `2*m <= max_k` and `qb > qmax`, add `wt*(qb - qmax)` to `pmf[2*m]`;
+      `hi = qmax`, `a = 2`, `p3 = 27`; while `(1 + a)*m <= max_k`: `lo = c3_cap / Fr(p3)`;
+      if `hi > lo`: add `wt*(hi - lo)` to `pmf[(1+a)*m]`, `hi = lo`; `a += 1`, `p3 *= 3`.
+    - `add_pair`: call `add_phi(m, wt, max(qa, qb))`; if `m <= max_k` and `min(qa, qb) > 0`, add `wt*min(qa, qb)` to `pmf[m]`.
+  * For `(m5, p5)` in `d5_A` (`m5 <= max_k`): `add_pair(m5, p5, qR, qB)`.
+  * If `len_C > 0`: `add_phi(1, len_C, qR)`.
+  * If `len_E > 0`: `add_phi(1, len_E, qB)`.
+- Compute `exc[k] = E1_br - k*M_br + sum_{m < k} (k - m)*pmf[m] >= 0` for `k = 0 .. max_k + 1`.
+- Return `(exc, M_br, E1_br, E3_br)`.
+
+#### Helper 2C: `secant_35_Q(M3_s, q, v5R, v5B, t_fr, cutoffs=[A_M, B5_M])`
+Exact rational 2D 3-Line Secant Branch-Coherence on `H = {3, 5}` (unsplit) with exact cutoffs `(A_M, B5_M) = (18, 12)`:
+- Exact uniform truncation tail:
+    `TAIL_UNIF_Q = Fr(2, 3**A_M) * Fr(4, 3) + Fr(8, 3) * Fr(1, 3 * 5**B5_M)`.
+- 1D exact rational grid `gridQ(tlen, p, cp, n_exps, qmax=None)`:
+  * If `qmax is not None` (`p == 3`): `rs = [tlen, min(tlen, qmax)] + [min(qmax, cp / Fr(3**a)) for a in 3 .. n_exps]`.
+  * Else (`p == 5`): `rs = [min(tlen, cp / Fr(5**e)) for e in 1 .. n_exps]`.
+  * `pts = sorted(set([Fr(0), tlen] + [r for r in rs if Fr(0) < r < tlen]))`.
+  * For `k = 0 .. len(pts) - 2`: `w = pts[k+1] - pts[k] > 0`, `mid = (pts[k] + pts[k+1]) / 2`,
+    `lv = sum(1 for r in rs if mid <= r)`; append `w` to `ws` and `lv` to `ls`.
+- 2D box slope integral `bsl2Q(w3, l3, w5, l5, t_fr)`:
+  * Initialize `base = Fr(0)` and 2D array `H[a][b5] = Fr(0)` for `a in 0..A_M, b5 in 0..B5_M`.
+  * For every `(i3, lv3), (i5, lv5)`:
+    `wt = w3[i3] * w5[i5]`, `A0 = Fr(1 + lv5)`, `M = Fr(lv3) * A0` (assert `M >= 1`),
+    `b0 = max(Fr(0), A0 - t_fr)`, `bM = max(Fr(0), A0 + M - t_fr)`,
+    `base += wt * b0`, `H[lv3][lv5] += wt * (bM - b0) / M`.
+  * Convert `H[1..A_M][0..B5_M]` in place into its 2D suffix sum:
+    `S[a][b5] = sum_{a' >= a, b5' >= b5} H[a'][b5']`.
+  * Return `(base, S)`.
+- Assemble `(bR, SR)` and `(bB, SB)`:
+  * `qR = q[0]+q[1]+q[2]`, `qB = q[3]+q[4]`, `qmax = max(q)`, `c3_cap = Fr(1)/M3_s`.
+  * `bR, SR = bsl2Q(gridQ(qR, 3, c3_cap, A_M, qmax), gridQ(Fr(1) - v5R, 5, Fr(4, 3), B5_M), t_fr)`
+  * `bB, SB = bsl2Q(gridQ(qB, 3, c3_cap, A_M, qmax), gridQ(Fr(1) - v5B, 5, Fr(4, 3), B5_M), t_fr)`
+- Return `bR + bB + TAIL_UNIF_Q + sum_{a=1..A_M, b5=0..B5_M} max(SR[a][b5], SB[a][b5])`.
+
+### Step 3: 11-Endpoint Construction (Primary Mode & Optional `--with-ablation`)
+Define `verts_s_3`:
+- `v_B`:    `M3_s = Fr(1, 2)`, `q = [Fr(2,9), Fr(2,9), Fr(2,9), Fr(2,9), Fr(1,9)]`
+- `v_R`:    `M3_s = Fr(1, 2)`, `q = [Fr(2,9), Fr(2,9), Fr(1,9), Fr(2,9), Fr(2,9)]`
+- `v_none`: `M3_s = Fr(5, 9)`, `q = [Fr(1,5)] * 5`
+and `v5_corners = [("R", Fr(1,3), Fr(0)), ("B", Fr(0), Fr(1,3)), ("0", Fr(0), Fr(0))]`.
+
+Register `n_v = 11` endpoints:
+1. **9 Case-2 endpoints** (`verts_s_3` x `v5_corners`):
+   - `L_v = qR*v5R + qB*v5B + (qmax + Fr(1, 18)/M3_s) / Fr(3)`; assert `Fr(0) <= L_v < Fr(1)`.
+   - `exc_box, M_br, _, _ = exact_exc_box35_unsplit(M3_s, q, v5R, v5B, max_k, e3_0, L_v)`.
+   - Track global `min_M_minus_1mL_exact = min(M_br - (Fr(1) - L_v))`.
+   - **Primary Mode (`use_secant=True`):** set `use_secant_p7[v] = True`; form exact table `tab_fr[v][0 .. max_k + 1]`:
+     * For `k in 0 .. K_sec - 1`: `tab_fr[v][k] = secant_35_Q(M3_s, q, v5R, v5B, Fr(k), secant_cutoffs)`.
+     * At `k == K_sec`: `tab_fr[v][K_sec] = max(secant_35_Q(M3_s, q, v5R, v5B, Fr(K_sec), secant_cutoffs), exc_box[K_sec])`.
+     * For `k in K_sec + 1 .. max_k + 1`: `tab_fr[v][k] = exc_box[k]`.
+   - **Ablation Mode (`ablation_no_secant`, `use_secant=False`):** set `use_secant_p7[v] = False` and `tab_fr[v] = exc_box` for all `k = 0 .. max_k + 1`.
+2. **1 `Case1` endpoint:** `L_c1 = Fr(3, 11)`, `tab_fr[v] = exc_c1_fr`, `use_secant_p7[v] = False`.
+3. **1 `Case0` endpoint:** `L_c0 = Fr(1, 5)`, `tab_fr[v] = exc_c0_fr`, `use_secant_p7[v] = False`.
+
+For **ALL** `n_v = 11` endpoints (`v in 0 .. 10`, covering all `9` Case-2 + `Case1` + `Case0`):
+- **Assert monotonicity:** `tab_fr[v][k] >= tab_fr[v][k + 1] >= Fr(0)` for all `k in 0 .. max_k`.
+- **Scale upward:** `tab_int[v][k] = ceil_div(S * tab_fr[v][k].numerator, tab_fr[v][k].denominator)` for all `k in 0 .. max_k + 1`.
+
+### Step 4: Exact Stage `p = 7` + 2D `(Y_sf, 4*R)` Head Loop (`11 <= p <= B_head`) & Zero-Sub Tail Loop (`B_head < p <= 2^24`)
+Sieve all primes up to `N_cut = 16,777,216`. Let `P_ext = [p prime : 7 <= p <= N_cut]` and `P_head = [p in P_ext : p <= B_head]`.
+Assert `P_head[0] == 7`. Parse `head_schedule` rows `[p, gn, gd]`: assert `0 < gd < gn < p * gd` and `sorted(sched.keys()) == P_head`.
+
+Initialize `prob = [[0]*NR for _ in range(K_max_sf)]` with `prob[0][0] = S`; `M3 = S`; `M3_sf = S`;
+`head_loss_v = [0]*11`; `head_J_base = tail_sf = tail_nsf = tail_hi_c = tail_hi_m3 = tail_J_base = 0`;
+`YSF_P1_SQ = (YSF_MAX + 1)**2`; `FOUR_R_MAX_SQ = FOUR_R_MAX**2`.
+
+For each prime `p in P_ext`:
+- **Case `p == 7` (deterministic `Y_7 = Y_{sf,7} = 1`, `R_7 = 1`):**
+  * `gam = sched[7]`, `K7 = Fr(6)*(Fr(1) - Fr(1)/gam) = Kn / Kd` (assert `K7 >= 0`), `fac7 = gam / Fr(6) = Fn / Fd`.
+  * `head_J_base` adds `0`.
+  * For each endpoint `v in 0 .. 10`:
+    - If `use_secant_p7[v]` is True:
+      `val_fr = secant_35_Q(M3_s[v], q[v], v5R[v], v5B[v], K7, secant_cutoffs)`
+      `val_int = ceil_div(S * val_fr.numerator, val_fr.denominator)`
+      `head_loss_v[v] += ceil_div(Fn * val_int, Fd)`.
+    - Else:
+      If `Kn <= max_k * Kd`:
+        `k, rem_t = divmod(Kn, Kd)`
+        `ex_7 = tab_int[v][k]` if `rem_t == 0` else `ceil_div((Kd - rem_t)*tab_int[v][k] + rem_t*tab_int[v][k+1], Kd)`
+      Else:
+        `ex_7 = ceil_div(4 * e3_0_int * Kd * Kd, 27 * Kn * Kn)`
+      `head_loss_v[v] += ceil_div(Fn * ex_7, Fd)`.
+  * Update `M3`, `M3_sf`, and transition `prob` through `p = 7` using the exact transition rules below.
+
+- **Case `11 <= p <= B_head` (2D `(Y_sf, 4*R)` Head DP Loop):**
+  * `gam = sched[p]`, `Kp = Fr(p - 1)*(Fr(1) - Fr(1)/gam) = Kn / Kd`, `fac = gam / Fr(p - 1) = Fn / Fd`.
+  * Initialize `sum_px_lo = [0]*11`, `sum_px_hi = 0`, `w_pos_sum = 0`, `jb_num_sum = 0`, `kn_p = Kn * p`.
+  * For every `(k, r_idx)` with `pj = prob[k][r_idx] > 0`:
+    `ysf = 1 << k`, `four_y = ysf * FOUR_R[r_idx]`, `An = (p - 1) * (ysf - 1)`, `Wn = p * four_y - 4 * (p - 1) * (ysf - 1)` (assert `Wn >= 4 * p`).
+    - If `An * Kd > kn_p` (`A > Kp`):
+      `jb_num_sum += pj * (An * Kd - kn_p)`
+      `w_pos_sum  += pj * Wn`
+    - Else (`A <= Kp`, `t = (4*(kn_p - An*Kd)) / (Kd * Wn) = t_n / t_d >= 0`):
+      `t_n = 4 * (kn_p - An * Kd)`, `t_d = Kd * Wn`.
+      * If `t_n <= max_k * t_d`:
+        `k_int, rem_t = divmod(t_n, t_d)`
+        `d_m_r = t_d - rem_t`
+        For each `v in 0 .. 10`:
+          `sum_px_lo[v] += pj * (d_m_r * tab_int[v][k_int] + rem_t * tab_int[v][k_int + 1])`
+      * Else:
+        `ex_hi = ceil_div(e3_0_int * Wn * t_d * t_d, 27 * p * t_n * t_n)`
+        `sum_px_hi += pj * ex_hi`.
+  * Overflow M3 term: `ov_M3_int = ceil_div(M3, YSF_P1_SQ) + ceil_div(16 * M3, FOUR_R_MAX_SQ)`.
+  * Update (100% manifestly nonnegative terms, ZERO subtraction!):
+      `head_J_base += ceil_div(Fn * jb_num_sum, Fd * p * Kd) + ceil_div(Fn * M3, Fd * YSF_P1_SQ)`
+      For each `v in 0 .. 10` (`L_v = Ln_v / Ld_v`):
+        `head_loss_v[v] += ceil_div(Fn * sum_px_lo[v], Fd * 4 * p * Kd * S)`
+                        `+ ceil_div(Fn * sum_px_hi, Fd * S)`
+                        `+ ceil_div(Fn * w_pos_sum * tab_int[v][0], Fd * 4 * p * S)`
+                        `+ ceil_div(Fn * (Ld_v - Ln_v) * jb_num_sum, Fd * Ld_v * p * Kd)`
+                        `+ ceil_div(Fn * (S + tab_int[v][0]) * ov_M3_int, Fd * S)`.
+  * Update `M3`, `M3_sf`, and transition `prob` through `p`:
+    - `e3_fac = Fr(1) + gam * Fr(7*p*p - 2*p + 1, (p - 1)**3)`; `M3 = ceil_div(M3 * e3_fac.numerator, e3_fac.denominator)`.
+    - `sf_fac = Fr(1) + Fr(7) * gam / Fr(p)`; `M3_sf = ceil_div(M3_sf * sf_fac.numerator, sf_fac.denominator)`.
+    - `p0_fr = Fr(1) - gam / Fr(p)` (assert `p0_fr > 0`), `p1_fr = gam / Fr(p) - gam / Fr(p * p)`.
+    - `a_lim = A_max_ext if p <= 20 else (10 if p <= 200 else (7 if p <= 2000 else 5))`.
+    - For `a in 2 .. a_lim - 1`: `pa_fr[a] = gam / Fr(p**a) - gam / Fr(p**(a + 1))`; `rem_fr = gam / Fr(p**a_lim)`.
+    - Build `new_prob = [[0]*NR for _ in range(K_max_sf)]`:
+      For every `(k, r_idx)` with `pj = prob[k][r_idx] > 0` (`nk = k + 1 if k + 1 < K_max_sf else K_max_sf - 1`):
+        * `new_prob[k][r_idx]  += ceil_div(pj * p0_fr.numerator, p0_fr.denominator)`
+        * `new_prob[nk][r_idx] += ceil_div(pj * p1_fr.numerator, p1_fr.denominator)`
+        * For `a in 2 .. a_lim - 1`: `new_prob[nk][R_MULT[a][r_idx]] += ceil_div(pj * pa_fr[a].numerator, pa_fr[a].denominator)`
+        * `new_prob[nk][NR - 1] += ceil_div(pj * rem_fr.numerator, rem_fr.denominator)`.
+      Set `prob = new_prob`.
+
+- **Case `p > B_head` (Zero-Subtraction Pure-Positive Tail Loop, `gam = 2`, `K_p = (p - 1)/2`):**
+  With `pm1_3 = (p - 1)**3`, `p3 = p**3`:
+    `tail_sf     += ceil_div(32 * M3_sf * 10000, 27 * (a1_p**2) * pm1_3)`
+    `tail_nsf    += ceil_div(32 * e3_0_int * M3 * 10000, 27 * (a2_p**2) * pm1_3 * S)`
+    `tail_hi_c   += ceil_div(128 * e3_0_int * 10000, 27 * (a3_p**2) * pm1_3)`
+    `tail_hi_m3  += ceil_div(128 * e3_0_int * M3 * 10000, 27 * (a3_p**2) * p3 * pm1_3 * S)`
+    `tail_J_base += ceil_div(32 * M3_sf, 27 * pm1_3)`
+    `M3           = ceil_div(M3 * (pm1_3 + 2 * (7*p*p - 2*p + 1)), pm1_3)`
+    `M3_sf        = ceil_div(M3_sf * (p + 14), p)`.
+
+### Step 5: RS1962 Terminal Terms (`p > N_cut = 2^24`) & Output Totals
+Assert `M3_sf <= M3`. Compute:
+  `term_sf     = ceil_div(32 * M3 * 37 * 2 * 40 * 10000, 27 * (a1_p**2) * 10 * 24 * 3 * (N_cut**2))`
+  `term_nsf    = ceil_div(32 * e3_0_int * M3 * 37 * 2 * 40 * 10000, 27 * (a2_p**2) * 10 * 24 * 3 * (N_cut**2) * S)`
+  `term_hi_m3  = ceil_div(128 * e3_0_int * M3 * 37 * 2 * 40 * 10000, 27 * (a3_p**2) * 10 * 24 * 3 * (N_cut**5) * S)`
+  `term_hi_c_fr = Fr(16, 27) * Fr(4) * e3_0 / (Fr(a3_p, 100)**2 * Fr(N_cut - 1) * Fr(N_cut))`
+  `term_hi_c   = ceil_div(S * term_hi_c_fr.numerator, term_hi_c_fr.denominator)`
+  `term_J_base = ceil_div(32 * M3 * 37 * 2 * 40, 27 * 10 * 24 * 3 * (N_cut**2))`
+  `J_base_int  = head_J_base + tail_J_base + term_J_base`
+  `tail_tot    = tail_sf + tail_nsf + tail_hi_c + tail_hi_m3 + term_sf + term_nsf + term_hi_c + term_hi_m3`.
+For every endpoint `v in 0 .. 10`:
+  `OBJ_v = ceil_div(S * Ln_v, Ld_v) + head_loss_v[v] + tail_tot`.
+
+Report all exact scale-`S` integers under top-level `"certificates": {"V9_THM15_SQFREE_35": {...}}` as decimal strings (NO floats anywhere in output JSON!) without making any assumption about whether any computed integer is less than, equal to, or greater than `S`:
+- Required keys inside `"certificates"["V9_THM15_SQFREE_35"]`:
+  `"type"`, `"head_primes"`, `"n_endpoints_checked"` (`11`), `"OBJ_int"` (`max_v OBJ_v`), `"worst_vertex"`, `"worst_L_H"` (`"<num>/<den>"`),
+  `"J_base_int"`, `"head_J_base"`, `"tail_J_base"`, `"term_J_base"`,
+  `"tail_tot"`, `"tail_sf"`, `"tail_nsf"`, `"tail_hi_c"`, `"tail_hi_m3"`, `"term_sf"`, `"term_nsf"`, `"term_hi_c"`, `"term_hi_m3"`,
+  `"M3_final"`, `"M3_sf_final"`, `"min_M_minus_1mL_exact"`, `"NR"`, `"FOUR_R_MAX"`,
+  and `"endpoints"` mapping each of the 11 endpoint names (`Case2:v_B:R`, `Case2:v_B:B`, `Case2:v_B:0`, `Case2:v_R:R`, `Case2:v_R:B`, `Case2:v_R:0`, `Case2:v_none:R`, `Case2:v_none:B`, `Case2:v_none:0`, `Case1`, `Case0`) to `{"OBJ_int": "<int str>", "L_H": "<num>/<den>"}`.
+- When CLI flag `--with-ablation` is passed, ALSO include top-level key `"ablation_no_secant"` with keys
+  `"n_endpoints_checked"` (`11`), `"max_OBJ_int"`, `"worst_vertex"`, `"worst_L_H"`, `"J_base_int"`, `"M3_final"`, `"M3_sf_final"`.
+- Required CLI flags: `--schedules <path>` (required), `--out <path>` (optional; write pretty JSON to `--out` or stdout),
+  `--with-ablation` (`action="store_true"`).

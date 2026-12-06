@@ -1,0 +1,698 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\weighted_repeat_pairs.py",
+  "sha256": "4c613b6e28fc8954df13d27a3c4788ecad604e7bdd6d30b0b3f6e4f4808f8a55",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\weighted_repeat_pairs.py"
+  ],
+  "exit_code": 0,
+  "pinned_sources": {
+    "PROOF_NOTE.md": "f7552eb0e0a9669e5b30e2d03aab53142baeb9b6925155e95610f5507848f06d",
+    "schedule_and_caps.py": "dd0040d6d50bda443b94b408c1f9d0d2367cb0f2ab43eb4aac6c0226861a3830",
+    "mixed_separation_certificate.py": "0b3e5b354840c9a7954228596de8005f3d1c391233da7cc5ef835a9f503aebb1"
+  },
+  "occupancy_bound": "846935029196585294745611823716591/903526123500000000000000000000000",
+  "repeat_budget": "56591094303414705254388176283409/903526123500000000000000000000000",
+  "minimum_individual_cap": "4961030103414705254388176283409/903526123500000000000000000000000",
+  "best_cap_excluding_35": "3/88",
+  "summary": {
+    "unshifted_pairs": 47,
+    "shifted_pairs": 8,
+    "number_of_surviving_cofactor_labels": 47,
+    "heights": {
+      "0": 0,
+      "1": 0,
+      "2": 5,
+      "3": 20,
+      "4": 39,
+      "5": 52,
+      "6": 54
+    }
+  },
+  "surviving_cases": [
+    {
+      "cofactors": [
+        35,
+        55
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "281/3080",
+      "first_possible_ternary_height": 2
+    },
+    {
+      "cofactors": [
+        35,
+        55
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "211/3080",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "3338/36855",
+      "first_possible_ternary_height": 2
+    },
+    {
+      "cofactors": [
+        35,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "1510/22113",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        77
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2083/24640",
+      "first_possible_ternary_height": 2
+    },
+    {
+      "cofactors": [
+        35,
+        77
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "1633/24640",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        85
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "1886/23205",
+      "first_possible_ternary_height": 2
+    },
+    {
+      "cofactors": [
+        35,
+        85
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "4538/69615",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        91
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "344/4095",
+      "first_possible_ternary_height": 2
+    },
+    {
+      "cofactors": [
+        35,
+        91
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "116/1755",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        95
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "258/3325",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        95
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "638/9975",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        115
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2287/30590",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        115
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "5783/91770",
+      "first_possible_ternary_height": 6
+    },
+    {
+      "cofactors": [
+        35,
+        119
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "592/7735",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        119
+      ],
+      "minimum_ternary_levels": [
+        0,
+        1
+      ],
+      "cap_sum_at_unbounded_height": "492/7735",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        133
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "137/1862",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        143
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "799/10920",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        145
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "8734/121975",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        155
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "21814/310695",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        161
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "17449/244720",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        175
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "12/175",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        185
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "186/2765",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        187
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "46771/680680",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        203
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "671/9758",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        205
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "3474/51695",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        209
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "15671/234080",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        215
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "57086/858375",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        217
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "14011/207130",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        221
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "185942/2714985",
+      "first_possible_ternary_height": 3
+    },
+    {
+      "cofactors": [
+        35,
+        235
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "15362/235025",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        245
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "16/245",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        247
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "742/11115",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        253
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "256819/3915520",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        259
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "361/5530",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        265
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "51998/801675",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        275
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "197/3080",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        287
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "23603/361865",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        295
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "21326/334635",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        299
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "234161/3579030",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        301
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2467/38150",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        305
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "83434/1315545",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        319
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "550223/8587040",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        323
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "554/8645",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        325
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "11762/184275",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        329
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "5993/94010",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        335
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "44894/715575",
+      "first_possible_ternary_height": 7
+    },
+    {
+      "cofactors": [
+        35,
+        341
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2311511/36454880",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        371
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "2257/35630",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        377
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "20278/317135",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        385
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "397/6160",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        35,
+        391
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "426733/6760390",
+      "first_possible_ternary_height": 6
+    },
+    {
+      "cofactors": [
+        35,
+        403
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "209138/3304665",
+      "first_possible_ternary_height": 5
+    },
+    {
+      "cofactors": [
+        35,
+        455
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "158/2457",
+      "first_possible_ternary_height": 4
+    },
+    {
+      "cofactors": [
+        55,
+        65
+      ],
+      "minimum_ternary_levels": [
+        0,
+        0
+      ],
+      "cap_sum_at_unbounded_height": "31283/463320",
+      "first_possible_ternary_height": 3
+    }
+  ]
+}

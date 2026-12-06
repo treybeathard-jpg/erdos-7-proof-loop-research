@@ -1,0 +1,92 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\later_merger_inventory.py",
+  "sha256": "ea8a51d7a7ffc815d3058753dc1917605e9e6f7635873fd40f373e3eabd6e832",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\later_merger_inventory.py"
+  ],
+  "exit_code": 0,
+  "inputs": {
+    "replay-bare-19.json": "2f3ba76734ae1c92a8c593fa66524c8401f7149778b05d1085b236ca6400ba85",
+    "later-bare-primes.json": "f366b9b1b4a59690d3a4c7cf1205a7bcbc563742904698ea75009d98fe37d397"
+  },
+  "rows": [
+    {
+      "prime": 17,
+      "minimum_live_digits": 14,
+      "bare_minimum_in_three_bare_17_branch": 3,
+      "universal_bare_minimum": 3,
+      "minimum_overflow_digits": 13,
+      "minimum_distinct_pair_labels": 4
+    },
+    {
+      "prime": 19,
+      "minimum_live_digits": 15,
+      "bare_minimum_in_three_bare_17_branch": 4,
+      "universal_bare_minimum": 3,
+      "minimum_overflow_digits": 14,
+      "minimum_distinct_pair_labels": 4
+    },
+    {
+      "prime": 23,
+      "minimum_live_digits": 19,
+      "bare_minimum_in_three_bare_17_branch": 4,
+      "universal_bare_minimum": 2,
+      "minimum_overflow_digits": 17,
+      "minimum_distinct_pair_labels": 5
+    },
+    {
+      "prime": 29,
+      "minimum_live_digits": 25,
+      "bare_minimum_in_three_bare_17_branch": 4,
+      "universal_bare_minimum": 0,
+      "minimum_overflow_digits": 20,
+      "minimum_distinct_pair_labels": 5
+    },
+    {
+      "prime": 31,
+      "minimum_live_digits": 27,
+      "bare_minimum_in_three_bare_17_branch": 3,
+      "universal_bare_minimum": 0,
+      "minimum_overflow_digits": 22,
+      "minimum_distinct_pair_labels": 6
+    },
+    {
+      "prime": 37,
+      "minimum_live_digits": 33,
+      "bare_minimum_in_three_bare_17_branch": 3,
+      "universal_bare_minimum": 0,
+      "minimum_overflow_digits": 28,
+      "minimum_distinct_pair_labels": 7
+    },
+    {
+      "prime": 41,
+      "minimum_live_digits": 37,
+      "bare_minimum_in_three_bare_17_branch": 2,
+      "universal_bare_minimum": 0,
+      "minimum_overflow_digits": 31,
+      "minimum_distinct_pair_labels": 8
+    },
+    {
+      "prime": 43,
+      "minimum_live_digits": 39,
+      "bare_minimum_in_three_bare_17_branch": 2,
+      "universal_bare_minimum": 0,
+      "minimum_overflow_digits": 33,
+      "minimum_distinct_pair_labels": 9
+    },
+    {
+      "prime": 47,
+      "minimum_live_digits": 43,
+      "bare_minimum_in_three_bare_17_branch": 1,
+      "universal_bare_minimum": 0,
+      "minimum_overflow_digits": 35,
+      "minimum_distinct_pair_labels": 9
+    }
+  ],
+  "minimum_distinct_pairs": 57
+}

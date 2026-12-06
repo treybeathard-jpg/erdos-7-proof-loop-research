@@ -1,0 +1,24 @@
+{
+  "label": "Native advisory verification",
+  "project": "C:\\Users\\researcher\\code\\ProofLoop-V3\\lean",
+  "module": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\PhysicalConvex.lean",
+  "sha256": "be275c531ac875ca0b084b594c7d81cd9ea3fa46ce467924d1dc6ccac8901944",
+  "lean_command": "lake env lean --trust=0 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\PhysicalConvex.lean\"",
+  "lean_exit": 0,
+  "lean_output_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\physical-convex-lean.log",
+  "lean_output_sha256": "7877de8b0803894462889daf6947c9883bc6664c69e644a56a4f7b158d3ad68a",
+  "lean_output": [
+    "'PhysicalConvex.replace_axis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "control_command": "python -B -I -X utf8 \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-physical-convex.py\"",
+  "control_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\check-physical-convex.py",
+  "control_sha256": "7b1469c9e583b6fae124f32ffe39a06dc3c2ebcba04e3560132460114d0dc343",
+  "control_exit": 0,
+  "control_output_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\physical-convex-control.log",
+  "control_output_sha256": "e207c3beb1556346991a294c0c72be2f9b300084037d275674240bc55c711ee1",
+  "control_output": [
+    "48339 exact weighted comparisons passed; non-nested control fails at 1/2 versus 0."
+  ],
+  "source_audit": "pending",
+  "guest_verdict": null
+}

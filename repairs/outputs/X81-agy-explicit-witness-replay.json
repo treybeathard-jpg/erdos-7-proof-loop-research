@@ -1,0 +1,134 @@
+{
+  "fixture_path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\X81-fixed-anchor-test.json",
+  "fixture_sha256": "786cc74b9702fb764a100fafdf001fd48da45f1783c716e4dbd7d87dedb49d0c",
+  "fixture_bytes": 2193,
+  "blindness_compliance": "READ ONLY X81-fixed-anchor-test.json; zero Codex work/ or primal-replay files read.",
+  "fixture_completeness_audit": {
+    "anchor_and_divisors_defined": true,
+    "compression_and_objectives_defined": true,
+    "exterior_U_definition_present_in_fixture": false,
+    "dual_certificate_payload_present_in_fixture": false,
+    "note": "X81-fixed-anchor-test.json omits the explicit congruence/set definition of the exterior U (only listing exterior_orbit_axes=[55,77,37] and Control 5 summary |R0\\U|=1839, |H|=1682, C(H)=4879) and omits any explicit LP dual certificate payload."
+  },
+  "control_1_anchor_and_divisors": {
+    "M": 6237,
+    "num_divisors": 20,
+    "num_anchor_moduli": 9,
+    "num_free_old_divisors": 10,
+    "partition_exact": true,
+    "R0_size": 2169,
+    "expected_R0_size": 2169,
+    "C_R0": 5909,
+    "per_d_max_in_R0": {
+      "1": 2169,
+      "3": 1620,
+      "7": 396,
+      "9": 540,
+      "11": 223,
+      "21": 270,
+      "27": 180,
+      "33": 162,
+      "63": 90,
+      "77": 41,
+      "81": 60,
+      "99": 54,
+      "189": 30,
+      "231": 27,
+      "297": 18,
+      "567": 10,
+      "693": 9,
+      "891": 6,
+      "2079": 3,
+      "6237": 1
+    }
+  },
+  "control_2_witness_and_holes": {
+    "witness_phases": [
+      26,
+      71,
+      23,
+      20,
+      212,
+      527,
+      125,
+      311,
+      1070,
+      104
+    ],
+    "K_cap_R0_size": 157,
+    "R0_minus_K_size_U_empty": 2012,
+    "C_R0_minus_K_U_empty": 5695,
+    "five_prime_margin_U_empty": 457227037,
+    "eight_prime_margin_U_empty": 15937125519013,
+    "reported_witness_arithmetic_check": {
+      "reported_R0_minus_U": 1839,
+      "reported_H": 1682,
+      "reported_C": 4879,
+      "computed_five_prime_margin": 302910349,
+      "expected_five_prime_margin": 302910349,
+      "five_prime_exact_match": true,
+      "computed_eight_prime_margin": 10057198929715,
+      "eight_prime_ge_1": true,
+      "implied_U_cap_R0": 330,
+      "implied_K_cap_R0_minus_U": 157,
+      "implied_U_cap_K_cap_R0": 0
+    },
+    "explicit_exterior_replay": {
+      "exterior_points_in_ZM": 374,
+      "intersection_U_cap_R0": 330,
+      "residual_R0_minus_U": 1839,
+      "final_H": 1682,
+      "compression_C_H": 4879,
+      "five_prime_margin": 302910349,
+      "eight_prime_margin": 10057198929715,
+      "matches_control5_exact": true
+    }
+  },
+  "control_3_farkas_dual_and_mutations_U_empty": {
+    "five_prime": {
+      "R_size": 2169,
+      "C_R": 5909,
+      "sum_max_free_hits": 199,
+      "min_H_lb": 1970,
+      "exact_farkas_lb": 224040287,
+      "mutation_3a_corrupt_multiplier_rejected": true,
+      "mutation_3a_msg": "Dual stationarity failure at col 1: (y^T A)[1]=1 > D*c[1]=0",
+      "mutation_3b_negative_multiplier_rejected": true,
+      "mutation_3b_msg": "Dual sign failure: y[0] = -1 < 0",
+      "mutation_3c_perturbed_rhs_delta_exact": true,
+      "mutation_3c_delta_observed": -21288960,
+      "mutation_3c_delta_expected": -21288960
+    },
+    "eight_prime": {
+      "R_size": 2169,
+      "C_R": 5909,
+      "sum_max_free_hits": 199,
+      "min_H_lb": 1970,
+      "exact_farkas_lb": 6396504270077,
+      "mutation_3a_corrupt_multiplier_rejected": true,
+      "mutation_3a_msg": "Dual stationarity failure at col 1: (y^T A)[1]=1 > D*c[1]=0",
+      "mutation_3b_negative_multiplier_rejected": true,
+      "mutation_3b_msg": "Dual sign failure: y[0] = -1 < 0",
+      "mutation_3c_perturbed_rhs_delta_exact": true,
+      "mutation_3c_delta_observed": -862167870690,
+      "mutation_3c_delta_expected": -862167870690
+    },
+    "reported_minimum_dual_lower_bound_in_fixture": 12625927
+  },
+  "control_4_positive_H_and_zero_obj_mutations": {
+    "empty_hole_rejected": true,
+    "empty_hole_msg": "Positive |H| guard failed: |H|=0 <= 0",
+    "zero_objective_rejected": true,
+    "zero_objective_msg": "Strict objective bound failed: val=0 < required_lower_bound=1 (|H|=671837, C=2128896)"
+  },
+  "control_5_orbit_guard": {
+    "exterior_orbit_axes": [
+      55,
+      77,
+      37
+    ],
+    "exterior_orbit_size": 156695,
+    "single_witness_rejected_as_orbit_cert": true,
+    "single_witness_msg": "Single witness covers 1/156695 exterior orbit points; cannot certify orbit"
+  }
+}

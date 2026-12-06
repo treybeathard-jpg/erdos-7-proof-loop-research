@@ -1,0 +1,104 @@
+{
+  "scope": "fixed X81 anchor, all compatible exteriors and remaining old rows",
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\x81-critic2\\replay.js",
+  "command": "node work/x81-critic2/replay.js",
+  "script_sha256": "2e58a4410e8083c2ad4cf43806594a851d6995400792225a81fff4c3722e5f7b",
+  "input_sha256": "786cc74b9702fb764a100fafdf001fd48da45f1783c716e4dbd7d87dedb49d0c",
+  "divisors": [
+    1,
+    3,
+    7,
+    9,
+    11,
+    21,
+    27,
+    33,
+    63,
+    77,
+    81,
+    99,
+    189,
+    231,
+    297,
+    567,
+    693,
+    891,
+    2079,
+    6237
+  ],
+  "caps": [
+    2169,
+    1620,
+    396,
+    540,
+    223,
+    270,
+    180,
+    162,
+    90,
+    41,
+    60,
+    54,
+    30,
+    27,
+    18,
+    10,
+    9,
+    6,
+    3,
+    1
+  ],
+  "rootCounts": [
+    1620,
+    0,
+    549
+  ],
+  "nonunitCapSum": 3740,
+  "freeCapSum": 199,
+  "upper": [
+    {
+      "t": 0,
+      "exterior": {
+        "stripCap": 405,
+        "pureCap": 195,
+        "mixedCap": 144,
+        "cap": 339
+      },
+      "worst": {
+        "num": 5032,
+        "den": 1631
+      }
+    },
+    {
+      "t": 1,
+      "exterior": {
+        "stripCap": 0,
+        "pureCap": 0,
+        "mixedCap": 0,
+        "cap": 0
+      },
+      "worst": {
+        "num": 5710,
+        "den": 1970
+      }
+    },
+    {
+      "t": 2,
+      "exterior": {
+        "stripCap": 173,
+        "pureCap": 160,
+        "mixedCap": 117,
+        "cap": 173
+      },
+      "worst": {
+        "num": 5537,
+        "den": 1797
+      }
+    }
+  ],
+  "bound": {
+    "num": 5032,
+    "den": 1631
+  },
+  "crossProductGap": "1427965324795"
+}

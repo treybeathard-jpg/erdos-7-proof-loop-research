@@ -1,0 +1,63 @@
+{
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\weighted_repeat_counts.py",
+  "sha256": "6772d6965624845289625f26227dc3e5d64810cb6ebd19986c6f2091acd469cf",
+  "command": [
+    "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\private-colab-quad\\weighted_repeat_counts.py"
+  ],
+  "exit_code": 0,
+  "remaining_cap_upper": "4/785",
+  "exact_leading_caps": 52,
+  "source_sha256": "ef1338c4484e6f8b398a45ae2770bbed65add95ab5453ccbb0d59eaf359673f9",
+  "rows": [
+    {
+      "height": 1,
+      "minimum_repeat_labels": 94,
+      "uses_tail_bound": true
+    },
+    {
+      "height": 2,
+      "minimum_repeat_labels": 12,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 3,
+      "minimum_repeat_labels": 4,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 4,
+      "minimum_repeat_labels": 3,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 5,
+      "minimum_repeat_labels": 2,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 6,
+      "minimum_repeat_labels": 2,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 7,
+      "minimum_repeat_labels": 2,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 8,
+      "minimum_repeat_labels": 2,
+      "uses_tail_bound": false
+    },
+    {
+      "height": 9,
+      "minimum_repeat_labels": 2,
+      "uses_tail_bound": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "path": "C:/Users/researcher/.gemini/antigravity-cli/brain/8ca7f15a-3763-41ef-9194-38a957e69db4/scratch/certify_b289_exact_zero_float.py",
+  "command": [
+    "python",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:/Users/researcher/.gemini/antigravity-cli/brain/8ca7f15a-3763-41ef-9194-38a957e69db4/scratch/certify_b289_exact_zero_float.py"
+  ],
+  "exit_code": 0,
+  "sha256": "FA7E00DAE51BB0C6E236B0686742C1A0F857D5BCBAA04B9AD41AD7DBF35261DF",
+  "output_sha256": "520BB52FBD6DB2986D12D8C3F4CB11129399898316F18B4CA7D71A860933F64E"
+}

@@ -1,0 +1,14 @@
+{
+  "path": "C:/Users/researcher/.gemini/antigravity-cli/brain/8ca7f15a-3763-41ef-9194-38a957e69db4/scratch/eval_all5_partitions_p11.py",
+  "command": [
+    "python",
+    "-B",
+    "-I",
+    "-X",
+    "utf8",
+    "C:/Users/researcher/.gemini/antigravity-cli/brain/8ca7f15a-3763-41ef-9194-38a957e69db4/scratch/eval_all5_partitions_p11.py"
+  ],
+  "exit_code": 0,
+  "sha256": "A8803B8D88DFCED3D20D8D5D64BFE9131D8C971CB2AAA91EF439E497E93C331B",
+  "output_sha256": "1260B593C11195BF36BF9EB2655B649B59264758FE5C5C97D7F3F906179AEB17"
+}

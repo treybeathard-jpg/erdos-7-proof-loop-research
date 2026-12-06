@@ -1,0 +1,556 @@
+{
+  "cwd": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system",
+  "documents": [
+    {
+      "path": "outputs/Erdos7-global-X81-X49.md",
+      "sha256": "2df7867e83fccc9fb0b6a3e4c4093233bef8a2ec5b05aaba82f7d85f2e421f5c"
+    },
+    {
+      "path": "outputs/Erdos7-five-cores-fresh-primes.md",
+      "sha256": "c3d4a85dce18000ab2d3ca3817fadc0b2e06b360d878e127c818ff372c0629fc"
+    },
+    {
+      "path": "outputs/Erdos7-five-cores-receipt.json",
+      "sha256": "0a41ff9a4ebe9feae47df48e4f8c5279679581ae6409d6cfba52643db5b5fafa"
+    },
+    {
+      "path": "work/X81-prior-art-global-board.json",
+      "sha256": "75136edec4043ca35523e40077f0fb053dbfb1927594370923be1fc731782404"
+    },
+    {
+      "path": "work/x81-uniform-critic/argument.md",
+      "sha256": "5f66830be2129b887fdd70b59af58ce11056f42a92db93afbd9ab03e8982c144"
+    },
+    {
+      "path": "work/x81-uniform-critic/nine-argument.md",
+      "sha256": "2e0da90b1a27c4d70f37822caaa8d09fcd916fa1f307396697bca49b9d892e5f"
+    },
+    {
+      "path": "outputs/X81-nine-simple.json",
+      "sha256": "46ea371260f97beb906168a7dc487d94cebef4cf598c99f125c66873a3635b8d"
+    }
+  ],
+  "eight_guest": {
+    "exit_code": 0,
+    "inputs": [
+      {
+        "path": "work/x81-x49-global-lean/Challenge.lean",
+        "sha256": "1c40628d6999499181f1d58cea4bee4d01baa530aed419a1d753c7b52cd8206d"
+      },
+      {
+        "path": "work/x81-x49-global-lean/Solution.lean",
+        "sha256": "506b4bbb16aedd0ad11565aaaf02e9d34d12c69e6c6c40a902847af62ba11136"
+      }
+    ],
+    "outputs": [
+      {
+        "path": "work/x81-x49-global-lean/guest-receipt.binding.json",
+        "sha256": "c76a6a9602c7b36e3556a936e8d281cb6dc9f1d458e3fedfb52584a6eb420bda"
+      },
+      {
+        "path": "work/x81-x49-global-lean/guest-receipt.json",
+        "sha256": "baceb0471ab3d9d98249b8ef0424213d587ec74421f40646498848729eda8dc2"
+      }
+    ],
+    "scope": "Arithmetic for the supplied ratios and the smallest legal tuple.",
+    "theorem": "GlobalEight.x81_x49_eight",
+    "verdict": "PASS",
+    "verification": "Receipt digest and PASS are attested by the readable binding."
+  },
+  "historical_five_core_runs": {
+    "receipt": {
+      "path": "outputs/Erdos7-five-cores-receipt.json",
+      "sha256": "0a41ff9a4ebe9feae47df48e4f8c5279679581ae6409d6cfba52643db5b5fafa"
+    },
+    "runs": [
+      {
+        "command": [
+          "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+          "-B",
+          "-I",
+          "-X",
+          "utf8",
+          "work/x27/coupled.py"
+        ],
+        "exit_code": 0,
+        "id": "coupled",
+        "inputs": [
+          {
+            "path": "work/x27/coupled.py",
+            "sha256": "9e683da199c16dff6339d72150632aebfb66950209b5846a0b64365c5d7993d4"
+          }
+        ],
+        "outputs": [
+          {
+            "path": "work/x27/coupled-native.log",
+            "sha256": "69a501a2363a82ceb18a8ad3265e75a5393710ff414f621aa28ed4cd125af193"
+          }
+        ]
+      },
+      {
+        "command": [
+          "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+          "-B",
+          "-I",
+          "-X",
+          "utf8",
+          "work/x27/x27_graph.py"
+        ],
+        "exit_code": 0,
+        "id": "graph",
+        "inputs": [
+          {
+            "path": "work/x27/x27_graph.py",
+            "sha256": "ba49ff36574fc3151d9faa0de71986dfbf2750c65e837c856d0fc7e3623731ef"
+          }
+        ],
+        "outputs": [
+          {
+            "path": "work/x27/graph-native.log",
+            "sha256": "21376aada55563a4379f9d18757f0ae5b31381948e1318a6c50ebe53450d9629"
+          }
+        ]
+      },
+      {
+        "command": [
+          "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+          "-B",
+          "-I",
+          "-X",
+          "utf8",
+          "work/x27/supports.py"
+        ],
+        "exit_code": 0,
+        "id": "supports",
+        "inputs": [
+          {
+            "path": "work/x27/supports.py",
+            "sha256": "aa51fa58cb6bf98d0b289968ffe08554cb5ac79435ea0b42e8cd64b6e42023ca"
+          }
+        ],
+        "outputs": [
+          {
+            "path": "work/x27/supports-native.log",
+            "sha256": "63e5456bf0332a053424b08ada5225e6b622eddca267110d07e4786ca9beebc6"
+          }
+        ]
+      },
+      {
+        "command": [
+          "C:\\Users\\researcher\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+          "-B",
+          "-I",
+          "-X",
+          "utf8",
+          "work/x27/uniform.py"
+        ],
+        "exit_code": 0,
+        "id": "uniform",
+        "inputs": [
+          {
+            "path": "work/x27/uniform.py",
+            "sha256": "b6bb1c780ea713b64e99c81f9eabe33c0ea4e30a1e0ca61dea86a17272bf735b"
+          }
+        ],
+        "outputs": [
+          {
+            "path": "work/x27/uniform-native.log",
+            "sha256": "5867602458e8f74ca2d3ae55ace58aa333e6a99f57b8f6acb58a49c497be3316"
+          }
+        ]
+      }
+    ]
+  },
+  "nine_cross_family_blind": "Open",
+  "nine_guest": {
+    "command": [
+      "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+      "-B",
+      "-I",
+      "-X",
+      "utf8",
+      "work/x81-x49-nine-lean/judge.py"
+    ],
+    "exit_code": 0,
+    "inputs": [
+      {
+        "path": "work/x81-x49-nine-lean/judge.py",
+        "sha256": "dab393aac8d4a9e343640fd3e7703792e344ad6b89b7651b9ce5de83d5fec27d"
+      },
+      {
+        "path": "work/x81-x49-nine-lean/Challenge.lean",
+        "sha256": "9f20d85b165bbce5c8651ab2bff01144c4f7f0c2b7991b8535f8310e5210d773"
+      },
+      {
+        "path": "work/x81-x49-nine-lean/Solution.lean",
+        "sha256": "adf925cb76e2b5f4067f32f918459685768f40b4dc159633edf8f5e3e95b37f4"
+      },
+      {
+        "path": "work/x81-x49-nine-lean/project/scripts/pl_lean_check.py",
+        "sha256": "b3b421c604e1dc308303c40e107b8bdaf3465b61c853641b8b43e8994248a66c"
+      }
+    ],
+    "outputs": [
+      {
+        "path": "work/x81-x49-nine-lean/guest-receipt.binding.json",
+        "sha256": "291d15772fc16c33ee32602d17619eba171b1c97c309529bccf6d745d8466851"
+      },
+      {
+        "path": "work/x81-x49-nine-lean/guest-receipt.json",
+        "sha256": "279db26da62b7e09de026f0d00c93e76228332df539ad5e2c647c8c5a74f6930"
+      }
+    ],
+    "scope": "Arithmetic for the supplied ratios and the smallest legal nine-prime tuple.",
+    "theorem": "GlobalNine.x81_x49_nine",
+    "verdict": "PASS",
+    "verification": "Parent observed fresh Lean kernel replay, Nanoda, and Lean4Lean passing. Receipt digest and PASS are attested by the binding."
+  },
+  "path_base": "workspace root",
+  "physical_reduction_kernel_verification": "Open",
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\researcher\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-I",
+        "-X",
+        "utf8",
+        "work/x81_global_scan.py"
+      ],
+      "exit_code": 0,
+      "id": "x81-eight-anchor",
+      "inputs": [
+        {
+          "path": "work/x81_global_scan.py",
+          "sha256": "a017578db11aa94eea93f981a9c78e7d877d4b3b408e5481617c0484af923906"
+        },
+        {
+          "path": "work/x81_global_geometry.py",
+          "sha256": "a87b185c939e2b06b52ba390dad46ad904067a5236b2206c608a6bd9ccb9d81d"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "outputs/X81-global-nine-anchor.json",
+          "sha256": "a285c5ad13f716a4db7606c55bdbdcfa63d0ddbc9bcce24baaf966ba676aa594"
+        }
+      ],
+      "stdout_sha256": "a285c5ad13f716a4db7606c55bdbdcfa63d0ddbc9bcce24baaf966ba676aa594",
+      "verification": "Fresh stdout JSON matched the archived record by value."
+    },
+    {
+      "command": [
+        "C:\\Users\\researcher\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-I",
+        "-X",
+        "utf8",
+        "work/x49_global_scan.py"
+      ],
+      "exit_code": 0,
+      "id": "x49-eight-anchor",
+      "inputs": [
+        {
+          "path": "work/x49_global_scan.py",
+          "sha256": "4c3aac4a4bd60770703308eb202f64695b02432a98ebfdde3486c64f43553771"
+        },
+        {
+          "path": "work/x81_global_geometry.py",
+          "sha256": "a87b185c939e2b06b52ba390dad46ad904067a5236b2206c608a6bd9ccb9d81d"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "outputs/X49-global-nine-anchor.json",
+          "sha256": "40457c3149f1657f02055e0b0a68fafef0597416fca129d7e12644e221bef5cc"
+        }
+      ],
+      "stdout_sha256": "40457c3149f1657f02055e0b0a68fafef0597416fca129d7e12644e221bef5cc",
+      "verification": "Fresh stdout JSON matched the archived record by value."
+    },
+    {
+      "command": [
+        "C:\\Users\\researcher\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-I",
+        "-X",
+        "utf8",
+        "work/x81-uniform-critic/nine.py"
+      ],
+      "exit_code": 0,
+      "id": "x81-nine-strip",
+      "inputs": [
+        {
+          "path": "work/x81-uniform-critic/nine.py",
+          "sha256": "9555cb98376b5b10380dd3f4791ec9e4542fd59e1b3a1c19932c9c8acb0ac3df"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "work/x81-uniform-critic/nine.json",
+          "sha256": "50faf5ebdf5f38b28356852ce7bdc1ec2a3090dbc21efa6fc583cf8a8f3481e3"
+        }
+      ],
+      "stdout_sha256": "50faf5ebdf5f38b28356852ce7bdc1ec2a3090dbc21efa6fc583cf8a8f3481e3",
+      "verification": "Fresh stdout JSON matched the archived record by value."
+    },
+    {
+      "command": [
+        "C:\\Users\\researcher\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-I",
+        "-X",
+        "utf8",
+        "work/x81-uniform-critic/nine-physical.py"
+      ],
+      "exit_code": 0,
+      "id": "x81-nine-physical-control",
+      "inputs": [
+        {
+          "path": "work/x81-uniform-critic/nine-physical.py",
+          "sha256": "beee1bf304e813281fee0fa85d703705584bb577cad3fda5c16f355494bf2cd1"
+        },
+        {
+          "path": "work/x81-uniform-critic/nine.py",
+          "sha256": "9555cb98376b5b10380dd3f4791ec9e4542fd59e1b3a1c19932c9c8acb0ac3df"
+        },
+        {
+          "path": "work/x27/supports.py",
+          "sha256": "aa51fa58cb6bf98d0b289968ffe08554cb5ac79435ea0b42e8cd64b6e42023ca"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "work/x81-uniform-critic/nine-physical.json",
+          "sha256": "09ade73f52f607409b173ed153d744390c1359dfcd82faf5efcec2af6ba41264"
+        }
+      ],
+      "stdout_sha256": "09ade73f52f607409b173ed153d744390c1359dfcd82faf5efcec2af6ba41264",
+      "verification": "Fresh stdout JSON matched the archived record by value."
+    },
+    {
+      "command": [
+        "C:\\Users\\researcher\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-I",
+        "-X",
+        "utf8",
+        "work/x49_strip_sampler.py"
+      ],
+      "exit_code": 0,
+      "id": "x49-nine-strip",
+      "inputs": [
+        {
+          "path": "work/x49_strip_sampler.py",
+          "sha256": "bb0313be1b5e0c75cb239dcb614e33ff8f41b370a5078b379b5b7fdb304258c9"
+        },
+        {
+          "path": "work/x81-uniform-critic/x49.py",
+          "sha256": "ff90f717ca216fa6c88c6fbcaefac6f788d5522516a76229877b9e44528b90a1"
+        },
+        {
+          "path": "work/x27/supports.py",
+          "sha256": "aa51fa58cb6bf98d0b289968ffe08554cb5ac79435ea0b42e8cd64b6e42023ca"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "outputs/X49-cross-sampler.json",
+          "sha256": "95799f3bed0128e3605bc53781c2e900d3fc54cac9fd3bfc477f74fbb928f905"
+        }
+      ],
+      "stdout_sha256": "95799f3bed0128e3605bc53781c2e900d3fc54cac9fd3bfc477f74fbb928f905",
+      "verification": "Fresh stdout JSON matched the archived record by value."
+    },
+    {
+      "command": [
+        "C:\\Users\\researcher\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import json, runpy; from fractions import Fraction; from pathlib import Path; c=runpy.run_path('work/x27/supports.py')['candidates']; rows={name: dict(M=M, ratio=str(r), **c(M,r,10)) for name,M,r in [('X81',6237,Fraction(2133,742)),('X49',14553,Fraction(9444,3203))]}; Path('outputs/X81-X49-ten-candidate-supports.json').write_text(json.dumps(rows,indent=2,sort_keys=True)+'\n',encoding='utf-8'); print({n: (a['count'],a['largest_prime_ceiling'],a['survivors'][-1][-1] if a['survivors'] else None) for n,a in rows.items()})"
+      ],
+      "exit_code": 0,
+      "id": "ten-candidate-supports",
+      "inputs": [
+        {
+          "path": "work/x27/supports.py",
+          "sha256": "aa51fa58cb6bf98d0b289968ffe08554cb5ac79435ea0b42e8cd64b6e42023ca"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "outputs/X81-X49-ten-candidate-supports.json",
+          "sha256": "cecd8b56560bb1839e4c1e39596fc740d0730902435f706f080bf7db9c7f27c9"
+        }
+      ],
+      "summary": {
+        "X49": {
+          "ceiling": 464,
+          "count": 289,
+          "observed_max": 463
+        },
+        "X81": {
+          "ceiling": 68,
+          "count": 8,
+          "observed_max": 67
+        }
+      },
+      "verification": "Recomputed both lists with exact Python integers and matched all entries. A survivor is a nonpositive avoidance test only."
+    },
+    {
+      "command": [
+        "node",
+        "work/x81-uniform-critic/x49-nine.cjs"
+      ],
+      "exit_code": 0,
+      "id": "x49-nine-independent-javascript-audit",
+      "inputs": [
+        {
+          "path": "work/x81-uniform-critic/x49-nine.cjs",
+          "sha256": "bd5b1f8160cba1534d1f5068ca25e00e30147179e6070aca8e0df963e295720f"
+        },
+        {
+          "path": "work/x49_strip_sampler.py",
+          "sha256": "bb0313be1b5e0c75cb239dcb614e33ff8f41b370a5078b379b5b7fdb304258c9"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "work/x81-uniform-critic/x49-nine.json",
+          "sha256": "162fe14ecf40f1136df2bc80969edfadc170b31c2eb904b272ab1adfd3617740"
+        },
+        {
+          "path": "work/x81-uniform-critic/x49-nine-audit.md",
+          "sha256": "d0557712b90d6b052f05ec0b3fb4a972332b2ee5fb0fe4dc37434cda3f4fc3d2"
+        }
+      ],
+      "verification": "Historical run verified by comparing source/output hashes against the audit report."
+    }
+  ],
+  "schema": "proof-loop-x81-x49-global-replay-v1",
+  "x81_nine_simple": {
+    "arithmetic_recomputed": {
+      "all_positive": true,
+      "full": "339961157339/2005632919365075",
+      "minimum": "339961157339/2005632919365075",
+      "positive_subsets": 1024,
+      "primes": [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "subsets": 1024
+    },
+    "artifact": {
+      "path": "outputs/X81-nine-simple.json",
+      "sha256": "46ea371260f97beb906168a7dc487d94cebef4cf598c99f125c66873a3635b8d"
+    },
+    "verification": "The archived rational's avoidance table agrees with the exact integer checker. The archived geometry result's generating command is unavailable in this index."
+  },
+  "x81_ten_directed_followup": {
+    "candidate_supports": [
+      [
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47
+      ]
+    ],
+    "inputs": [
+      {
+        "path": "work/x81-ten-directed/replay.py",
+        "sha256": "53dd24cfcd1de32a1f0e86f3c2cbe6dd9d100d4296d74793d497a1d028c34e1a"
+      }
+    ],
+    "outputs": [
+      {
+        "path": "work/x81-ten-directed/result.json",
+        "sha256": "e14f966360ead22beea987a2851fa6cd4aca055ed60c0e1395be179bbfcaa303"
+      }
+    ],
+    "status": "Exact replay record under the computed envelope. Physical reduction and remaining target are open.",
+    "unresolved_profile_branch_cases": 4
+  },
+  "x81_ten_guest": {
+    "axioms": [],
+    "command": [
+      "C:/Users/researcher/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "-B",
+      "-I",
+      "-X",
+      "utf8",
+      "work/x81-ten-excluded-lean/judge.py"
+    ],
+    "comparison_primes": [
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      53
+    ],
+    "exit_code": 0,
+    "guest_warnings": "Local changes reported in temporary guest Mathlib and Batteries dependency copies. All checks passed.",
+    "inputs": [
+      {
+        "path": "work/x81-ten-excluded-lean/Challenge.lean",
+        "sha256": "29cd8a4fd13270753aa1c644c3eb01fbf6e2ef31009e9ffcf5e2ddca413821eb"
+      },
+      {
+        "path": "work/x81-ten-excluded-lean/Solution.lean",
+        "sha256": "9207807f8824c077e41b107fc2585287cf10b9ae6dc58195b77f854cc42ba59e"
+      },
+      {
+        "path": "work/x81-ten-excluded-lean/judge.py",
+        "sha256": "90983076a79cd2511d20b3daa1efd8c55fc365fe97e809b1547d6a690f585162"
+      },
+      {
+        "path": "work/x81-ten-excluded-lean/project/scripts/pl_lean_check.py",
+        "sha256": "b3b421c604e1dc308303c40e107b8bdaf3465b61c853641b8b43e8994248a66c"
+      }
+    ],
+    "local_arithmetic_record": [
+      {
+        "path": "work/x81-ten-directed/ExcludedTen.lean",
+        "sha256": "3928617a71f0ccac1e4503212898d73e4b9be23a4944e84c76590eef2662079e"
+      },
+      {
+        "path": "work/x81-ten-directed/excluded-ten-lean.log",
+        "sha256": "30ca37b83b9081267fa213bc89da8f9aa54bf9400aead5469e5fabfab6669269"
+      }
+    ],
+    "outputs": [
+      {
+        "path": "work/x81-ten-excluded-lean/guest-receipt.binding.json",
+        "sha256": "22539bcbc857f528f3f2c14d3c6e6a3a04632e02ed10d341e7c9f21de2f11d94"
+      },
+      {
+        "path": "work/x81-ten-excluded-lean/guest-receipt.json",
+        "sha256": "927c2a8d48e1519111ce2c6e2436b2adfa732195d69484fed811a3f337023fbf"
+      }
+    ],
+    "scope": "Arithmetic positivity at the baseline nine tuple and the comparison ten tuple ending in 53.",
+    "theorem": "X81TenExcluded.x81_ten_excluded",
+    "verdict": "PASS",
+    "verification": "Receipt digest and PASS are attested by the binding. Parent observed all nine checks pass, including fresh Lean kernel replay, Nanoda and Lean4Lean."
+  }
+}

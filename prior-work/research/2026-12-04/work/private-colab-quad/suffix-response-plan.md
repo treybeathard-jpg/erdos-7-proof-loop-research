@@ -1,0 +1,5 @@
+# Shared directed computation of the scalar suffix
+
+The fixed later-prime thresholds and masses let us evaluate the same nonnegative put payoff for different starters at primes 11 through 19. Compute the payoff once for each possible small starter product by running the later-prime kernels backwards. Each kernel uses integer upward rounding. For this decreasing payoff only, replace each (D) by (min(D,9)) at primes from 23 onward and by (min(D,20)) at the early primes. This gives an upper. The affine part uses the full first moment, and the analytic remainder uses the full third moment.
+
+Check the backwards kernel on exact small grids. Check monotonicity on the full grid, strictly positive probability, coefficient bounds, table closure, and integer capacity. Compare the previous best profile against its independently replayed forward upper. Then search a fixed local neighborhood of the unresolved two-pairs profile. If the new directed bound is below one, archive the complete receipt and identify the source comparison assumptions still required.

@@ -1,0 +1,33 @@
+{
+  "algebra_controls": 512,
+  "bare17_equals_3": {
+    "if_221_equals_3": {
+      "count_only_upper": "893984907733871154740977/893750000000000000000000",
+      "pure17_union_upper_with_at_most_two_effective_289": "213/1156",
+      "single_box_floor": "3/7865",
+      "upper_when_pure17_union_at_most_3_over_16": "28694572385057010044185471/28730000000000000000000000",
+      "upper_with_any_selected_pair_intersection": "39321709537486001745868877/39325000000000000000000000"
+    },
+    "if_221_equals_4": {
+      "all_8_share_a_17_digit_overlap_floor": "9/715",
+      "upper_with_same_first_digit_for_187_and_221_rows": "3562313228131155556229797/3575000000000000000000000"
+    },
+    "upper_if_143_at_most_3": "710396596160794442268791/715000000000000000000000",
+    "upper_if_187_at_most_3": "905572273048063013815159/907500000000000000000000",
+    "upper_if_221_at_most_2": "1774343412663413246747843/1787500000000000000000000",
+    "upper_if_221_at_most_3_and_2431_at_most_3": "19644957298804616966411309/19662500000000000000000000",
+    "weights_143_187_221_2431": [
+      "2048378229606821323527/143000000000000000000000",
+      "4542134268109687578037/453750000000000000000000",
+      "13626402804329062734111/1787500000000000000000000",
+      "4542134268109687578037/3932500000000000000000000"
+    ]
+  },
+  "checker_sha256": "6c775dfd38f2fd37426b482bc99b93fa42ff626aa8b734805dfaf8ce0b8d98e2",
+  "crt_overlap_cells": 1,
+  "input": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\S4-pure17-mass-native.jsonl",
+  "input_sha256": "23bf9bdaaf3d3a50ab94d11d84a6f72df07e3cd544de7f1534ba05c33e345794",
+  "python": "3.13.17",
+  "status": "exact arithmetic conditional on continued rolling-law hypotheses",
+  "system": "Windows"
+}

@@ -1,0 +1,77 @@
+{
+  "v4_spec_path": "FROZEN-STATEMENT-F343-121-169-v4.md",
+  "v4_sha256": "2237ba11fd66c9ad68cc126fe7963d732b52e16bf7eddeada4603316196af9ea",
+  "raw17_sha256": "2b49656a06cb3792f48c2e42fa8179d8047ee4b43c1efcf7e79e82c9ba05f416",
+  "raw17_table_digest": "919cbfaf752158fd8a8ca9e0de027111a7d314e38dcea9b488dfdaf6fc018dc2",
+  "total_rows": 73176,
+  "total_t3": 57,
+  "total_t3_reopt_vectors": 633,
+  "supports": [
+    {
+      "support": "SUP0",
+      "file": "weights_only_f343_121_169_SUP0.json",
+      "sha256": "ca9c5b28128a5bc994faea23fdcd3bf72e7a85aec477b80202c70d7219511c67",
+      "bytes": 1785049,
+      "n_rows": 12426,
+      "n_parents": 353,
+      "n_expanded": 6199,
+      "n_t3": 30,
+      "n_t3_reopt_vectors": 192
+    },
+    {
+      "support": "SUP1",
+      "file": "weights_only_f343_121_169_SUP1.json",
+      "sha256": "b5bda16406822da0e6df8c9f03b819987e822eca0b710fffed6577494b60903f",
+      "bytes": 1241014,
+      "n_rows": 12636,
+      "n_parents": 515,
+      "n_expanded": 3366,
+      "n_t3": 0,
+      "n_t3_reopt_vectors": 0
+    },
+    {
+      "support": "SUP2",
+      "file": "weights_only_f343_121_169_SUP2.json",
+      "sha256": "28def5f19b3931815f3ae519c56dd6030d7ecebed8f5c0fe47d2d5fa8434a5b4",
+      "bytes": 1298908,
+      "n_rows": 12636,
+      "n_parents": 507,
+      "n_expanded": 3510,
+      "n_t3": 0,
+      "n_t3_reopt_vectors": 0
+    },
+    {
+      "support": "SUP3",
+      "file": "weights_only_f343_121_169_SUP3.json",
+      "sha256": "20c1390baeaec03dbc00684b65445d0b3191602038671903edb4ca162896f86d",
+      "bytes": 1448155,
+      "n_rows": 11808,
+      "n_parents": 365,
+      "n_expanded": 5677,
+      "n_t3": 6,
+      "n_t3_reopt_vectors": 70
+    },
+    {
+      "support": "SUP4",
+      "file": "weights_only_f343_121_169_SUP4.json",
+      "sha256": "beb4aa5b9cc6e0843f5a80ea2d7301575632486d74098d883d4cb1392dd4174b",
+      "bytes": 1510429,
+      "n_rows": 11736,
+      "n_parents": 366,
+      "n_expanded": 5643,
+      "n_t3": 21,
+      "n_t3_reopt_vectors": 371
+    },
+    {
+      "support": "SUP5",
+      "file": "weights_only_f343_121_169_SUP5.json",
+      "sha256": "e880868d5d1718caf56dd49e19a99859a14f3d35a6e8053937a3cd436ef699ca",
+      "bytes": 1309123,
+      "n_rows": 11934,
+      "n_parents": 417,
+      "n_expanded": 4845,
+      "n_t3": 0,
+      "n_t3_reopt_vectors": 0
+    }
+  ]
+}

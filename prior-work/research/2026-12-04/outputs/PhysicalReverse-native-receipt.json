@@ -1,0 +1,18 @@
+{
+  "module": "PhysicalReverse",
+  "path": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\outputs\\PhysicalReverse.lean",
+  "sha256": "a7c885118724fc0939ec93b2d75e2cf28655f262d43cc242a116c266edb0a72b",
+  "command": "& \"C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\verify-physical-reverse.ps1\"",
+  "verification_script_sha256": "b9c745d86acfca1700f2a5c63782fa5efb7bbca0566ed0103f33aefcfed3f5dc",
+  "exit_code": 0,
+  "captured_output": "C:\\Users\\researcher\\Documents\\Codex\\2026-12-04\\decide-the-best-host-operating-system\\work\\physical-reverse-lean.log",
+  "stdout_sha256": "5f9a5ed7c2d91b5dc9db51970598e61076d643bf8a4fcb5764540292e703a790",
+  "control_command": "python -B -I -X utf8 work/check-physical-reverse.py",
+  "control_sha256": "fd916a99805cea8f829ad49ee4e7880e2384a290194ef8ae465d4878af4648cc",
+  "control_exit": 0,
+  "control_output": [
+    "4680 dependent two-axis controls passed"
+  ],
+  "native_lane": true,
+  "guest_verdict": null
+}

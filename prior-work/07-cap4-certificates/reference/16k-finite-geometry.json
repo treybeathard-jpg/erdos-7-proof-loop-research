@@ -1,0 +1,29 @@
+{
+  "checker_sha256": "01c8577e48d3944db26633b4db9f1350d0a9cef1b4aca5e0307bef95ef3f5d00",
+  "deeper_cylinders_checked": 1516340,
+  "hosted_receipt_sha256": "177b0b88684735e7d710293c1bea0d94acd54041a4ccfeaec9b8674dc5f5fbf5",
+  "negative_controls": {
+    "11": {
+      "two_square_rows": [
+        "11/665",
+        "5/336"
+      ]
+    },
+    "13": {
+      "two_square_rows": [
+        "13/1251",
+        "1/105"
+      ]
+    },
+    "17": {
+      "two_square_rows": [
+        "17/3263",
+        "4/819"
+      ]
+    }
+  },
+  "physical_rosters": 144,
+  "python": "3.13.17",
+  "strict_total": "1996599437347420022183/2000000000000000000000",
+  "system": "Windows"
+}

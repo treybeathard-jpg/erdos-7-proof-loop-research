@@ -1,0 +1,15 @@
+# Size of the extra sources on clean 11 digits
+
+Work in the cap-four donor branch with exactly three bare 17 classes. On a live first digit at 11 which contains no effective square class at 121, restrict by (x=r+11k). For (m) coprime to 11, an active original class at (11m) can add a residue to the induced class list at (m). Each original class at (11m) is active on just one digit. There are at most four such classes per label.
+
+Assume all overflow in the clean restrictions comes from the induced labels (13,17,19) and at most (h) other induced labels. For a clean digit let (x,y,z,t) count the newly induced rows at the three named labels and the other labels. Across the clean digits their inventories are at most (4,4,4,4h). Discard the new named and other rows to form a cap-four family with three bare 17 classes. If (y>0), a second pruning can keep one new 17 row, giving four bare 17 classes and leaving (y-1) to charge. Each argument uses the normalized law associated with its own pruned family.
+
+In the first pruning the small-label union has upper (1-(1-3x/26)(1-4y/55)(1-9z/95)). In the second it has upper (1-(1-3x/26)(1-4(y-1)/51)(1-9z/95)). These products use the uniform conditional upper at each prime, conditioning on the preceding coordinates where the earlier events are measurable. If every other row has mass at most (w) in both laws, charge their union by (tw). This permits full overlap with the named labels and requires no independence of those new events. Subtracting the named union from each pruned deficit gives an exact lower bound on (w) for the row of the inventory. Take the larger lower bound when both prunings apply.
+
+The finite problem is to minimize the largest row lower bound over the five or six clean digits. The accompanying checker computes that minimum and verifies it independently by testing whether the strict sublevel set has any legal inventory total. The witnesses make the exact thresholds sharp for this relaxed problem. They are numerical inventory patterns.
+
+- With five clean digits and only one extra label, (w) must reach (0.00666079199ldots).
+- With six clean digits and only one extra label, (w) must reach (0.08895566718ldots), exceeding the uniform (1/12) bound for these labels.
+- With six clean digits and only two extra labels, one must have class mass upper at least (0.03015548667ldots). A product of two distinct exterior prime factors has upper at most (1/8^2), and a prime power of depth at least two has upper at most (3/13^2). For a prime (qge71) the ordinary saturated upper with (c_qle2) is at most (2(q-1)/(q(q-5))), already below the required threshold at 71 and decreasing thereafter. One of the extra labels must therefore be a prime from 23 through 67 in the induced system. Its original source label is (11q).
+
+The source-conditional step is the numerical rolling coverage bound for each pruned family, and its uniform conditional cylinder caps. The exact arithmetic relies on the pinned pullback receipt. A donor with three or more extra source labels is outside the last assertion.
