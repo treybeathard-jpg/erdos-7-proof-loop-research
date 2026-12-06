@@ -4,6 +4,8 @@ Can distinct odd moduli greater than one cover all the integers, using one resid
 
 ## Reproduce the release
 
+The December 6 follow-up for Krishiv gives the [11,720,634-hole lower bound for period 334,639,305, its proof and runnable verifiers](followups/period-334639305/README.md). It also explains how the repeated-cofactor theorem constrains the smooth 5-bearing search.
+
 From the archive root, run these commands with Python 3.11 or newer. The first two use the standard library. The physical X81 replay uses NumPy.
 
 ```sh

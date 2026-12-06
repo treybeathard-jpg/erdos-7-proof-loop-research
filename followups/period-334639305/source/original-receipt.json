@@ -1,0 +1,211 @@
+{
+  "script_sha256": "465b923fe8632cdd4f454228f718e1fd58d1e9f07070e6503b620b16e22a144a",
+  "part1_controls": {
+    "bbmst_controls": {
+      "SANITY-12 (2^2*3, u=0)": {
+        "min_loss": "1",
+        "min_loss_float": 1.0,
+        "max_holes_lb": 0,
+        "PASS": true
+      },
+      "LCM-24 (2^3*3, u=0)": {
+        "min_loss": "3/2",
+        "min_loss_float": 1.5,
+        "max_holes_lb": 0,
+        "PASS": true
+      },
+      "LCM-120 (2^3*3*5, u=0)": {
+        "min_loss": "11/4",
+        "min_loss_float": 2.75,
+        "max_holes_lb": 0,
+        "PASS": true
+      },
+      "Odd M=105 (exact u=35, delta=0)": {
+        "loss": 0.2708333333333333,
+        "holes_lb": 35,
+        "exact_u": 35,
+        "PASS": true
+      },
+      "Odd M=105 (exact u=35, delta>0)": {
+        "loss": 0.06666666666666667,
+        "holes_lb": 28,
+        "exact_u": 35,
+        "PASS": true
+      },
+      "Odd M=1155 (exact u=300)": {
+        "loss": 0.14074074074074075,
+        "holes_lb": 232,
+        "exact_u": 300,
+        "PASS": true
+      },
+      "Odd M=315 (exact u=74)": {
+        "loss": 0.2,
+        "holes_lb": 60,
+        "exact_u": 74,
+        "PASS": true
+      },
+      "Physical_M315_200_trials": {
+        "min_phys_uncov": 80,
+        "bbmst_lb": 60,
+        "PASS": true
+      }
+    },
+    "patching_toy_control": {
+      "M_toy": 315,
+      "q": 11,
+      "x0": 17,
+      "num_patch_classes": 11,
+      "patch_moduli": [
+        33,
+        55,
+        77,
+        99,
+        165,
+        231,
+        385,
+        495,
+        693,
+        1155,
+        3465
+      ],
+      "uncov_on_hole_coset": 0,
+      "verified": true
+    }
+  },
+  "part2_shearer_bernstein": {
+    "M": 334639305,
+    "tau_M": 384,
+    "sum_inv_gt1": "139465/81719",
+    "sum_inv_gt1_float": 1.706641050428909,
+    "Phi": "39233752/19684665",
+    "Phi_float": 1.9931125066136508,
+    "two_minus_Phi": "135578/19684665",
+    "two_minus_Phi_float": 0.0068874933863492215,
+    "eq10_exact_int": 2304826,
+    "q_M_coeffs": [
+      "1",
+      "-139465/81719",
+      "74038/81719",
+      "-160447/735471",
+      "263234/9561123",
+      "-92182/47805615",
+      "25052/334639305",
+      "-167/111546435",
+      "4/334639305"
+    ],
+    "bernstein_coeffs": [
+      "1",
+      "514287/653752",
+      "1385915/2288132",
+      "2333137/5148297",
+      "36323384/111546435",
+      "588695113/2677114440",
+      "7561979/56787276",
+      "168413491/2677114440",
+      "135578/19684665"
+    ],
+    "bernstein_floats": [
+      1.0,
+      0.7866698686963864,
+      0.6056971363540216,
+      0.45318617010634776,
+      0.3256346471314839,
+      0.2198991213091361,
+      0.13316326354516458,
+      0.062908588622009,
+      0.0068874933863492215
+    ],
+    "all_bernstein_strictly_pos": true
+  },
+  "part3_patching_thresholds": {
+    "F_lcm_lean": 168131152814625,
+    "Q_1p_q29": 9704539845,
+    "lcm_margin_ratio_q29": 17325.0,
+    "K_1p_q29": 13,
+    "K_1p_q29_excl_d1": 13,
+    "Q_3p_29_31_37": 11131107202215,
+    "lcm_margin_ratio_3p": 15.10462074978204,
+    "K_3p_1layer_lcm_lean": 35,
+    "K_3p_2layer_lcm_lean": 36,
+    "num_primes_29_to_383": 67,
+    "K_q024_1layer_lean": 184,
+    "u_nine_prime_preprint_lb": 334
+  },
+  "part4_direct_bbmst_lb": {
+    "disjoint_3_9_max_holes": {
+      "int_cuts": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "deltas": [
+        "0",
+        "1/6",
+        "1/10",
+        "1/12",
+        "1/8",
+        "1/6",
+        "3/22"
+      ],
+      "total_loss": "4630061/6583500",
+      "total_loss_float": 0.7032826004404952,
+      "uncov_prob_lb": "1953439/6583500",
+      "uncov_prob_lb_float": 0.2967173995595048,
+      "mu_max": "1/39501000",
+      "mu_max_times_M": 8.471666666666666,
+      "holes_lb_exact": 11720634,
+      "density_lb_float": 0.03502467828756697
+    },
+    "disjoint_3_9_min_loss": {
+      "int_cuts": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        15
+      ],
+      "deltas": [
+        "1/4",
+        "1/3",
+        "3/10",
+        "5/12",
+        "7/16",
+        "11/18",
+        "15/22"
+      ],
+      "total_loss": "70697/185220",
+      "total_loss_float": 0.38169204189612355,
+      "uncov_prob_lb_float": 0.6183079581038765,
+      "holes_lb_exact": 801661
+    },
+    "nested_3_9_safe_fibre_delta0": {
+      "total_loss": "52875461/54743040",
+      "total_loss_float": 0.965884631178685,
+      "holes_lb_exact": 3735158,
+      "density_lb_float": 0.011161743238738796
+    },
+    "nested_3_9_bbmst": {
+      "deltas": [
+        "0",
+        "1/6",
+        "1/10",
+        "1/12",
+        "1/8",
+        "1/6",
+        "3/22"
+      ],
+      "total_loss": "1567943/2633400",
+      "total_loss_float": 0.5954063188273715,
+      "holes_lb_exact": 19178226,
+      "density_lb_float": 0.057310141736040245
+    },
+    "dominance_all_bare_3_9_cases_verified": true
+  },
+  "elapsed_s": 0.187
+}
